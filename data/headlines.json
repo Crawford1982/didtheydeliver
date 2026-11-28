@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-28T15:03:27.866593+00:00",
+  "fetched_at": "2026-11-28T23:22:35.137984+00:00",
   "headlines": {
     "government": [
       {
@@ -33,6 +33,13 @@
     ],
     "economy": [
       {
+        "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
+        "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
+        "description": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeshipsWhen Andy Burnham publishes his 10-year plan, he is expected t...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
         "title": "‘The key is pricing realistically’: how to sell your home in a falling market",
         "url": "https://www.theguardian.com/money/2026/nov/28/how-to-sell-your-home-in-a-falling-market-house-prices",
         "description": "From small fixes such as decluttering to taking your property off the market for a break, there are ways to seal the dealSelling your home is always a big task, but when the headlines are telling y...",
@@ -40,16 +47,9 @@
         "category": "economy"
       },
       {
-        "title": "Trump alleges ‘fake’ economic figures released before US midterms but doesn’t provide evidence",
-        "url": "https://www.theguardian.com/us-news/2026/nov/26/trump-fake-economic-figures-midterms",
-        "description": "In a bitter Thanksgiving post, president seeks investigation after blue wave of Democrats unseated RepublicansDonald Trump has alleged without evidence that economic figures published by the US fed...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "David Collard obituary",
-        "url": "https://www.theguardian.com/education/2026/nov/26/david-collard-obituary",
-        "description": "My friend and colleague David Collard, who has died aged 89, was an economist of unusual breadth: a theorist steeped in the history of ideas who never accepted that people act from self-interest al...",
+        "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders",
+        "url": "https://www.theguardian.com/commentisfree/2026/nov/27/the-explosion-of-extreme-wealth-is-the-major-problem-of-our-time",
+        "description": "At this pivotal moment in American history, let us move forward together to take on and defeat a powerful, greedy and corrupt ruling classWe are at a pivotal moment in history. Never before in huma...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -116,6 +116,13 @@
     ],
     "climate": [
       {
+        "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+        "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+        "description": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of optionsThe small plots of farmland in Caparrosa, an Indigenous Ma...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
+      {
         "title": "Play about 12-year-old ecojustice influencer wins Shakespeare’s Globe prize",
         "url": "https://www.theguardian.com/stage/2026/nov/27/play-12-year-old-ecojustice-influencer-wins-shakespeares-globe-prize",
         "description": "Timothy X Atack wrote Tiny Alarms after workshops with children, who felt theirs would be the last generation of humans Tiny, a 12-year-old schoolgirl, is an ecojustice influencer, whose funny and ...",
@@ -130,16 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "Water levels fell sharply in world’s rivers and lakes in two hottest years on record, study finds",
-        "url": "https://www.theguardian.com/environment/2026/nov/26/water-levels-fall-rivers-lakes-reservoirs-global-study",
-        "description": "Researchers say effects particularly felt in South America where levels plunged even as some areas had extreme rainExtreme global heat caused an unprecedented decline in the water levels of lakes, ...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-        "url": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-        "description": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
+        "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
+        "description": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -199,16 +199,16 @@
         "category": "foreign_policy"
       },
       {
-        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-        "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-        "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+        "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+        "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
