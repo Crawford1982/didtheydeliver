@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-11-29T15:04:54.722419+00:00",
+  "fetched_at": "2026-11-29T23:42:15.277757+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Oracy added to year 6 tests in changes to national curriculum in England",
-        "url": "https://www.theguardian.com/education/2026/nov/29/oracy-year-6-tests-national-curriculum-school-england",
-        "description": "Unions criticise speaking and listening assessment, saying pupils ‘are already among the most tested in the world’A new assessment of speaking and listening will be added to the battery of tests fa...",
+        "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
+        "url": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
+        "description": "Downing Street says it is committed to bill that enables removal of disgraced peers’ titles but declines to say when it will be introducedDowning Street has said it will bring forward legislation t...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "More than a fifth of Tory voters would back Labour to block Reform, poll finds",
-        "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
-        "description": "Compass report argues Andy Burnham can unite a highly volatile electorate with ‘shared progressive vision’More than a fifth of Conservative voters are willing to switch to Labour to block Reform UK...",
+        "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+        "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+        "description": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access servicesDepartment for Work and Pensions confirms cyber-attack on its systemsCyber-attack...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
-        "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
-        "description": "Bank analysis suggests two elements of Andy Burnham’s deal will add 0.16% to GDP by 2040 compared with government claim of 0.34%Andy Burnham’s EU reset deal is likely to generate about half the eco...",
+        "title": "Labour must go further in tackling child poverty, UK voters say",
+        "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+        "description": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll findsMost voters want Labour to go further in tackling child poverty, a survey suggests, as camp...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -32,6 +32,13 @@
       }
     ],
     "economy": [
+      {
+        "title": "Labour must go further in tackling child poverty, UK voters say",
+        "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
+        "description": "Widespread support across main parties, including 87% of Green voters and 74% of Reform voters, poll findsMost voters want Labour to go further in tackling child poverty, a survey suggests, as camp...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "As anxious workers battle insecurity, UK labour market risks entering the deep freeze | Heather Stewart",
         "url": "https://www.theguardian.com/business/2026/nov/29/anxious-workers-financial-insecurity-uk-labour-market-risks-entering-deep-freeze",
@@ -47,13 +54,6 @@
         "category": "economy"
       },
       {
-        "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-        "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-        "description": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeshipsWhen Andy Burnham publishes his 10-year plan, he is expected t...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
         "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
         "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
         "description": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
@@ -62,6 +62,13 @@
       }
     ],
     "nhs": [
+      {
+        "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
+        "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
+        "description": "The closure of local chemists in England is a loss for patients and an indictment of short-sighted budget cutsPharmacists reduce pressure on GP surgeries, improve people’s health and identify the w...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
       {
         "title": "Mental health patients refusing NHS treatment over shared therapy notes",
         "url": "https://www.theguardian.com/society/2026/nov/28/mental-health-patients-refusing-nhs-treatment-medical-history-shared",
@@ -77,13 +84,6 @@
         "category": "nhs"
       },
       {
-        "title": "Parents urged to vaccinate children for flu as hospital cases surge in England",
-        "url": "https://www.theguardian.com/society/2026/nov/27/parents-urged-to-vaccinate-children-for-flu-as-hospital-cases-surge-in-england",
-        "description": "Pharmacies being asked to administer jabs to children for first time amid NHS pre-Christmas vaccination push Parents are being urged to make sure their children are vaccinated against flu before Ch...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
         "title": "Why solo dining is a rising self-care trend",
         "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
         "description": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
@@ -92,6 +92,13 @@
       }
     ],
     "immigration": [
+      {
+        "title": "Time for a crude awakening on oil | Brief letters",
+        "url": "https://www.theguardian.com/environment/2026/nov/29/time-for-a-crude-awakening-on-oil",
+        "description": "Naming oilfields and gasfields | Peter Mandelson | Stating the obvious | Big thumbs up for Dora Carrington | Proud migrantsWould it help the discussion if we changed the current touchy-feely, cuddl...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
       {
         "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
         "url": "https://www.theguardian.com/uk-news/2026/nov/28/new-immigration-rules-uk-unpaid-tv-licence-cycling-pavement-adult-convictions",
@@ -103,13 +110,6 @@
         "title": "Net migration to UK falls to lowest level since 1997 excluding pandemic",
         "url": "https://www.theguardian.com/uk-news/2026/nov/26/net-migration-to-uk-falls-to-lowest-level-since-1997-excluding-pandemic",
         "description": "Latest figures show difference between number of people arriving and leaving UK was ⁠77,000 in ​year ‌to ‌JuneAnalysis: How much of the fall in UK immigration is due to Labour’s policies?Net migrat...",
-        "source": "The Guardian",
-        "category": "immigration"
-      },
-      {
-        "title": "How much of the sharp fall in UK immigration is due to Labour’s policies?",
-        "url": "https://www.theguardian.com/uk-news/2026/nov/26/how-much-sharp-fall-uk-immigration-labour-policies",
-        "description": "Labour is jubilant it has got numbers down to levels the Tories could not but it was helped by factors beyond its controlNet migration to UK falls to lowest level since 1997 excluding pandemicDavid...",
         "source": "The Guardian",
         "category": "immigration"
       }
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-        "url": "https://www.bbc.co.uk/news/articles/cm5y1kk1zgk2o?at_medium=RSS&at_campaign=rss",
-        "description": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and environmental dangers.",
+        "title": "Flights delayed across US on one of busiest travel days of the year",
+        "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
+        "description": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -199,16 +199,16 @@
         "category": "foreign_policy"
       },
       {
-        "title": "Spaniards vote in general election with PM Sanchez in tight race",
-        "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-        "description": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+        "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+        "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-        "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-        "description": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+        "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+        "description": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
