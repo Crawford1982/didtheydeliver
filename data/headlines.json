@@ -1,37 +1,44 @@
 {
-  "fetched_at": "2026-11-30T06:18:16.514997+00:00",
+  "fetched_at": "2026-12-01T01:06:07.461297+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Mahmood’s migration changes will punish exploited care workers, says union chief",
-        "url": "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief",
-        "description": "Unison believes up to 100,000 care workers will have to wait 10 years for settled status because of treatment by ‘rogue bosses’The head of one of the country’s biggest unions is urging Shabana Mahm...",
+        "title": "Criminal inquiry into Post Office Horizon scandal has identified 15 key suspects",
+        "url": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+        "description": "Officer heading investigation says his 135-strong team is determined to secure ‘successful prosecutions’The criminal inquiry into the Post Office Horizon IT scandal is focusing on 15 suspects, a do...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "‘How is putting me in a bikini satire?’ MP Jess Asato on a ‘stream of horror’ – and why she’s suing Elon Musk’s Grok",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/nov/30/jess-asato-mp-interview-nudification-technology-suing-grok-elon-musk",
-        "description": "Asato was campaigning to get nudification technology banned when she became a victim of it herself. She explains why she can’t just laugh off what she and other women have gone throughJess Asato wa...",
+        "title": "Spelling and grammar tests for primary school leavers to be scrapped in England",
+        "url": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+        "description": "Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hoursAnalysis: Powell takes aim at Gove’s legacy with sweeping changes to education in EnglandThe gove...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
-        "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
-        "description": "Overhaul also gives new priority to vocational and creative subjects to create ‘parity between academic and technical education’Children as young as five will be taught to create digital content an...",
+        "title": "Millions of public sector workers face wage cut under Labour’s 2.4% pay rise limit",
+        "url": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+        "description": "Unions says chancellor’s proposed cap for nurses, prison officers and council staff is ‘disgraceful’ amid cost of living crisisLabour is on a collision course with unions over public sector pay aft...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Government to unveil 'once-in-a-generation' curriculum overhaul",
-        "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
-        "description": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+        "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+        "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "Anthropic delays next AI model to work on safety and security, as stock markets head for worst month since March– as it happened",
+        "url": "https://www.theguardian.com/business/live/2026/nov/30/stock-markets-worst-month-since-march-tech-stocks-nasdaq-ftse100-latest-news-updates",
+        "description": "Rolling coverage of the latest economic and financial newsNow here’s a thing,Scottish Mortgage, the FTSE-100 listed investment trust, appears to be the victim of a false, fraudulent, statement to t...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "Labour must go further in tackling child poverty, UK voters say",
         "url": "https://www.theguardian.com/society/2026/nov/29/labour-go-further-child-poverty-uk-voters-say",
@@ -47,21 +54,28 @@
         "category": "economy"
       },
       {
-        "title": "Who will reap the riches of the AI Gilded Age?",
-        "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
-        "description": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gainsArtificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Am...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-        "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-        "description": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+        "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+        "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+        "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
         "source": "BBC News",
         "category": "economy"
       }
     ],
     "nhs": [
+      {
+        "title": "More disastrous decisions for Labour to revisit | Brief letters",
+        "url": "https://www.theguardian.com/politics/2026/nov/30/more-disastrous-decisions-for-labour-to-revisit",
+        "description": "Brexit and the NHS | Net migration | No card from Farage | Inspiring placenames | Psychosomatic illnessNow that Andy Burnham has dared to revisit the disastrous decision to leave the EU 10 years ag...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
+      {
+        "title": "Patients in England could get blood test to identify their ‘mystery’ cancers",
+        "url": "https://www.theguardian.com/society/2026/nov/30/gene-test-mystery-cancers",
+        "description": "NHS says England is first country to offer routine genomic liquid biopsy testing for about 4,000 patients a yearThousands of patients in England with “mystery” cancers could be offered a genetic bl...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
       {
         "title": "More than 6 million UK adults would refuse vaccinations, study suggests",
         "url": "https://www.theguardian.com/society/2026/nov/30/millions-of-uk-adults-would-refuse-vaccinations-study-suggests",
@@ -70,28 +84,21 @@
         "category": "nhs"
       },
       {
-        "title": "The Guardian view on pharmacy closures in England: jeopardising plans for a neighbourhood health service | Editorial",
-        "url": "https://www.theguardian.com/commentisfree/2026/nov/29/the-guardian-view-on-pharmacy-closures-in-england-jeopardising-plans-for-a-neighbourhood-health-service",
-        "description": "The closure of local chemists in England is a loss for patients and an indictment of short-sighted budget cutsPharmacists reduce pressure on GP surgeries, improve people’s health and identify the w...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "Mental health patients refusing NHS treatment over shared therapy notes",
-        "url": "https://www.theguardian.com/society/2026/nov/28/mental-health-patients-refusing-nhs-treatment-medical-history-shared",
-        "description": "Exclusive: Uploading of intimate psychiatric information to wider medical records prompts some to shun support altogetherSome psychiatric patients are refusing treatment over the NHS adding intimat...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "Cancer-finding blood tests for patients with baffling disease",
-        "url": "https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&at_campaign=rss",
-        "description": "The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began.",
+        "title": "Vital pancreatic cancer drug supplies improve after shortage",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnp09x24lo?at_medium=RSS&at_campaign=rss",
+        "description": "Creon has been subject to an official serious shortage protocol for more than two years, one of the longest of any medicine.",
         "source": "BBC News",
         "category": "nhs"
       }
     ],
     "immigration": [
+      {
+        "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – as it happened",
+        "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+        "description": "PM is answering committee questions on domestic and global challenges for first timeAndy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns ...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
       {
         "title": "Mahmood’s migration changes will punish exploited care workers, says union chief",
         "url": "https://www.theguardian.com/society/2026/nov/30/shabana-mahmood-migration-changes-punish-exploited-care-workers-union-chief",
@@ -105,16 +112,16 @@
         "description": "Naming oilfields and gasfields | Peter Mandelson | Stating the obvious | Big thumbs up for Dora Carrington | Proud migrantsWould it help the discussion if we changed the current touchy-feely, cuddl...",
         "source": "The Guardian",
         "category": "immigration"
-      },
-      {
-        "title": "Unpaid TV licence or cycling on pavement could bar people from settling in UK",
-        "url": "https://www.theguardian.com/uk-news/2026/nov/28/new-immigration-rules-uk-unpaid-tv-licence-cycling-pavement-adult-convictions",
-        "description": "Exclusive: New immigration rules will introduce strict threshold where any adult conviction triggers mandatory refusalPeople could be barred from settling in the UK over minor infractions such as c...",
-        "source": "The Guardian",
-        "category": "immigration"
       }
     ],
     "climate": [
+      {
+        "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – as it happened",
+        "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+        "description": "PM is answering committee questions on domestic and global challenges for first timeAndy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns ...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
       {
         "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
         "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
@@ -130,44 +137,44 @@
         "category": "climate"
       },
       {
-        "title": "Southern and central Australia face summer of heightened bushfire risk and heatwaves",
-        "url": "https://www.theguardian.com/environment/2026/nov/27/southern-and-central-australia-face-summer-of-heightened-bushfire-risk-and-heatwaves",
-        "description": "Fire chiefs say large swathes of the country are at risk from fires driven by high fuel loads, dry soil and hot weatherGet our breaking news email, free app or daily news podcastLarge parts of sout...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "Flood risk and travel warning as heavy rain hits Scotland",
-        "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-        "description": "A Met Office yellow warning is in place from the southern coast to the Highlands for heavy rain.",
+        "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+        "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
+        "description": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
       {
-        "title": "Children as young as five to learn digital skills in national curriculum revamp in England",
-        "url": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
-        "description": "Overhaul also gives new priority to vocational and creative subjects to create ‘parity between academic and technical education’Children as young as five will be taught to create digital content an...",
+        "title": "Powell takes aim at Gove’s legacy with sweeping changes to education in England",
+        "url": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy",
+        "description": "The education secretary’s proposals have garnered criticism amid fears they will reverse some recent successes in the Pisa international rankingsIn proposing the biggest changes to the English curr...",
         "source": "The Guardian",
         "category": "education"
       },
       {
-        "title": "Oracy added to year 6 tests in changes to national curriculum in England",
-        "url": "https://www.theguardian.com/education/2026/nov/29/oracy-year-6-tests-national-curriculum-school-england",
-        "description": "Unions criticise speaking and listening assessment, saying pupils ‘are already among the most tested in the world’A new assessment of speaking and listening will be added to the battery of tests fa...",
+        "title": "Spelling and grammar tests for primary school leavers to be scrapped in England",
+        "url": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+        "description": "Overhaul announced by education secretary will also cut time spent sitting GCSE exams by three hoursAnalysis: Powell takes aim at Gove’s legacy with sweeping changes to education in EnglandThe gove...",
         "source": "The Guardian",
         "category": "education"
       },
       {
-        "title": "Labour consider charging licence fee to Netflix viewers, reports say – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
-        "description": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC financesI’ll wrap up the blog there for now:Users of streaming services like Netflix, Amazon Prime and D...",
+        "title": "Burnham urges Channel 4 to listen to Huw Edwards documentary critics before taking decision on airing – as it happened",
+        "url": "https://www.theguardian.com/politics/live/2026/nov/30/andy-burnham-liaison-committee-electoral-reform-proportional-representation-lib-dems-greens-conservatives-uk-politics-latest-news-updates",
+        "description": "PM is answering committee questions on domestic and global challenges for first timeAndy Burnham will use his debut appearance before the Commons liaison committee this afternoon to raise concerns ...",
         "source": "The Guardian",
         "category": "education"
       }
     ],
     "housing": [
+      {
+        "title": "Los Angeles’s divisive plan to return a beleaguered park to an urban jewel",
+        "url": "https://www.theguardian.com/us-news/2026/nov/30/macarthur-park-los-angeles-fence",
+        "description": "Project to curb crime and safety concerns with 8ft metal fence around MacArthur Park has spurred mixed opinionsAn 8ft metal fence is being constructed around Los Angeles’s beleaguered MacArthur Par...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
       {
         "title": "A third of rough sleepers offered bed or support after Burnham Christmas vow",
         "url": "https://www.theguardian.com/society/2026/nov/27/third-rough-sleepers-offered-bed-support-burnham-christmas-vow",
@@ -181,34 +188,27 @@
         "description": "Researchers hope purpose-built structures at University of York will show best ways to reduce harmful pollutantsHomes of the future may offer greater protection from outdoor air pollution, accordin...",
         "source": "The Guardian",
         "category": "housing"
-      },
-      {
-        "title": "Is local democracy all it’s cracked up to be? | Letters",
-        "url": "https://www.theguardian.com/society/2026/nov/26/is-local-democracy-all-its-cracked-up-to-be",
-        "description": "Readers respond to an article by Simon Jenkins on why rural parish councils need to be granted powers over their future Simon Jenkins presents continental Europe as a model of local democracy (The ...",
-        "source": "The Guardian",
-        "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Spain's far right eyeing role in power for first time in 51 years",
-        "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
-        "description": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+        "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "description": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-        "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-        "description": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+        "title": "What Spain's election means for Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+        "description": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Kim Jong Un to visit China, says state media",
-        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-        "description": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+        "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+        "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+        "description": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
