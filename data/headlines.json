@@ -1,37 +1,44 @@
 {
-  "fetched_at": "2026-12-03T06:16:06.200139+00:00",
+  "fetched_at": "2026-12-04T07:31:01.832203+00:00",
   "headlines": {
     "government": [
       {
-        "title": "From TikTok to AI, what is really in Labour’s education plans for England?",
-        "url": "https://www.theguardian.com/politics/2026/dec/03/tiktok-ai-labour-education-reforms-england",
-        "description": "Proposals include a new definition of modern literature, ending compulsory spelling tests and condensing some GCSE coursesLucy Powell, the education secretary, says proposals to change the curricul...",
+        "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+        "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+        "description": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on the table, after a...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Shabana Mahmood’s asylum overhaul will embed ‘chaos and misery’, warns refugee charity",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity",
-        "description": "Refugee Council says new system will leave applicants facing repeated status checks and cost taxpayer nearly £1bn over next decadeShabana Mahmood’s latest asylum plans will embed “chaos and misery”...",
+        "title": "Home Office strips university of licence to sponsor international students",
+        "url": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
+        "description": "Buckinghamshire New University calls decision ‘unjustified’ as hundreds of students face upheavalA public university in England has been stripped of its ability to accept international students, fo...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Tories withdraw amendment threatening to scupper Northern Ireland Troubles legislation",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/02/tories-withdraw-amendment-threatening-to-scupper-northern-ireland-troubles-legislation",
-        "description": "Last-minute retreat clears way for government’s flagship Northern Ireland legacy bill to proceedConservative peers have backed down at the last minute on what had been condemned as a threat to effe...",
+        "title": "Scotland to freeze higher tax thresholds in effort to plug spending gap",
+        "url": "https://www.theguardian.com/politics/2026/dec/03/scotland-budget-freeze-higher-tax-thresholds-private-jets-spending-gap",
+        "description": "Jenny Gilruth’s first budget, criticised by some finance bodies for lack of transparency, also includes 400% duty rise for private jetsScottish ministers have vowed to raise about £1.4bn through ta...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Badenoch brands school plans 'evil' in angry clash with PM",
-        "url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss",
-        "description": "The prime minister hit back at PMQs, accusing the Tories of turning schools into \"exam factories\".",
+        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "description": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder",
+        "description": "Do you hear the rumbling? The central pillar of our political and economic model is beginning to crumble, and Labour has no answerDrums thunder up the valley, yet the couple in WH Auden’s poem pay ...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
         "url": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
@@ -47,168 +54,161 @@
         "category": "economy"
       },
       {
-        "title": "Enjoy Christmas, because next year you might be unemployed – for the good of the country | Greg Jericho",
-        "url": "https://www.theguardian.com/business/grogonomics/2026/dec/03/australia-is-not-in-a-recession-but-there-truly-is-no-reason-to-wish-for-things-to-be-any-worse",
-        "description": "A slower economy with higher unemployment will only lead to more pain for no gainGet our breaking news email, free app or daily news podcastThe September quarter GDP figures released on Wednesday s...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-        "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-        "description": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
         "source": "BBC News",
         "category": "economy"
       }
     ],
     "nhs": [
       {
-        "title": "NHS could offer Wegovy to patients in England with serious fatty liver disease",
-        "url": "https://www.theguardian.com/science/2026/dec/03/nhs-wegovy-england-fatty-liver-disease-mash",
-        "description": "GLP-1 approved for metabolic dysfunction-associated steatohepatitis (MASH) and could be used to treat 60,000 patients a yearMore than 60,000 patients a year in England with serious fatty liver dise...",
+        "title": "GPs in rich parts of England get 15 times more money to boost child vaccination than poorest areas, study finds",
+        "url": "https://www.theguardian.com/society/2026/dec/04/gps-in-rich-parts-of-england-get-15-times-more-money-to-boost-child-vaccination-than-poorest-areas-study-finds",
+        "description": "Exclusive: NHS scheme to improve immunisation rates risks making health inequalities worse, says doctors’ chief GP practices in the richest areas of England receive 15 times more funding to improve...",
         "source": "The Guardian",
         "category": "nhs"
       },
       {
-        "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-        "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
-        "description": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deathsThousands of patients in England are to be offered a world-first AI test ...",
+        "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
+        "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
+        "description": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptakeFlu has left a record number of people in hospital in England for this time of year, prompting fears that Chri...",
         "source": "The Guardian",
         "category": "nhs"
       },
       {
-        "title": "Pre-eclampsia in pregnancy doubles risk of later-life heart attack – study",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/01/pre-eclampsia-pregnancy-doubles-risk-later-life-heart-attack",
-        "description": "Women in England from some minority ethnic backgrounds at even higher risk of developing cardiovascular disease, says analysisWomen who develop high blood pressure disorders during pregnancy such a...",
+        "title": "Record hospital admissions for flu put NHS under strain in England",
+        "url": "https://www.theguardian.com/society/2026/dec/03/hospital-admissions-flu-england-twice-as-high-compared-with-last-year-nhs",
+        "description": "Hospitals were treating 3,834 people a day last week, with 139 people in intensive care, the highest numbers for the time of year since records beganFlu has left more people than ever in hospital i...",
         "source": "The Guardian",
         "category": "nhs"
       },
       {
-        "title": "Got the winter itch? Here's why - and how to treat it",
-        "url": "https://www.bbc.co.uk/news/articles/cv5y12pelzkro?at_medium=RSS&at_campaign=rss",
-        "description": "Experts explain why it's common for skin to feel itchy and dry in the winter and what you can do to ease the symptoms.",
+        "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+        "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+        "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
         "source": "BBC News",
         "category": "nhs"
       }
     ],
     "immigration": [
       {
-        "title": "Shabana Mahmood’s asylum overhaul will embed ‘chaos and misery’, warns refugee charity",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/03/shabana-mahmood-uk-asylum-chaos-misery-refugee-charity",
-        "description": "Refugee Council says new system will leave applicants facing repeated status checks and cost taxpayer nearly £1bn over next decadeShabana Mahmood’s latest asylum plans will embed “chaos and misery”...",
+        "title": "Home Office strips university of licence to sponsor international students",
+        "url": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
+        "description": "Buckinghamshire New University calls decision ‘unjustified’ as hundreds of students face upheavalA public university in England has been stripped of its ability to accept international students, fo...",
         "source": "The Guardian",
         "category": "immigration"
       },
       {
-        "title": "Focusing on asylum returns won’t fix crisis | Letters",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/02/focusing-on-asylum-returns-wont-fix-crisis",
-        "description": "Georgia Howitt-Sutton urges the government to open the ‘protection work and study’ visa route announced more than a year agoWe had hoped that the failed and punitive Rwanda plan had been consigned ...",
+        "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – as it happened",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+        "description": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisionsNigel Farage, the Reform UK leader, and Zia Yusuf, the party’s home af...",
         "source": "The Guardian",
         "category": "immigration"
       },
       {
-        "title": "‘Earned settlement’ changes risk making more families homeless | Letters",
-        "url": "https://www.theguardian.com/society/2026/dec/01/earned-settlement-changes-risk-making-more-families-homeless",
-        "description": "The immigration and asylum system is adding to a problem the government is attempting to address, say signatories from five organisations working to end homelessness. Plus a letter from David Foste...",
+        "title": "With every repetitive press conference, Farage the clone makes Reform slide down the polls | John Crace",
+        "url": "https://www.theguardian.com/politics/2026/dec/03/nigel-farage-press-conferences-reform-polls",
+        "description": "It’s clear that Nigel desperately needs an audience, even when, as now, he has nothing to say. Is his grip on his party slipping?Not another one. These days, a Nigel Farage press conference comes a...",
         "source": "The Guardian",
         "category": "immigration"
       }
     ],
     "climate": [
       {
-        "title": "Albanese government approves largest coalmine expansion in NSW history",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history",
-        "description": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045Sign up for climate and environment editor Adam Morton’s free Clear Air newsl...",
+        "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+        "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+        "description": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulationsMark Carney has said Canada will miss its 2030 emi...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "Swiss police appeal for help to solve mystery of body trapped in glacier for 70 years",
-        "url": "https://www.theguardian.com/world/2026/dec/03/swiss-body-found-hufi-glacier-switzerland-police-appeal",
-        "description": "Coins found on the body show the man died between 1925 and the 1950s but police are yet to identify himSwiss police have appealed for help to identify the body of a man that had been trapped in a g...",
+        "title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say",
+        "url": "https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods",
+        "description": "Annual loss from heat, drought and floods – made worse by climate breakdown – is expected to rise as damage accumulatesExtreme weather this summer cost the EU more than €112bn (£93bn), research co-...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "November first month ever where average world temperature was 2C above preindustrial era",
-        "url": "https://www.theguardian.com/environment/2026/dec/02/average-world-temperature-hits-2c-above-preindustrial-era",
-        "description": "Scientists say ‘deeply concerning’ figures may herald hotter planet unless fossil fuel emissions quickly phased out The world has experienced its first month with an average temperature of more tha...",
+        "title": "'This El Niño is off our charts', says world meteorologist – video",
+        "url": "https://www.theguardian.com/environment/video/2026/dec/03/this-el-nino-is-off-our-charts-says-world-meteorologist-video",
+        "description": "The current El Niño is the strongest since modern measurements began, according to Celeste Saulo, the secretary general of the World Meteorological Organization (WMO). The climate event has already...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "Meet the people working to save NI's coastline from climate change",
-        "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
-        "description": "The €9.6m CMAP project aims to protect Northern Ireland's coasts as sea levels rise due to climate change.",
+        "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+        "url": "https://www.bbc.co.uk/news/articles/c933g8e8zpzro?at_medium=RSS&at_campaign=rss",
+        "description": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
       {
-        "title": "From TikTok to AI, what is really in Labour’s education plans for England?",
-        "url": "https://www.theguardian.com/politics/2026/dec/03/tiktok-ai-labour-education-reforms-england",
-        "description": "Proposals include a new definition of modern literature, ending compulsory spelling tests and condensing some GCSE coursesLucy Powell, the education secretary, says proposals to change the curricul...",
+        "title": "Home Office strips university of licence to sponsor international students",
+        "url": "https://www.theguardian.com/education/2026/dec/03/home-office-buckinghamshire-new-university-licence-international-students",
+        "description": "Buckinghamshire New University calls decision ‘unjustified’ as hundreds of students face upheavalA public university in England has been stripped of its ability to accept international students, fo...",
         "source": "The Guardian",
         "category": "education"
       },
       {
-        "title": "Universities in England face £1.4bn loss amid fall in foreign students, regulator says",
-        "url": "https://www.theguardian.com/education/2026/dec/03/universities-england-14bn-loss-fall-international-students-ofs",
-        "description": "Office for Students says at least 15 institutions have ‘acute financial concerns’ as income from international fees declinesUniversities are facing a £1.4bn hole in their budgets this year because ...",
+        "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – as it happened",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+        "description": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisionsNigel Farage, the Reform UK leader, and Zia Yusuf, the party’s home af...",
         "source": "The Guardian",
         "category": "education"
       },
       {
-        "title": "‘Real food on children’s plates’: RFK Jr proposes new standards for US school lunches",
-        "url": "https://www.theguardian.com/us-news/2026/dec/02/rfk-jr-trump-school-meals-guidelines",
-        "description": "Health secretary and USDA seek more protein, less sugar and fewer ultra-processed foods in overhaul of 9bn mealsDonald Trump’s administration has proposed new nutritional standards for school meals...",
+        "title": "Is the UK government prepared for an AI attack? – podcast",
+        "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+        "description": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee...",
         "source": "The Guardian",
         "category": "education"
       }
     ],
     "housing": [
       {
-        "title": "Burnham to use £20m from forgotten bank accounts and assets to help homeless families in England",
-        "url": "https://www.theguardian.com/society/2026/dec/02/burnham-to-use-20m-from-forgotten-bank-accounts-and-assets-to-help-homeless-families-in-england",
-        "description": "Ministers will also spend £9m more to offer addiction treatment to people sleeping roughPeople sleeping rough in England will be offered treatment for drug and alcohol addiction, as part of Andy Bu...",
+        "title": "Locked in: England’s growing crisis of disabled people trapped at home",
+        "url": "https://www.theguardian.com/world/2026/dec/04/disabled-people-trapped-at-home-wheelchair-access-england",
+        "description": "Broken lifts and poor wheelchair access disrupting lives as housing crisis worsens and accessibility targets are cutWhen the lift in a south London block of flats broke in late September, most resi...",
         "source": "The Guardian",
         "category": "housing"
       },
       {
-        "title": "Wave of ‘homelessness tycoons’ making millions from housing crisis in England, report finds",
-        "url": "https://www.theguardian.com/society/2026/dec/02/homelessness-tycoons-making-millions-housing-crisis-england-report",
-        "description": "Councils spent £768m in a year with intermediary companies renting properties from landlords to house homeless peopleSoaring demand for temporary accommodation (TA) has spawned a wave of “homelessn...",
+        "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – as it happened",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+        "description": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisionsNigel Farage, the Reform UK leader, and Zia Yusuf, the party’s home af...",
         "source": "The Guardian",
         "category": "housing"
       },
       {
-        "title": "Los Angeles’s divisive plan to return a beleaguered park to an urban jewel",
-        "url": "https://www.theguardian.com/us-news/2026/nov/30/macarthur-park-los-angeles-fence",
-        "description": "Project to curb crime and safety concerns with 8ft metal fence around MacArthur Park has spurred mixed opinionsAn 8ft metal fence is being constructed around Los Angeles’s beleaguered MacArthur Par...",
+        "title": "A silent crash is rocking the housing market. Next year, it will get much louder | Aditya Chakrabortty",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/03/silent-crash-rocking-housing-market-next-year-louder",
+        "description": "Do you hear the rumbling? The central pillar of our political and economic model is beginning to crumble, and Labour has no answerDrums thunder up the valley, yet the couple in WH Auden’s poem pay ...",
         "source": "The Guardian",
         "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Rubio warns Ukraine war risks spreading into other countries",
-        "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
-        "description": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+        "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+        "description": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-        "description": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+        "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+        "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+        "description": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
-        "description": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+        "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+        "description": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
