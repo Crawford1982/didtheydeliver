@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-04T20:19:49.021853+00:00",
+  "fetched_at": "2026-12-05T06:06:36.120196+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+        "description": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine partyThe mayor of Hull and East Yorkshire, Luke Campbell, has quit Refo...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
+        "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+        "description": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’Thousands of former miners will receive higher pensions after the government agreed to release £...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Burnham delays water industry bill after demanding route to public ownership",
         "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
         "description": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-        "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-        "description": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the KremlinAndy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “cru...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "MPs say Burnham’s BBC licence fee plan could turn into winter fuel-style crisis",
-        "url": "https://www.theguardian.com/media/2026/dec/04/burnham-bbc-licence-fee-plan-faces-mounting-opposition-from-mps",
-        "description": "Proposal to extend fee to streamers faces growing backlash, with MPs reporting ‘a lot of incoming’ from constituentsMPs are facing a groundswell of opposition to a plan to make subscribers of Netfl...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -84,9 +84,9 @@
         "category": "nhs"
       },
       {
-        "title": "What you eat could be making your hangovers worse - four meal swaps to try instead",
-        "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-        "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night",
+        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+        "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+        "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
         "source": "BBC News",
         "category": "nhs"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Five killed in explosion at Russian nuclear centre, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-        "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+        "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+        "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-        "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-        "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+        "title": "The biggest revelations of Jensen Huang's week in Washington",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+        "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-        "description": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
         "source": "BBC News",
         "category": "foreign_policy"
       }
