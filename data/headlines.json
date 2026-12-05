@@ -1,37 +1,44 @@
 {
-  "fetched_at": "2026-12-05T06:06:36.120196+00:00",
+  "fetched_at": "2026-12-05T19:53:16.111063+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
-        "description": "Hull and East Yorkshire mayor says working as an independent is best way to serve region amid ‘constant’ efforts to undermine partyThe mayor of Hull and East Yorkshire, Luke Campbell, has quit Refo...",
+        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+        "description": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agencyWhy has MI6 chief issued warnings about Russian AI cyber-attack...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Chancellor unlocks £1.2bn miners’ pension pot after decades of campaigning",
-        "url": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
-        "description": "Pensions will increase for more than 100,000 former miners, marking the end of a ‘historic injustice’Thousands of former miners will receive higher pensions after the government agreed to release £...",
+        "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+        "description": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise MetreweliMI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cog...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Burnham delays water industry bill after demanding route to public ownership",
-        "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
-        "description": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delayed a long-awaited...",
+        "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+        "description": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike  A fully laden Russia-linked oil tanker seized by Royal Marines is a threat to th...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Number of places for each country under UK-EU youth travel scheme revealed",
-        "url": "https://www.bbc.co.uk/news/articles/cmkgdn8j4p2yo?at_medium=RSS&at_campaign=rss",
-        "description": "The scheme will allow 100,000 young Britons to work, study or travel in the EU for up to three years, and vice versa.",
+        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+        "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+        "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
+        "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+        "description": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffsNew Chinese entrants to the British car market could prompt manufacturers to drop...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "AI and the power to transform society",
         "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
@@ -47,13 +54,6 @@
         "category": "economy"
       },
       {
-        "title": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-        "url": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-        "description": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobsThe US lost 6,000 jobs in November, the first time the economy has seen job losses since Ju...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
         "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
         "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
         "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
@@ -62,6 +62,13 @@
       }
     ],
     "nhs": [
+      {
+        "title": "NHS trust reportedly dismisses heart surgeon linked to seven patient deaths",
+        "url": "https://www.theguardian.com/society/2026/dec/05/nhs-trust-reportedly-dismisses-heart-surgeon-linked-to-seven-patient-deaths",
+        "description": "Investigation found Karen Booth made serious clinical errors and performed operations beyond her abilities, BBC reportsA heart surgeon linked to the deaths of seven patients at a hospital has repor...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
       {
         "title": "‘I haven’t been able to chew since August’: the pains of UK dentistry",
         "url": "https://www.theguardian.com/society/2026/dec/04/nhs-dental-crisis-private-healthcare-clinics-upsell",
@@ -77,13 +84,6 @@
         "category": "nhs"
       },
       {
-        "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
-        "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine",
-        "description": "Festive socialising could put extra pressure on NHS, as experts cite low vaccine uptakeFlu has left a record number of people in hospital in England for this time of year, prompting fears that Chri...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
         "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
         "url": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
         "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
@@ -93,9 +93,9 @@
     ],
     "immigration": [
       {
-        "title": "Girl dies after incident on small boat trying to cross Channel",
+        "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
         "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
-        "description": "Police investigation has begun, officials say, into death of child who is believed to be of primary school ageA girl has died after an incident on a small boat crossing the Channel.Kent police were...",
+        "description": "Police investigation has begun, officials say, into death of child who was Turkish nationalA girl has died after an incident on a small boat crossing the Channel.Kent police confirmed on Saturday t...",
         "source": "The Guardian",
         "category": "immigration"
       },
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-        "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo?at_medium=RSS&at_campaign=rss",
-        "description": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
+        "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+        "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+        "description": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-        "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-        "description": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "The biggest revelations of Jensen Huang's week in Washington",
-        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-        "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+        "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+        "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-        "description": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+        "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
