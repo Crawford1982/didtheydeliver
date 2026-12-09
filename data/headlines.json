@@ -1,37 +1,51 @@
 {
-  "fetched_at": "2026-12-09T03:15:01.922981+00:00",
+  "fetched_at": "2026-12-09T19:58:59.326071+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Christmas retail jobs in UK ‘could be at risk from employment reforms’",
-        "url": "https://www.theguardian.com/business/2026/dec/09/uk-christmas-retail-jobs-at-risk-employment-reforms",
-        "description": "British Retail Consortium says seasonal roles under threat from Labour’s Employment Rights ActMany of the 100,000 retail jobs that are typically created over Christmas could be at risk from rising ...",
+        "title": "Abuse of women and girls through tech is increasing, UK attorney general says",
+        "url": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+        "description": "Exclusive: Ellie Reeves promises support for victims targeted by AI and tech devices in England and WalesWomen and girls are being increasingly “targeted, controlled and abused” by AI and tech devi...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
-        "url": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
-        "description": "National Audit Office says ‘acute financial concerns’ have left 15 institutions in danger of collapse within a yearUniversities have been urged to be more transparent about their finances after spe...",
+        "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
+        "url": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham",
+        "description": "Reform leader says refusing to meet far-right party that has won power in Saxony-Anhalt would be ‘small-minded’ Nigel Farage has said he would speak to Germany’s far-right Alternative für Deutschla...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "PM’s plan for care overhaul in England will not fix system, official review to say",
-        "url": "https://www.theguardian.com/society/2026/dec/08/pms-plan-for-care-overhaul-in-england-will-not-fix-system-official-review-to-say",
-        "description": "Exclusive: Ministers will need to go further than offering older people free personal care at home, Louise Casey-led review to sayScathing Casey report into adult social care in England will put fa...",
+        "title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
+        "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+        "description": "Chancellor declines to commit to further help for households with soaring bills, as he visits India on trade tripJohn Healey has declared the government will put “cheap energy first” with measures ...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Councils say local government shake-up has cost millions and delayed decisions",
-        "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
-        "description": "Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.",
+        "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+        "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+        "description": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’",
+        "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+        "description": "Reports say Harp contacted members of central bank’s board days before vote that is expected to raise ratesAn aide to Donald Trump wrote to Federal Reserve officials urging them to cut interest rat...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
+        "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
+        "description": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040Just one direct full-time job will be created for every £13m of investment in hy...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
         "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
@@ -40,23 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "Grand Theft Auto VI helps drive UK card spending to next level",
-        "url": "https://www.theguardian.com/business/2026/dec/08/grand-theft-auto-vi-uk-card-spending-november-barclays-transactions",
-        "description": "Barclays figures show transactions rose 2.6% year on year in November to reach highest level since April last yearBritain’s retailers have reported a sales increase driven by Grand Theft Auto VI af...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Tesla and SpaceX’s shares both fall after Elon Musk’s planned mega-merger collapses – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/07/uk-housing-market-subdued-prices-rise-lloyds-stock-markets-ftse-pound-latest-news-updates",
-        "description": "Car manufacturer and Space/AI company drop talks about a business combinationAI is raising concerns over digital security: tell us how you are respondingThe new 23-hour trading window for US stocks...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-        "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-        "description": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas.",
+        "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+        "description": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -84,18 +84,18 @@
         "category": "nhs"
       },
       {
-        "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-        "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
-        "description": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+        "title": "Burnham holds cross-party talks on social care ahead of review",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+        "description": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
         "source": "BBC News",
         "category": "nhs"
       }
     ],
     "immigration": [
       {
-        "title": "Disabled girl seeking asylum left sleeping on hostel floor after Home Office hotel ban",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/08/disabled-girl-seeking-asylum-left-sleeping-on-hostel-floor-after-home-office-hotel-ban",
-        "description": "Internal documents reveal shortage of accessible properties for asylum seekers as 12-year-old remains in hostel after five monthsA 12-year-old asylum seeker with complex disabilities has been left ...",
+        "title": "Ed Davey says cross-party talks left him thinking leaders could find solution to social care crisis – as it happpened",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
+        "description": "This blog is now closedAt his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a ha...",
         "source": "The Guardian",
         "category": "immigration"
       },
@@ -107,44 +107,51 @@
         "category": "immigration"
       },
       {
-        "title": "More than half of asylum seekers in UK said to have been targeted by far right",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report",
-        "description": "Two-fifths of asylum seekers now too scared to access services, with frontline NGOs also targeted, report findsMore than half of asylum seekers have been directly targeted by the far right, with tw...",
+        "title": "Disabled girl seeking asylum left sleeping on hostel floor after Home Office hotel ban",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/08/disabled-girl-seeking-asylum-left-sleeping-on-hostel-floor-after-home-office-hotel-ban",
+        "description": "Internal documents reveal shortage of accessible properties for asylum seekers as 12-year-old remains in hostel after five monthsA 12-year-old asylum seeker with complex disabilities has been left ...",
         "source": "The Guardian",
         "category": "immigration"
       }
     ],
     "climate": [
       {
-        "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
-        "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
-        "description": "Prime minister strengthens grip on power by gaining two federal districts despite surprise loss in MontrealMark Carney’s Liberal government has increased its parliamentary majority after a series o...",
+        "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+        "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+        "description": "Emissions from burning and producing gas had risen by more than 10% since 2015 and coal use also grew, study findsGlobal carbon emissions from fossil fuel majors were the highest ever recorded last...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "Baby, it’s warm outside: El Niño brings weird weather to the US east coast",
-        "url": "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast",
-        "description": "Experts say the climate crisis is fueling an unexpectedly strong weather pattern – and there’s little chance of a white ChristmasNew Yorkers and others on the US east coast have in recent days been...",
+        "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+        "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
+        "description": "Other governments urged to take risk of weakening Amoc seriously as it would ‘hit almost everything we depend on’The collapse of the key Atlantic current that warms western Europe is an “existentia...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "Government failing to protect homes in England from chronic flooding, green groups say",
-        "url": "https://www.theguardian.com/environment/2026/dec/08/government-failing-protect-homes-england-chronic-flooding-green-groups",
-        "description": "New climate-resilience plan criticised as one in four properties projected to be vulnerable to flooding or coastal erosion by 2050The government is failing to protect households from chronic floodi...",
+        "title": "UK climate adviser says she has ‘real worry’ ministers will weaken pledges",
+        "url": "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges",
+        "description": "Julia King says Britain must show global leadership, as CCC says Scottish government failing to act quickly enough on extreme weather​A leading member of the UK’s climate advisory body has a “real ...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
-        "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
-        "description": "Water pollution tests carried out along the Thames show E.coli spikes over the last year.",
+        "title": "Elephant grave offers rare glimpse into life of early humans",
+        "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+        "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
+      {
+        "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+        "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+        "description": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the universit...",
+        "source": "The Guardian",
+        "category": "education"
+      },
       {
         "title": "Up to 44,000 students are at universities facing closure, spending watchdog warns",
         "url": "https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog",
@@ -158,57 +165,50 @@
         "description": "Commons votes by majority of 212 to back seven years of preparatory work on crumbling Palace of WestminsterAdults who have sex with children under the age of 16 will face prosecution for rape even ...",
         "source": "The Guardian",
         "category": "education"
-      },
-      {
-        "title": "London private school fined £140,000 for taking fees for children of jailed Putin ally",
-        "url": "https://www.theguardian.com/education/2026/dec/08/london-private-school-fined-taking-fees-children-putin-ally",
-        "description": "Royal Russell school in Croydon accepted tuition costs from relative of Dmitrii Ovsiannikov, who was guilty of breach of UK sanctionsA private school in south London has been fined £140,000 for bre...",
-        "source": "The Guardian",
-        "category": "education"
       }
     ],
     "housing": [
+      {
+        "title": "‘Rent on steroids’: the YouTubers teaching landlords how to cash in on homelessness crisis",
+        "url": "https://www.theguardian.com/society/2026/dec/09/homelessness-tycoons-temporary-accomodation-councils",
+        "description": "Private brokers promise their online proteges profits of £40,000 a month from renting emergency rooms to councilsShaun Davis used to make money on Airbnb until he got “stung” by the Covid pandemic ...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
+      {
+        "title": "The row about ‘new homes v wildlife’ was bogus. Now I see it was about datacentres all along | George Monbiot",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/09/homes-wildlife-datacentres-planning-laws",
+        "description": "While the homes we need are not materialising, datacentres are being pushed through thanks to new planning rulesThey don’t build many houses when the price is high, in case it depresses the market ...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
       {
         "title": "MPs approve £3bn plan to begin restoration of Houses of Parliament – UK politics live",
         "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
         "description": "Commons votes by majority of 212 to back seven years of preparatory work on crumbling Palace of WestminsterAdults who have sex with children under the age of 16 will face prosecution for rape even ...",
         "source": "The Guardian",
         "category": "housing"
-      },
-      {
-        "title": "Tax the rich, fund schools and invest in clean energy – what Guardian readers want from Andy Burnham’s 10-year plan",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/08/tax-rich-fund-schools-invest-clean-energy-guardian-readers-andy-burnham-10-year-plan",
-        "description": "Ditching first past the post, rejoining the EU and confronting the threat of AI are just some of your suggestions for the PMAndy Burnham is expected to unveil his much-anticipated 10-year plan this...",
-        "source": "The Guardian",
-        "category": "housing"
-      },
-      {
-        "title": "More than half of asylum seekers in UK said to have been targeted by far right",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/08/more-than-half-of-asylum-seekers-uk-targeted-by-far-right-refugee-network-report",
-        "description": "Two-fifths of asylum seekers now too scared to access services, with frontline NGOs also targeted, report findsMore than half of asylum seekers have been directly targeted by the far right, with tw...",
-        "source": "The Guardian",
-        "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "World on borrowed time with AI safety, Microsoft warns",
-        "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-        "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+        "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+        "description": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Far right takes power in German state for first time since World War Two",
-        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-        "description": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+        "title": "Iran in public shutdown over flu outbreak and gas shortages",
+        "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+        "description": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-        "description": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+        "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+        "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+        "description": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
