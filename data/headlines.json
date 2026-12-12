@@ -1,62 +1,62 @@
 {
-  "fetched_at": "2026-12-11T08:53:56.780012+00:00",
+  "fetched_at": "2026-12-12T05:08:14.085262+00:00",
   "headlines": {
     "government": [
       {
-        "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
-        "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
-        "description": "Security researcher says he gained access to information of world leaders and royals including Harry and MeghanThe UK government is urgently investigating claims a security researcher accessed the ...",
+        "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+        "description": "Downing St releases details of 54 events which covered the period when he was mayor of Greater ManchesterFull report: Andy Burnham had 54 meetings with Manchester City officials, records showBurnha...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "UK economy stalled in October as consumers faced higher energy costs",
-        "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
-        "description": "ONS figures show Britain’s GDP remained flat after modest increase in previous monthBusiness live – latest updatesBritain’s economy unexpectedly stalled in October as households come under mounting...",
+        "title": "Burnham promises ‘profound’ change for struggling families in 10-year plan",
+        "url": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+        "description": "Exclusive: Prime minister vows people will feel ‘tangible’ economic benefits of plan before next general electionBurnham’s full interview will be published on the Guardian website on Saturday morni...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Burnham expected to be drawn into battle over new UN secretary general",
-        "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
-        "description": "UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next weekAndy Burhham is likely to be drawn into the battle over the next UN secretary general after diplomats ag...",
+        "title": "Burnham faces growing calls within Labour to delay BBC funding announcement",
+        "url": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+        "description": "Senior party figures voice concerns over backlash to licence fee changes as PM says all funding options remain on tableAndy Burnham is facing mounting calls from his ministers and Labour MPs to pos...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Chris Mason: Five big moments for PM before Christmas break",
-        "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
-        "description": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.",
+        "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+        "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
       {
-        "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+        "title": "Hargreaves Lansdown may face class action over cyber-attack; markets hit by AI and rate rise fears – as it happened",
         "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
         "description": "UK GDP unchanged in October, while hopes of Iran war de-escalation have pushed Brent crude down to $87 a barrelFull story: UK economy stalled in October as consumers faced higher energy costsUS sto...",
         "source": "The Guardian",
         "category": "economy"
       },
       {
-        "title": "UK economy stalled in October as consumers faced higher energy costs",
-        "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
-        "description": "ONS figures show Britain’s GDP remained flat after modest increase in previous monthBusiness live – latest updatesBritain’s economy unexpectedly stalled in October as households come under mounting...",
+        "title": "AI is about to bestow income inequality we’ve never seen before",
+        "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+        "description": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machinesAre Americans ready for the wave of inequality that is about to overcome them?Th...",
         "source": "The Guardian",
         "category": "economy"
       },
       {
-        "title": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-        "url": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
-        "description": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departmentsJohn Healey has refused to guarantee that the government can afford pay rises fo...",
+        "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+        "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates",
+        "description": "Global stock markets fall over fears US will continue to raise interest ratesOil prices fell to their lowest level since August on hopes of a de-escalation of the Iran conflict, after a new push by...",
         "source": "The Guardian",
         "category": "economy"
       },
       {
-        "title": "UK economy stalls in October but overall growth robust",
-        "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-        "description": "The economy failed to grow in October, which was weaker than analysts had expected.",
+        "title": "Ryanair reports data breach, affecting half a million passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "description": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -84,18 +84,25 @@
         "category": "nhs"
       },
       {
-        "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-        "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-        "description": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
+        "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
+        "description": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
         "source": "BBC News",
         "category": "nhs"
       }
     ],
     "immigration": [
       {
-        "title": "‘They moved the goalposts’: how UK earned settlement changes are putting lives on hold",
+        "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+        "description": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekersEritrea has condemned the UK’s move to suspend visas for all nationals of the east African coun...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
+      {
+        "title": "‘They moved the goalposts’: how UK plans to change immigration rules are putting lives on hold",
         "url": "https://www.theguardian.com/uk-news/2026/dec/11/uk-earned-settlement-lives-on-hold-limbo-immigration",
-        "description": "Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futuresPeople who are close to gaining the ri...",
+        "description": "Shifting ground on permanent residency is taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futuresPeople who are close to gaining the rig...",
         "source": "The Guardian",
         "category": "immigration"
       },
@@ -103,13 +110,6 @@
         "title": "Foreign prison officers in England and Wales to keep jobs as government steps in",
         "url": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
         "description": "Ministers agree to extend temporary skilled worker visa arrangements for prison staff to July 2028Hundreds of overseas prison officers in England and Wales who believed they would have to leave the...",
-        "source": "The Guardian",
-        "category": "immigration"
-      },
-      {
-        "title": "UK politics: Khan must defend ‘decade of underperformance’ if he runs again, says Tories’ Cleverly – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/10/uk-politics-latest-news-labour-andy-burnham-conservatives",
-        "description": "Tory candidate attacks incumbent amid news Khan plans to seek fourth term as London mayorSadiq Khan plans to seek fourth term as London mayorThe government has issued a statement saying that Stephe...",
         "source": "The Guardian",
         "category": "immigration"
       }
@@ -137,14 +137,21 @@
         "category": "climate"
       },
       {
-        "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
-        "url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
-        "description": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+        "title": "Rare bats get £260k home renovation to protect species",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+        "description": "A stone building and an old cottage are being renovated to make them better homes for rare bats.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
+      {
+        "title": "A-level and GCSE exams could feature more multiple choice questions",
+        "url": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+        "description": "England’s exams watchdog says assessments could benefit, but many parents view format as less demandingA-level and GCSE exams could make greater use of multiple choice and true-or-false questions i...",
+        "source": "The Guardian",
+        "category": "education"
+      },
       {
         "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
         "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
@@ -156,13 +163,6 @@
         "title": "Trump administration removes American Bar Association as official accreditor of law schools",
         "url": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
         "description": "Schools can still receive accreditation ⁠from ABA, but may need alternative ​accreditors to receive federal student aidThe US Department of Education on Wednesday ended the ⁠American Bar Associatio...",
-        "source": "The Guardian",
-        "category": "education"
-      },
-      {
-        "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-        "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-        "description": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the universit...",
         "source": "The Guardian",
         "category": "education"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
-        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-        "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+        "description": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-        "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-        "description": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+        "description": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
-        "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-        "description": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "description": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
