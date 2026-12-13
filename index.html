@@ -179,7 +179,7 @@
 
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261213b">
+  <link rel="stylesheet" href="css/style.css?v=20261213c">
 </head>
 <body>
 <div id="app" role="main">
@@ -556,13 +556,20 @@
     <div class="nl-icon">📬</div>
     <h2 class="nl-title">WEEKLY ACCOUNTABILITY BRIEFING</h2>
     <p class="nl-sub">Every Sunday: key pledges broken this week, the latest data, and what to watch. No spin. No party line. Just the numbers.</p>
-    <p class="nl-sub" style="font-size:12px;color:#8fa8bd;margin-top:8px;">Coming soon. Follow us for updates.</p>
-    <!-- Newsletter form — uncomment when Formspree ID is set up
-    <form class="nl-form-main" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-label="Newsletter signup form">
-      <input type="email" name="email" placeholder="your@email.com" required class="nl-email-input" aria-label="Email address">
-      <button type="submit" class="nl-submit-btn">GET THE BRIEFING</button>
-    </form>
-    -->
+    
+    <!-- Buttondown embed -->
+    <form
+          class="nl-form-main"
+          action="https://buttondown.com/api/emails/embed-subscribe/didtheydeliver"
+          method="post"
+          target="_blank"
+          aria-label="Newsletter signup form">
+          <input type="email" name="email" placeholder="your@email.com" required
+                 class="nl-email-input" aria-label="Email address"
+                 autocomplete="email">
+          <input type="hidden" name="embed" value="1">
+          <button type="submit" class="nl-submit-btn">GET THE BRIEFING</button>
+        </form>
     <p class="nl-small">No spam. Unsubscribe any time. Politically neutral — always.</p>
   </div>
 </section>

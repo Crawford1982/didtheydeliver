@@ -64,7 +64,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="../css/article.css?v=20261213i">
+  <link rel="stylesheet" href="../css/article.css?v=20261213k">
   <style>:root { --party-color: #0f172a; }</style>
 </head>
 <body>
@@ -423,7 +423,13 @@
       <div class="newsletter-box">
         <div class="nl-title">Stay Updated on PM Performance</div>
         <div class="nl-sub">Get notified when we update pledge tracking, approve new data, or publish comparative analysis of Prime Minister performance.</div>
-        <p style="font-size:12px;color:#8fa8bd;">Newsletter coming soon.</p>
+        <form class="nl-form-main" action="https://buttondown.com/api/emails/embed-subscribe/didtheydeliver"
+               method="post" target="_blank" aria-label="Newsletter signup form">
+          <input type="email" name="email" placeholder="your@email.com" required
+                 class="nl-email-input" aria-label="Email address" autocomplete="email">
+          <input type="hidden" name="embed" value="1">
+          <button type="submit" class="nl-submit-btn">GET THE BRIEFING</button>
+        </form>
         <div class="nl-privacy">We respect your privacy. Unsubscribe at any time.</div>
       </div>
 

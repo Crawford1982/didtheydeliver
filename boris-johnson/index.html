@@ -96,7 +96,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="../css/article.css?v=20261213i">
+  <link rel="stylesheet" href="../css/article.css?v=20261213k">
   <style>:root { --party-color: #1565c0; }</style>
 </head>
 <body>
@@ -264,7 +264,19 @@
       <div class="newsletter-box">
         <h3>Get Updates on Broken Promises</h3>
         <p>We track whether Prime Ministers deliver on their promises. Get notified when new pledges are broken or kept.</p>
-        <p style="font-size:12px;color:#8fa8bd;">Newsletter coming soon.</p>
+        <form
+          class="nl-form-main"
+          action="https://buttondown.com/api/emails/embed-subscribe/didtheydeliver"
+          method="post"
+          target="_blank"
+          aria-label="Newsletter signup form">
+          <input type="email" name="email" placeholder="your@email.com" required
+                 class="nl-email-input" aria-label="Email address"
+                 autocomplete="email">
+          <input type="hidden" name="embed" value="1">
+          <button type="submit" class="nl-submit-btn">GET THE BRIEFING</button>
+        </form>
+        
       </div>
 
       <div class="dashboard-cta">

@@ -727,3 +727,51 @@ main td a:not(.dc-btn):not(.pm-link) {
   margin-bottom: 24px;
 }
 .table-wrap .pledge-table { margin-bottom: 0; }
+
+/* ─── NEWSLETTER FORM (Buttondown embed) ─────────────────── */
+.nl-form-main {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 14px 0 10px;
+  align-items: stretch;
+}
+.nl-email-input {
+  flex: 1 1 220px;
+  min-width: 0;
+  background: var(--bg2);
+  border: 1px solid var(--b2);
+  color: var(--t1);
+  font-family: var(--sans);
+  font-size: 14px;
+  padding: 11px 13px;
+  border-radius: 3px;
+}
+.nl-email-input::placeholder { color: #7ba0bd; }
+.nl-email-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(0,207,255,.18);
+}
+.nl-submit-btn {
+  flex: 0 0 auto;
+  background: var(--accent);
+  color: #05080c;
+  border: 0;
+  font-family: var(--cond);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: .06em;
+  padding: 11px 20px;
+  cursor: pointer;
+  border-radius: 3px;
+  text-transform: uppercase;
+}
+.nl-submit-btn:hover { background: #4ddcff; }
+.nl-privacy {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: .06em;
+  color: var(--t3);
+  margin-top: 4px;
+}
