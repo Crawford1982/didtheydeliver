@@ -647,6 +647,32 @@ a:hover { text-decoration: underline; }
 .sources-note a { color: var(--t3); }
 .sources-note a:hover { color: var(--accent); }
 
+/* Verifiable source links — every claim on the page should be checkable */
+.sources-note .src-links {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--b1);
+  line-height: 2;
+}
+.sources-note .src-lbl {
+  color: var(--t2);
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  margin-right: 4px;
+}
+.sources-note .src-links a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(56, 189, 248, .35);
+  padding-bottom: 1px;
+  white-space: nowrap;
+}
+.sources-note .src-links a:hover {
+  color: #fff;
+  border-bottom-color: #fff;
+  text-decoration: none;
+}
+
 /* ─── FOOTER ──────────────────────────────────────────────── */
 .art-footer {
   background: var(--bg2);

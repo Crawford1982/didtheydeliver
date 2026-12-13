@@ -101,7 +101,7 @@
       { key: 'cpi',           icon: '📈', context: 'Target: 2.0%' },
       { key: 'nhs_rtt',       icon: '🏥', context: 'Baseline: 7.54M (Jul 2024)' },
       { key: 'boe_rate',      icon: '🏦', context: 'Set by Bank of England' },
-      { key: 'net_migration', icon: '🌍', context: 'Record peak: 764K (2023)' },
+      { key: 'net_migration', icon: '🌍', context: 'Record peak: 944K (YE Mar 2023)' },
       { key: 'house_prices',  icon: '🏠', context: 'Up 63% since 2010' },
       { key: 'energy_cap',    icon: '⚡', context: 'Starmer pledged -£300' },
       { key: 'gdp_growth',    icon: '📊', context: 'Target: consistent growth' },

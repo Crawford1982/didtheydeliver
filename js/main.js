@@ -388,7 +388,7 @@ function switchView(v, el) {
 function buildDataView() {
   const s = typeof STATS !== 'undefined' ? STATS : {
     brokenTotal: PMS.reduce((sum, p) => sum + p.broken, 0),
-    nhsWaiting: '7.54M', netMigration: '204,000', cpi: '3.0%', housePrice: '£285,000',
+    nhsWaiting: '7.40M', netMigration: '77,000', cpi: '3.6%', housePrice: '£272,000',
     threatLevel: 'SUBSTANTIAL', labourBroken: 119, conBroken: 128, pctKept: 38, pctPartial: 24,
     nhsAvgWeeks: 63, nhsTargetWeeks: 18, nhsChangeSince2010: '+350%', migTarget10k: '~10K', migPeak: '944K',
     lastUpdated: '—'
