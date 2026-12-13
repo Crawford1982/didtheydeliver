@@ -586,7 +586,7 @@ function addDataMarkers() {
       html: '<div style="width:9px;height:9px;border-radius:50%;background:#38bdf8;border:1.5px solid rgba(255,255,255,.5);box-shadow:0 0 8px rgba(56,189,248,.8);"></div>',
       className: '', iconSize: [9, 9], iconAnchor: [4, 4]
     });
-    L.marker([p.lat, p.lng], { icon }).bindPopup(`<div>
+    L.marker([p.lat, p.lng], { icon, title: `${p.city} NHS waiting time`, alt: `${p.city} NHS waiting time` }).bindPopup(`<div>
       <div class="pu-title" style="color:#38bdf8">NHS — ${p.city}</div>
       <div class="pu-row"><span>Average wait</span><span class="pu-v" style="color:#ff2d4e">${p.wait}</span></div>
       <div class="pu-row"><span>18-week target</span><span class="pu-v" style="color:#ff9500">MISSED</span></div>
@@ -605,7 +605,7 @@ function addDataMarkers() {
       html: '<div style="width:9px;height:9px;border-radius:50%;background:#ff2d4e;border:1.5px solid rgba(255,255,255,.5);box-shadow:0 0 8px rgba(255,45,78,.8);"></div>',
       className: '', iconSize: [9, 9], iconAnchor: [4, 4]
     });
-    L.marker([p.lat, p.lng], { icon }).bindPopup(`<div>
+    L.marker([p.lat, p.lng], { icon, title: `${p.city} NHS waiting time`, alt: `${p.city} NHS waiting time` }).bindPopup(`<div>
       <div class="pu-title" style="color:#ff2d4e">Broken Pledge</div>
       <div class="pu-party">${p.pm}</div>
       <div class="pu-row"><span>Promise</span><span class="pu-v">${p.p}</span></div>

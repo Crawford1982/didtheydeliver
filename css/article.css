@@ -22,8 +22,8 @@
   --snp:    #f5c518;
   --lib:    #fa8c00;
   --t1:     #b0c8de;
-  --t2:     #3d6b88;
-  --t3:     #1e3d52;
+  --t2:     #6f9cbb;
+  --t3:     #5b86a6;
   --mono:   'Share Tech Mono', monospace;
   --hero:   'Bebas Neue', sans-serif;
   --cond:   'Barlow Condensed', sans-serif;
@@ -170,7 +170,7 @@ a:hover { text-decoration: underline; }
 }
 .breadcrumb a { color: var(--t3); text-decoration: none; }
 .breadcrumb a:hover { color: var(--accent); }
-.breadcrumb span { color: var(--b3); }
+.breadcrumb span { color: var(--t2); }
 
 /* ─── PM HEADER ──────────────────────────────────────────── */
 .pm-header {
@@ -634,6 +634,19 @@ a:hover { text-decoration: underline; }
 }
 .dashboard-cta .dc-btn:hover { background: rgba(0,207,255,.18); text-decoration: none; }
 
+/* Inline body links must be distinguishable without colour alone (WCAG 1.4.1) */
+.art-body a,
+.verdict-box a,
+.dashboard-cta p a,
+.newsletter-box p a,
+.callout-quotes a,
+.pm-subtitle a,
+.about-section p a,
+.about-body a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 /* ─── SOURCES ────────────────────────────────────────────── */
 .sources-note {
   font-family: var(--mono);
@@ -695,4 +708,14 @@ a:hover { text-decoration: underline; }
   .pledge-table th, .pledge-table td { padding: 10px 8px; }
   .art-nav .nav-links { display: none; }
   .pm-stats-row { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* Any link sitting inside running prose is underlined, so it is not
+   distinguished by colour alone (WCAG 1.4.1). Nav, breadcrumb, cards,
+   buttons and the source-link list keep their own styling. */
+main p a:not(.dc-btn):not(.pm-link),
+main li a:not(.dc-btn):not(.pm-link),
+main td a:not(.dc-btn):not(.pm-link) {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }

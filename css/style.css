@@ -21,8 +21,8 @@
   --lib: #fa8c00;
   --ref: #00cfff;
   --t1: #b0c8de;
-  --t2: #3d6b88;
-  --t3: #1e3d52;
+  --t2: #9db4c8;
+  --t3: #5b86a6;
   --t4: #0f2030;
   --mono: 'Share Tech Mono', monospace;
   --hero: 'Bebas Neue', sans-serif;
@@ -165,7 +165,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
   gap: 1px;
   white-space: nowrap;
 }
-.nchip-l { font-family: var(--mono); font-size: 6.5px; color: var(--t3); letter-spacing: .1em; text-transform: uppercase; }
+.nchip-l { font-family: var(--mono); font-size: 6.5px; color: #7ba0bd; letter-spacing: .1em; text-transform: uppercase; }
 .nchip-v { font-family: var(--mono); font-size: 11px; color: var(--red); }
 .nchip-v.g { color: var(--green); }
 .nchip-v.a { color: var(--amber); }
@@ -1019,7 +1019,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
   transition: border-color .2s, color .2s;
 }
 .seo-links a:hover { border-color: var(--accent); color: #fff; }
-.footer-sep { color: #334155; margin: 0 4px; }
+.footer-sep { color: #8fa8bd; margin: 0 4px; }
 
 /* ============================================================
    NEWSLETTER SECTION
@@ -1072,7 +1072,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
   transition: border-color .2s;
 }
 .nl-email-input:focus { border-color: var(--accent); }
-.nl-email-input::placeholder { color: #334155; }
+.nl-email-input::placeholder { color: #8fa8bd; }
 .nl-submit-btn {
   background: var(--accent);
   color: #fff;
@@ -1090,7 +1090,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
 .nl-submit-btn:hover { background: #a82330; }
 .nl-small {
   font-size: 10px;
-  color: #334155;
+  color: #8fa8bd;
   margin: 0;
 }
 
@@ -1126,7 +1126,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
-  color: #64748b;
+  color: #9db4c8;
 }
 .sc-meta {
   display: flex;
@@ -1148,7 +1148,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
 .sc-updated {
   font-family: 'Share Tech Mono', monospace;
   font-size: 9px;
-  color: #334155;
+  color: #8fa8bd;
 }
 .sc-table-wrap { overflow-x: auto; }
 .sc-table {
@@ -1162,7 +1162,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 9px;
   letter-spacing: 1px;
-  color: #334155;
+  color: #8fa8bd;
   border-bottom: 1px solid #0f1c2c;
   white-space: nowrap;
 }
@@ -1177,7 +1177,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
 .sc-table tr:last-child td { border-bottom: none; }
 .sc-table tr:hover td { background: #070e1a; }
 .sc-pledge { color: #e2e8f0 !important; font-weight: 600; min-width: 200px; }
-.sc-target { color: #64748b !important; min-width: 150px; }
+.sc-target { color: #9db4c8 !important; min-width: 150px; }
 .sc-current { min-width: 200px; }
 .sc-status {
   font-family: 'Barlow Condensed', sans-serif !important;
@@ -1188,10 +1188,10 @@ button.sbtn { min-height: 28px; min-width: 44px; }
 .sc-source-note {
   padding: 6px 12px;
   font-size: 9px;
-  color: #1e2d40;
+  color: #8fa8bd;
   font-family: 'Share Tech Mono', monospace;
 }
-.sc-source-note a { color: #334155; }
+.sc-source-note a { color: #8fa8bd; }
 
 /* ============================================================
    LIVE DATA CARDS GRID (in data view)
@@ -1218,7 +1218,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 9px;
   letter-spacing: 1px;
-  color: #334155;
+  color: #8fa8bd;
   text-transform: uppercase;
   margin-bottom: 2px;
 }
@@ -1235,7 +1235,7 @@ button.sbtn { min-height: 28px; min-width: 44px; }
 }
 .live-card-context {
   font-size: 9px;
-  color: #334155;
+  color: #8fa8bd;
   margin-top: 3px;
   line-height: 1.3;
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UK Pledge Tracker: Did They Deliver? Check All PM Promises 1997–2026</title>
+  <title>UK Pledge Tracker: Every PM's Promises vs Reality</title>
   <meta name="description" content="Check if they delivered: compare all 8 UK PMs' broken vs kept promises. Blair 22 broken, Johnson 24 broken, Starmer 7 broken. NHS, migration, inflation data. Free tool.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://didtheydeliver.co.uk/pledge-tracker/">
@@ -18,7 +18,7 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://didtheydeliver.co.uk/pledge-tracker/">
-  <meta property="og:title" content="UK Pledge Tracker: Did They Deliver? Check All PM Promises">
+  <meta property="og:title" content="UK Pledge Tracker: Every PM's Promises vs Reality">
   <meta property="og:description" content="Check if they delivered: compare all 8 UK PMs' broken vs kept promises. Blair 22 broken, Johnson 24 broken, Starmer 7 broken. NHS, migration, inflation data.">
   <meta property="og:image" content="https://didtheydeliver.co.uk/img/og.png">
   <meta property="og:site_name" content="Did They Deliver?">
@@ -26,7 +26,7 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Did They Deliver? UK PM Pledge Tracker">
+  <meta name="twitter:title" content="UK Pledge Tracker: Every PM's Promises vs Reality">
   <meta name="twitter:description" content="Check if they delivered: 8 UK PMs compared. Blair 22 broken, Johnson 24 broken. NHS, migration, inflation data. Free tool.">
   <meta name="twitter:image" content="https://didtheydeliver.co.uk/img/og.png">
 
@@ -140,10 +140,40 @@
     }
 
     header {
-      background: linear-gradient(135deg, #05080c 0%, #1a2332 100%);
+      background: #05080c;
+      background: #05080c;
+      background-image: linear-gradient(135deg, #05080c 0%, #1a2332 100%);
       color: white;
       padding: 60px 20px;
       text-align: center;
+    }
+
+    .pt-nav {
+      background: #05080c;
+      border-bottom: 1px solid #1e3a5f;
+      padding: 10px 16px;
+    }
+
+    .pt-nav ul {
+      list-style: none;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 18px;
+    }
+
+    .pt-nav a {
+      text-decoration: none;
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.85em;
+      letter-spacing: .02em;
+    }
+
+    .pt-nav a:hover,
+    .pt-nav a.active {
+      color: #38bdf8;
     }
 
     header h1 {
@@ -202,7 +232,7 @@
     }
 
     .stat-card p {
-      color: #555;
+      color: #222222;
       font-size: 0.95em;
     }
 
@@ -285,12 +315,12 @@
     }
 
     .status-broken {
-      color: #d9534f;
+      color: #b02a26;
       font-weight: 600;
     }
 
     .status-kept {
-      color: #5cb85c;
+      color: #2e7d32;
       font-weight: 600;
     }
 
@@ -327,7 +357,7 @@
     }
 
     .faq-item p {
-      color: #555;
+      color: #222222;
       line-height: 1.8;
     }
 
@@ -352,7 +382,7 @@
 
     .data-sources li {
       padding: 8px 0;
-      color: #555;
+      color: #222222;
     }
 
     .data-sources a {
@@ -368,7 +398,8 @@
       max-width: 900px;
       margin: 40px auto;
       padding: 40px 30px;
-      background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+      background: #0053a8;
+      background-image: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
       color: white;
       border-radius: 8px;
       text-align: center;
@@ -411,8 +442,9 @@
     }
 
     footer a {
-      color: #0099ff;
-      text-decoration: none;
+      color: #6ec1ff;
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
 
     footer a:hover {
@@ -436,15 +468,67 @@
         padding: 10px;
       }
     }
+      /* links inside running text must not rely on colour alone */
+    main p a, main li a, main td a, main strong a {
+      color: #0a3d91;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .pt-nav a, .pt-nav a:hover { text-decoration: none !important; }
+    .cta-section a, .comparison-controls a { text-decoration: underline; }
+
+    /* prose links: clearly distinct colour + underline (WCAG 1.4.1) */
+    /* buttons inside <p> still count as in-text for axe: underline them too */
+    main p a.cta-button, main p a[href^="#"] {
+      text-decoration: underline !important;
+    }
+    main p a, main li a, main li strong a, main td a, main strong a {
+      color: #0064e6 !important;
+      text-decoration: underline !important;
+      text-underline-offset: 2px;
+    }
+    /* on dark/coloured blocks, keep links white with a dark shadow */
+    .cta-section a, .cta-section a:visited, header a {
+      color: #ffffff !important;
+      text-decoration: underline !important;
+    }
+    /* buttons: dark text on the light CTA, no underline */
+    .cta-section .cta-button, header a[href^="#"] {
+      color: #05080c !important;
+      text-decoration: none !important;
+    }
+    .cta-section .cta-button { background: #ffffff !important; }
+    header a[href^="#"] { background: #38bdf8 !important; }
   </style>
 </head>
 <body>
+
+  <nav class="pt-nav" aria-label="Primary">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/andy-burnham/">Burnham</a></li>
+      <li><a href="/keir-starmer/">Starmer</a></li>
+      <li><a href="/boris-johnson/">Johnson</a></li>
+      <li><a href="/rishi-sunak/">Sunak</a></li>
+      <li><a href="/liz-truss/">Truss</a></li>
+      <li><a href="/theresa-may/">May</a></li>
+      <li><a href="/david-cameron/">Cameron</a></li>
+      <li><a href="/gordon-brown/">Brown</a></li>
+      <li><a href="/tony-blair/">Blair</a></li>
+      <li><a href="/nhs-waiting-list/">NHS</a></li>
+      <li><a href="/uk-net-migration/">Migration</a></li>
+      <li><a href="/uk-inflation/">Inflation</a></li>
+      <li><a href="/uk-cost-of-living/">Cost of Living</a></li>
+      <li><a href="/pledge-tracker/" class="active">Pledge Tracker</a></li>
+      <li><a href="/compare-prime-ministers/">Compare</a></li>
+    </ul>
+  </nav>
 
   <header>
     <h1>Did They Deliver?</h1>
     <p style="font-size:1.3em;margin-bottom:8px;font-weight:600">Check Every UK PM's Promises vs Reality (1997–2026)</p>
     <p>Blair, Brown, Cameron, May, Johnson, Truss, Sunak, Starmer — 247 Broken Promises Tracked</p>
-    <a href="#comparison-table" style="display:inline-block;margin-top:20px;padding:14px 36px;background:#38bdf8;color:#05080c;text-decoration:none;border-radius:4px;font-weight:700;font-size:1.1em;transition:all 0.2s">VIEW COMPARISON TABLE ↓</a>
+    <a href="#comparison-table" style="display:inline-block;margin-top:20px;padding:14px 36px;background:#38bdf8;color:#05080c;border-radius:4px;font-weight:700;font-size:1.1em;transition:all 0.2s">VIEW COMPARISON TABLE ↓</a>
   </header>
 
   <main>
@@ -488,14 +572,14 @@
         For a dedicated side-by-side report across pledges, economy, and records, use our full comparison page. The table below links to each PM's individual pledge breakdown (same methodology on every page).
       </p>
       <p style="text-align: center; margin: 0;">
-        <a href="/compare-prime-ministers/" class="cta-button" style="background: #0066cc; color: #fff;">Open full PM comparison report →</a>
+        <a href="/compare-prime-ministers/" class="cta-button" style="background: #ffffff; color: #0a3d91; border: 1px solid #0a3d91;">Open full PM comparison report →</a>
       </p>
     </section>
 
     <!-- Comparison Table -->
     <section class="comparison-table" id="comparison-table">
       <h2>All Prime Ministers Compared (1997–Present)</h2>
-      <p style="font-size: 0.9em; color: #555; margin-bottom: 16px;">
+      <p style="font-size: 0.9em; color: #222222; margin-bottom: 16px;">
         Pledge counts match each PM's full page on this site (tracked pledges, same methodology). Migration and NHS cells are indicative peaks / context — see each PM article for sources and dates.
       </p>
       <table>
