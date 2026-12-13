@@ -1,119 +1,143 @@
 {
-  "updated": "2026-12-12T22:55:43Z",
-  "updated_readable": "12 December 2026",
+  "updated": "2026-12-13T10:16:50Z",
+  "updated_readable": "13 December 2026",
   "stats": {
     "cpi": {
-      "value": 2.8,
-      "display": "2.8%",
-      "period": "Feb 2026",
+      "value": 3.6,
+      "display": "3.6%",
+      "period": "Oct 2026",
       "label": "CPI Inflation",
-      "color": "g",
-      "source": "ONS MM23/D7G7",
-      "stale": true
+      "color": "a",
+      "source": "ONS D7G7 (MM23)",
+      "stale": false
     },
     "unemployment": {
-      "value": 4.4,
-      "display": "4.4%",
-      "period": "Dec 2025",
+      "value": 4.6,
+      "display": "4.6%",
+      "period": "Aug 2026",
       "label": "Unemployment",
       "color": "a",
-      "source": "ONS LMS/MGSX",
-      "stale": true
+      "source": "ONS MGSX (LMS)",
+      "stale": false
     },
     "house_prices": {
-      "value": 268000,
-      "display": "£268K",
-      "period": "Dec 2025",
+      "value": 272642,
+      "display": "£272K",
+      "period": "2026-09",
       "label": "Avg House Price",
       "color": "a",
-      "source": "ONS UKHPI",
-      "stale": true
+      "source": "HM Land Registry UKHPI",
+      "stale": false
     },
     "gdp_growth": {
-      "value": 0.1,
-      "display": "+0.1%",
-      "period": "Q4 2025",
+      "value": 0.5,
+      "display": "+0.5%",
+      "period": "Q2 2026",
       "label": "GDP Growth (QoQ)",
-      "color": "a",
-      "source": "ONS QNA/IHYQ",
-      "stale": true
+      "color": "g",
+      "source": "ONS IHYQ (QNA)",
+      "stale": false
     },
     "boe_rate": {
-      "value": 4.5,
-      "display": "4.50%",
-      "period": "Mar 2026",
+      "value": 4.0,
+      "display": "4.00%",
+      "period": "10 Dec 2026",
       "label": "BoE Base Rate",
       "color": "a",
-      "source": "Bank of England IUMABEDR",
-      "stale": true
+      "source": "Bank of England IUDBEDR",
+      "stale": false
     },
     "net_migration": {
-      "value": 204000,
-      "display": "204K/yr",
-      "period": "YE Jun 2025 (prov.)",
+      "value": 77000,
+      "display": "77,000/yr",
+      "period": "YE June 2026",
       "label": "Net Migration",
-      "color": "a",
-      "source": "ONS MIG/DJZN",
-      "stale": true
+      "color": "g",
+      "source": "ONS LTIM (provisional)",
+      "stale": false
     },
     "nhs_rtt": {
-      "value": 7100000,
-      "display": "7.10M",
-      "period": "Jan 2026",
+      "value": 7396728,
+      "display": "7.40M",
+      "period": "Oct 2026",
       "label": "NHS RTT Waiting",
       "color": "r",
       "source": "NHS England RTT",
-      "stale": true
+      "stale": false
     },
     "energy_cap": {
-      "value": 1641,
-      "display": "£1,641/yr",
-      "period": "Current quarter",
+      "value": 1723,
+      "display": "£1,723/yr",
+      "period": "Oct–Dec 2026",
       "label": "Energy Price Cap",
       "color": "a",
       "source": "Ofgem",
-      "stale": true
+      "stale": false
     }
   },
   "pledges": [
     {
-      "pm": "starmer",
-      "pledge": "No tax rises on working people",
-      "target": "No increase",
-      "current": "Employer NI up 1.2pp from Apr 2025",
-      "status": "broken",
-      "source": "HM Treasury Budget 2024"
+      "pm": "burnham",
+      "pledge": "Remove VAT from domestic electricity bills",
+      "target": "Cut household electricity costs",
+      "current": "Took effect 1 Oct 2026. ~£45/yr typical; temporary, funded to March only",
+      "status": "kept",
+      "source": "HM Treasury / GOV.UK"
     },
     {
-      "pm": "starmer",
-      "pledge": "Cut energy bills by £300",
-      "target": "£1,268/yr cap",
-      "current": "Cap is £1,641/yr — £373 above target",
+      "pm": "burnham",
+      "pledge": "End rough sleeping in England",
+      "target": "Route off the streets by Christmas 2026",
+      "current": "£442m package announced Aug 2026 — outcome pending",
+      "status": "partial",
+      "source": "GOV.UK"
+    },
+    {
+      "pm": "burnham",
+      "pledge": "£2 bus fare cap outside London",
+      "target": "Capped single fares from Jan 2027",
+      "current": "Announced; not yet in force",
+      "status": "partial",
+      "source": "DfT"
+    },
+    {
+      "pm": "burnham",
+      "pledge": "Biggest council housebuilding programme since the war",
+      "target": "Large-scale council home delivery",
+      "current": "Committed in first speech; allocations only so far",
+      "status": "partial",
+      "source": "GOV.UK"
+    },
+    {
+      "pm": "burnham",
+      "pledge": "Unfreeze the tax personal allowance",
+      "target": "Unfreeze thresholds",
+      "current": "U-turn before taking office — 'difficult given the financial circumstances'",
       "status": "broken",
+      "source": "The Independent"
+    },
+    {
+      "pm": "burnham",
+      "pledge": "Ease the cost of living",
+      "target": "Lower household bills",
+      "current": "Energy cap £1,723/yr for Oct–Dec 2026, rising to £2,166 in Jan 2027",
+      "status": "partial",
       "source": "Ofgem"
     },
     {
-      "pm": "starmer",
-      "pledge": "40,000 extra NHS appointments per week",
-      "target": "Reduce waiting list from 7.54M",
-      "current": "7.10M waiting — falling from 7.54M baseline",
+      "pm": "burnham",
+      "pledge": "Cut NHS waiting lists",
+      "target": "92% within 18 weeks by 2029",
+      "current": "7.40M pathways waiting (Oct 2026)",
       "status": "partial",
       "source": "NHS England RTT"
     },
     {
-      "pm": "starmer",
-      "pledge": "Grow the economy",
-      "target": "Consistent positive GDP growth",
-      "current": "+0.1% QoQ (Q4 2025)",
-      "status": "partial",
-      "source": "ONS QNA"
-    },
-    {
-      "pm": "starmer",
-      "pledge": "Reduce overall net migration",
-      "target": "Significant reduction from 764,000 peak",
-      "current": "204K/yr (YE Jun 2025 (prov.)) — record was 764,000",
-      "status": "partial",
+      "pm": "burnham",
+      "pledge": "Control net migration",
+      "target": "Keep migration falling from the 944,000 peak",
+      "current": "77,000/yr (YE June 2026) — inherited trend, not a new policy",
+      "status": "kept",
       "source": "ONS LTIM"
     }
   ]

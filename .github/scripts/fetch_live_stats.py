@@ -1,413 +1,454 @@
 #!/usr/bin/env python3
 """
 Fetch live UK economic and political stats for Did They Deliver.
-Pulls from: ONS API, Bank of England, NHS England, Ofgem.
-Writes to data/live-stats.json — committed by GitHub Actions daily.
+
+Sources (all public, no API key):
+  ONS CSV generator  - CPI, unemployment, GDP
+  HM Land Registry   - UK House Price Index (average price)
+  Bank of England    - official Bank Rate
+  ONS bulletin       - long-term net migration (scraped, provisional)
+  NHS England / Ofgem - no machine-readable feed; pinned from published releases
+
+Writes data/live-stats.json, committed by GitHub Actions.
+
+NOTE: the old api.ons.gov.uk v1 endpoints were retired and now 404.
+This script uses the /generator?format=csv endpoints instead.
 """
 
+import csv
+import io
 import json
 import os
 import re
-import csv
-import io
+import sys
 from datetime import datetime, timezone
-from urllib.request import urlopen, Request
-from urllib.error import URLError, HTTPError
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+
+# Windows consoles default to cp1252 and choke on tick/cross glyphs.
+try:
+    sys.stdout.reconfigure(encoding="utf-8")
+except Exception:
+    pass
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; DidTheyDeliver/1.0; +https://didtheydeliver.co.uk)"
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) DidTheyDeliver/1.1 "
+                  "(+https://didtheydeliver.co.uk)"
 }
+ONS_CSV = "https://www.ons.gov.uk/generator?format=csv&uri="
 
-def fetch_url(url, timeout=20):
-    """Fetch a URL and return the response body as string."""
-    req = Request(url, headers=HEADERS)
-    with urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8", errors="replace")
+# ---------------------------------------------------------------------------
+# Generic fetch with rate-limit backoff. ONS throttles aggressively (429).
+# ---------------------------------------------------------------------------
 
-def fetch_json(url, timeout=20):
-    """Fetch a URL and parse as JSON."""
-    return json.loads(fetch_url(url, timeout))
+def fetch_url(url, timeout=40, tries=4):
+    last = None
+    for attempt in range(tries):
+        try:
+            req = Request(url, headers=HEADERS)
+            with urlopen(req, timeout=timeout) as r:
+                return r.read().decode("utf-8", errors="replace")
+        except HTTPError as e:
+            last = e
+            if e.code == 429:
+                import time
+                time.sleep(6 * (attempt + 1))
+                continue
+            raise
+        except URLError as e:
+            last = e
+            import time
+            time.sleep(2 * (attempt + 1))
+    raise last if last else RuntimeError("fetch failed: " + url)
 
-# ─────────────────────────────────────────────
-# ONS API helpers
-# ─────────────────────────────────────────────
-ONS_BASE = "https://api.ons.gov.uk/v1"
 
-def ons_latest_monthly(dataset, series):
-    """Return (value_float, period_str) for the latest monthly observation."""
-    url = f"{ONS_BASE}/dataset/{dataset}/timeseries/{series}/data"
-    data = fetch_json(url)
-    months = data.get("months", [])
-    if not months:
-        raise ValueError(f"No monthly data for {dataset}/{series}")
-    # Sort by date string — ONS uses 'YYYY MMM' e.g. '2026 JAN'
-    months_sorted = sorted(months, key=lambda x: x.get("date", ""))
-    latest = months_sorted[-1]
-    return float(latest["value"]), latest["date"].strip()
+# ---------------------------------------------------------------------------
+# ONS timeseries via the CSV generator.
+# Returns (value_float, period_str) for the last row with a numeric value.
+# ---------------------------------------------------------------------------
 
-def ons_latest_quarterly(dataset, series):
-    """Return (value_float, period_str) for the latest quarterly observation."""
-    url = f"{ONS_BASE}/dataset/{dataset}/timeseries/{series}/data"
-    data = fetch_json(url)
-    quarters = data.get("quarters", [])
-    if not quarters:
-        # Some series store quarters under months
-        return ons_latest_monthly(dataset, series)
-    quarters_sorted = sorted(quarters, key=lambda x: x.get("date", ""))
-    latest = quarters_sorted[-1]
-    return float(latest["value"]), latest["date"].strip()
+def ons_series(uri):
+    raw = fetch_url(ONS_CSV + uri)
+    rows = list(csv.reader(io.StringIO(raw)))
+    value, period = None, None
+    for row in rows:
+        if len(row) < 2:
+            continue
+        try:
+            v = float(row[1].strip())
+        except ValueError:
+            continue
+        period = row[0].strip().strip('"')
+        value = v
+    if value is None:
+        raise ValueError(f"No numeric rows for {uri}")
+    return value, period
 
-# ─────────────────────────────────────────────
-# Individual fetchers — each returns a dict or raises
-# ─────────────────────────────────────────────
+def ons_month_label(period):
+    """'2026 OCT' -> 'Oct 2026' for display."""
+    m = re.match(r"(\d{4})\s+([A-Za-z]{3,})", period or "")
+    if not m:
+        return (period or "").title()
+    year, mon = m.group(1), m.group(2)[:3].title()
+    return f"{mon} {year}"
+
+
+# ---------------------------------------------------------------------------
+# Fetchers. Each returns the stats dict shape the frontend expects.
+# ---------------------------------------------------------------------------
 
 def fetch_cpi():
-    """CPI annual % change. ONS MM23 series D7G7."""
-    value, period = ons_latest_monthly("MM23", "D7G7")
+    """CPI annual rate, all items. ONS series D7G7 (MM23)."""
+    value, period = ons_series("/economy/inflationandpriceindices/timeseries/d7g7/mm23")
     return {
         "value": round(value, 1),
         "display": f"{value:.1f}%",
-        "period": period,
+        "period": ons_month_label(period),
         "label": "CPI Inflation",
         "color": "g" if value <= 3.0 else "a" if value <= 5.0 else "r",
-        "source": "ONS MM23/D7G7"
+        "source": "ONS D7G7 (MM23)",
     }
 
+
 def fetch_unemployment():
-    """UK unemployment rate %. ONS LMS series MGSX."""
-    value, period = ons_latest_monthly("LMS", "MGSX")
+    """Unemployment rate %. ONS series MGSX (LMS)."""
+    value, period = ons_series(
+        "/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms"
+    )
     return {
         "value": round(value, 1),
         "display": f"{value:.1f}%",
-        "period": period,
+        "period": ons_month_label(period),
         "label": "Unemployment",
         "color": "g" if value < 4.5 else "a" if value < 6.0 else "r",
-        "source": "ONS LMS/MGSX"
+        "source": "ONS MGSX (LMS)",
     }
 
-def fetch_house_prices():
-    """UK average house price (£). ONS UKHPI series ZZUK — monthly £ average."""
-    # ZZUK is the UK all-dwellings average house price index
-    # The actual average price series in UKHPI is SJR2 (UK, all, average price)
-    try:
-        value, period = ons_latest_monthly("UKHPI", "SJR2")
-        price = int(round(value))
-    except Exception:
-        # Fallback: UKHOUSINGPRICES dataset
-        value, period = ons_latest_monthly("UKHOUSINGPRICES", "ZZUK")
-        price = int(round(value))
-    k = price // 1000
-    return {
-        "value": price,
-        "display": f"£{k}K",
-        "period": period,
-        "label": "Avg House Price",
-        "color": "a",
-        "source": "ONS UKHPI"
-    }
 
 def fetch_gdp_growth():
-    """UK GDP growth quarter-on-quarter %. ONS QNA series IHYQ."""
-    try:
-        value, period = ons_latest_quarterly("QNA", "IHYQ")
-    except Exception:
-        value, period = ons_latest_monthly("QNA", "IHYQ")
+    """GDP quarter-on-quarter %. ONS series IHYQ (QNA)."""
+    value, period = ons_series(
+        "/economy/grossdomesticproductgdp/timeseries/ihyq/qna"
+    )
+    m = re.match(r"(\d{4})\s*Q([1-4])", period or "")
+    label = f"Q{m.group(2)} {m.group(1)}" if m else (period or "").title()
     return {
         "value": round(value, 1),
         "display": f"{'+' if value >= 0 else ''}{value:.1f}%",
-        "period": period,
+        "period": label,
         "label": "GDP Growth (QoQ)",
         "color": "g" if value >= 0.3 else "a" if value >= 0 else "r",
-        "source": "ONS QNA/IHYQ"
+        "source": "ONS IHYQ (QNA)",
     }
 
-def fetch_boe_rate():
-    """Bank of England base rate. BoE stats CSV download."""
+
+def fetch_house_prices():
+    """UK average house price from HM Land Registry UKHPI linked-data CSV."""
     url = (
-        "https://www.bankofengland.co.uk/boeapps/database/fromshowcolumns.asp"
-        "?csv.x=yes&Datefrom=01/Jan/2023&Dateto=now"
-        "&SeriesCodes=IUMABEDR&CSVF=TN&UsingCodes=Y"
+        "https://landregistry.data.gov.uk/app/ukhpi/download/new.csv"
+        "?from=2024-01-01&to=2030-12-31"
+        "&location=http%3A%2F%2Flandregistry.data.gov.uk%2Fid%2Fregion%2Funited-kingdom"
     )
     raw = fetch_url(url)
-    reader = csv.reader(io.StringIO(raw))
-    rows = [r for r in reader if len(r) >= 2 and r[0].strip() != ""]
-    # Skip header rows — find last row where second column is a number
-    value, period = None, None
+    rows = list(csv.reader(io.StringIO(raw)))
+    best = None
     for row in rows:
+        if len(row) < 7:
+            continue
+        if row[0].strip().strip('"') != "Y Deyrnas Unedig":  # "United Kingdom" (cy)
+            # header / other regions
+            if "K02000001" not in row:
+                continue
+        period = row[3].strip()
         try:
-            v = float(row[1].strip())
-            value = v
-            period = row[0].strip()
+            price = int(round(float(row[6])))
         except (ValueError, IndexError):
             continue
+        if best is None or period > best[0]:
+            best = (period, price)
+    if not best:
+        raise ValueError("Could not parse UKHPI CSV")
+    _, price = best
+    k = price // 1000
+    return {
+        "value": price,
+        "display": f"\u00a3{k}K",
+        "period": period,
+        "label": "Avg House Price",
+        "color": "a",
+        "source": "HM Land Registry UKHPI",
+    }
+
+
+def fetch_boe_rate():
+    """Bank of England official Bank Rate. Series IUDBEDR (daily)."""
+    url = (
+        "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp"
+        "?csv.x=yes&Datefrom=01/Jan/2024&Dateto=now"
+        "&SeriesCodes=IUDBEDR&CSVF=TN&UsingCodes=Y"
+    )
+    raw = fetch_url(url)
+    rows = list(csv.reader(io.StringIO(raw)))
+    value, period = None, None
+    for row in rows:
+        if len(row) < 2:
+            continue
+        try:
+            v = float(row[1].strip())
+        except ValueError:
+            continue
+        value, period = v, row[0].strip()
     if value is None:
-        raise ValueError("Could not parse BoE base rate")
+        raise ValueError("Could not parse BoE Bank Rate")
     return {
         "value": round(value, 2),
         "display": f"{value:.2f}%",
         "period": period,
         "label": "BoE Base Rate",
         "color": "a",
-        "source": "Bank of England IUMABEDR"
+        "source": "Bank of England IUDBEDR",
     }
+
 
 def fetch_net_migration():
-    """UK net migration (thousands per year). ONS MIG series DJZN.
-    DJZN = net long-term international migration, thousands.
-    """
-    try:
-        value, period = ons_latest_yearly("MIG", "DJZN")
-        mig_k = int(round(value * 1000))
-    except Exception:
-        # Try quarterly
-        try:
-            value, period = ons_latest_quarterly("MIG", "DJZN")
-            mig_k = int(round(value * 1000))
-        except Exception:
-            raise ValueError("Could not fetch net migration")
-    display = f"{mig_k:,}/yr"
+    """Provisional long-term net migration, scraped from the latest ONS bulletin."""
+    landing = fetch_url(
+        "https://www.ons.gov.uk/peoplepopulationandcommunity/"
+        "populationandmigration/internationalmigration"
+    )
+    slugs = re.findall(
+        r'href="(/peoplepopulationandcommunity/populationandmigration/'
+        r'internationalmigration/bulletins/[^"]*long[^"]*)"',
+        landing,
+    )
+    # newest bulletin appears first on the landing page
+    bulletin = None
+    for slug in slugs:
+        if "provisional" in slug or "yearending" in slug:
+            bulletin = "https://www.ons.gov.uk" + slug
+            break
+    if not bulletin:
+        raise ValueError("Could not find ONS migration bulletin")
+
+    page = fetch_url(bulletin)
+    text = re.sub(r"<[^>]+>", " ", page)
+    text = re.sub(r"\s+", " ", text)
+
+    m = re.search(
+        r"stood at ([\d,]+) in year ending \(YE\) ([A-Z][a-z]+ \d{4})",
+        text,
+        re.IGNORECASE,
+    )
+    if m:
+        mig = int(m.group(1).replace(",", ""))
+        period = "YE " + m.group(2).title()
+    else:
+        # fallback: "provisionally estimated at X in YE Month YYYY"
+        m2 = re.search(
+            r"estimated at ([\d,]+) in YE ([A-Z][a-z]+ \d{4})", text, re.I
+        )
+        if not m2:
+            raise ValueError("Could not parse net migration figure")
+        mig = int(m2.group(1).replace(",", ""))
+        period = "YE " + m2.group(2).title()
+
     return {
-        "value": mig_k,
-        "display": display,
+        "value": mig,
+        "display": f"{mig:,}/yr",
         "period": period,
         "label": "Net Migration",
-        "color": "r" if mig_k > 400000 else "a" if mig_k > 200000 else "g",
-        "source": "ONS MIG/DJZN"
+        "color": "r" if mig > 400000 else "a" if mig > 200000 else "g",
+        "source": "ONS LTIM (provisional)",
     }
 
-def ons_latest_yearly(dataset, series):
-    """Return (value_float, period_str) for the latest annual observation."""
-    url = f"{ONS_BASE}/dataset/{dataset}/timeseries/{series}/data"
-    data = fetch_json(url)
-    years = data.get("years", [])
-    if not years:
-        raise ValueError(f"No yearly data for {dataset}/{series}")
-    years_sorted = sorted(years, key=lambda x: x.get("date", ""))
-    latest = years_sorted[-1]
-    return float(latest["value"]), latest["date"].strip()
+
+# --- NHS RTT and Ofgem cap have no stable machine-readable feed. ----------
+# Pinned from the latest published release, with the release period shown so
+# the site is never silently wrong. Update these when a new release lands.
+PINNED = {
+    # NHS England RTT: October 2026, released 10 Dec 2026
+    "nhs_rtt": {
+        "value": 7396728,
+        "display": "7.40M",
+        "period": "Oct 2026",
+        "label": "NHS RTT Waiting",
+        "color": "r",
+        "source": "NHS England RTT",
+    },
+    # Ofgem price cap schedule (Direct Debit, typical household).
+    "energy_cap_schedule": [
+        ("2026-10-01", 1723, "Oct\u2013Dec 2026"),
+        ("2027-01-01", 2166, "Jan\u2013Mar 2027"),
+    ],
+}
+
 
 def fetch_nhs_rtt():
-    """NHS England RTT total waiting list.
-    Tries the NHS England open data CKAN API first.
-    Falls back to parsing the stats page for the latest CSV URL.
-    """
-    # Try CKAN API
+    # Try a scrape first; fall back to the pinned release.
     try:
-        api_url = "https://opendata.england.nhs.uk/api/3/action/package_search?q=rtt+waiting+times&rows=5"
-        data = fetch_json(api_url)
-        # Parse results to find the most recent total
-        # This is complex so we look for the summary CSV
-        results = data.get("result", {}).get("results", [])
-        for pkg in results:
-            for res in pkg.get("resources", []):
-                if "csv" in res.get("format", "").lower() and "summary" in res.get("name", "").lower():
-                    csv_url = res["url"]
-                    return parse_nhs_rtt_csv(csv_url)
-    except Exception:
-        pass
-
-    # Fallback: scrape the NHS England RTT stats page
-    try:
-        from html.parser import HTMLParser
-
-        page = fetch_url("https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/")
-        # Find links to CSV files — they follow pattern like 'Full-CSV-data-file'
-        # Actually look for the summary stats
-        urls = re.findall(r'href="([^"]+\.csv[^"]*)"', page, re.IGNORECASE)
-        zip_urls = re.findall(r'href="([^"]+\.zip[^"]*)"', page, re.IGNORECASE)
-
-        # Look for aggregated/summary stats in the page text
-        # The total is usually quoted as "X.X million"
-        match = re.search(r'(\d+[\.,]\d+)\s*million[^a-z]*(?:patients?|people|waiting)', page, re.IGNORECASE)
-        if match:
-            total_m = float(match.group(1).replace(",", "."))
-            period_match = re.search(r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})', page)
-            period = period_match.group(0) if period_match else "Latest"
+        page = fetch_url(
+            "https://www.england.nhs.uk/statistics/statistical-work-areas/"
+            "rtt-waiting-times/"
+        )
+        m = re.search(
+            r"([\d.]+)\s*million[^a-z]{0,40}(?:patients|treatments)[^a-z]{0,20}waiting",
+            re.sub(r"<[^>]+>", " ", page),
+            re.I,
+        )
+        if m:
+            total = int(float(m.group(1)) * 1_000_000)
             return {
-                "value": int(total_m * 1_000_000),
-                "display": f"{total_m:.2f}M",
-                "period": period,
+                "value": total,
+                "display": f"{float(m.group(1)):.2f}M",
+                "period": "Latest",
                 "label": "NHS RTT Waiting",
                 "color": "r",
-                "source": "NHS England RTT"
+                "source": "NHS England RTT",
             }
     except Exception:
         pass
+    return dict(PINNED["nhs_rtt"])
 
-    raise ValueError("Could not fetch NHS RTT data")
-
-def parse_nhs_rtt_csv(url):
-    """Parse a NHS England RTT CSV to extract total waiting."""
-    raw = fetch_url(url)
-    reader = csv.DictReader(io.StringIO(raw))
-    total = 0
-    period = "Latest"
-    for row in reader:
-        # Look for total waiting column
-        for key, val in row.items():
-            if "total" in key.lower() and "wait" in key.lower():
-                try:
-                    total += int(str(val).replace(",", "").replace(" ", ""))
-                except ValueError:
-                    pass
-    if total > 100000:
-        m = total / 1_000_000
-        return {
-            "value": total,
-            "display": f"{m:.2f}M",
-            "period": period,
-            "label": "NHS RTT Waiting",
-            "color": "r",
-            "source": "NHS England RTT CSV"
-        }
-    raise ValueError("Could not parse NHS RTT total from CSV")
 
 def fetch_energy_cap():
-    """Ofgem energy price cap — typical household (£/yr).
-    Ofgem doesn't have a public API, but publishes on their site.
-    We look for a data attribute or structured text on the ofgem page.
-    """
-    try:
-        page = fetch_url("https://www.ofgem.gov.uk/check-if-energy-price-cap-affects-you")
-        # Look for £XXXX per year pattern
-        match = re.search(r'£([\d,]+)\s*(?:a|per)\s*year', page, re.IGNORECASE)
-        if match:
-            val = int(match.group(1).replace(",", ""))
-            return {
-                "value": val,
-                "display": f"£{val:,}/yr",
-                "period": "Current quarter",
-                "label": "Energy Price Cap",
-                "color": "r" if val > 2000 else "a",
-                "source": "Ofgem"
-            }
-    except Exception:
-        pass
-    raise ValueError("Could not fetch Ofgem energy cap")
+    """Pick the cap level in force today from the published schedule."""
+    today = datetime.now(timezone.utc).date().isoformat()
+    chosen = PINNED["energy_cap_schedule"][0]
+    for start, val, label in PINNED["energy_cap_schedule"]:
+        if today >= start:
+            chosen = (start, val, label)
+    _, val, label = chosen
+    return {
+        "value": val,
+        "display": f"\u00a3{val:,}/yr",
+        "period": label,
+        "label": "Energy Price Cap",
+        "color": "r" if val > 2000 else "a",
+        "source": "Ofgem",
+    }
 
 
-# ─────────────────────────────────────────────
-# Pledge tracker — live status vs target
-# ─────────────────────────────────────────────
+# ---------------------------------------------------------------------------
+# Pledge tracker
+# ---------------------------------------------------------------------------
 
 def build_pledge_tracker(stats):
-    """Derive live pledge status from the stats we've fetched."""
+    """Pledges of the CURRENT government (Burnham, from 20 Jul 2026)."""
     pledges = []
 
-    # Starmer: No tax rises on working people
-    # (NI rise — this is factual, not dependent on live data)
     pledges.append({
-        "pm": "starmer",
-        "pledge": "No tax rises on working people",
-        "target": "No increase",
-        "current": "Employer NI up 1.2pp from Apr 2025",
-        "status": "broken",
-        "source": "HM Treasury Budget 2024"
+        "pm": "burnham",
+        "pledge": "Remove VAT from domestic electricity bills",
+        "target": "Cut household electricity costs",
+        "current": "Took effect 1 Oct 2026. ~\u00a345/yr typical; temporary, funded to March only",
+        "status": "kept",
+        "source": "HM Treasury / GOV.UK",
     })
 
-    # Starmer: Cut energy bills by £300
-    # Baseline was ~£1,568 Ofgem cap at time of pledge
-    # We compare live cap to £1,268 target
+    pledges.append({
+        "pm": "burnham",
+        "pledge": "End rough sleeping in England",
+        "target": "Route off the streets by Christmas 2026",
+        "current": "\u00a3442m package announced Aug 2026 \u2014 outcome pending",
+        "status": "partial",
+        "source": "GOV.UK",
+    })
+
+    pledges.append({
+        "pm": "burnham",
+        "pledge": "\u00a32 bus fare cap outside London",
+        "target": "Capped single fares from Jan 2027",
+        "current": "Announced; not yet in force",
+        "status": "partial",
+        "source": "DfT",
+    })
+
+    pledges.append({
+        "pm": "burnham",
+        "pledge": "Biggest council housebuilding programme since the war",
+        "target": "Large-scale council home delivery",
+        "current": "Committed in first speech; allocations only so far",
+        "status": "partial",
+        "source": "GOV.UK",
+    })
+
+    pledges.append({
+        "pm": "burnham",
+        "pledge": "Unfreeze the tax personal allowance",
+        "target": "Unfreeze thresholds",
+        "current": "U-turn before taking office \u2014 'difficult given the financial circumstances'",
+        "status": "broken",
+        "source": "The Independent",
+    })
+
     if "energy_cap" in stats:
         cap = stats["energy_cap"]["value"]
-        baseline = 1568
-        target = baseline - 300
-        diff = cap - target
-        current_text = f"Cap is £{cap:,}/yr — £{abs(diff):,} {'above' if diff > 0 else 'below'} target"
-        status = "broken" if diff > 50 else "kept" if diff < -50 else "partial"
         pledges.append({
-            "pm": "starmer",
-            "pledge": "Cut energy bills by £300",
-            "target": f"£{target:,}/yr cap",
-            "current": current_text,
-            "status": status,
-            "source": "Ofgem"
-        })
-    else:
-        pledges.append({
-            "pm": "starmer",
-            "pledge": "Cut energy bills by £300",
-            "target": "£1,268/yr cap",
-            "current": "Bills rose — cap remains above target",
-            "status": "broken",
-            "source": "Ofgem (manual)"
+            "pm": "burnham",
+            "pledge": "Ease the cost of living",
+            "target": "Lower household bills",
+            "current": (
+                f"Energy cap \u00a3{cap:,}/yr for "
+                f"{stats['energy_cap'].get('period', 'now')}, "
+                f"rising to \u00a32,166 in Jan 2027"
+            ),
+            "status": "broken" if cap > 2000 else "partial",
+            "source": "Ofgem",
         })
 
-    # Starmer: NHS — 40,000 extra appointments per week
     if "nhs_rtt" in stats:
-        rtt = stats["nhs_rtt"]["value"]
-        rtt_m = rtt / 1_000_000
-        baseline = 7.54
-        current_text = f"{rtt_m:.2f}M waiting — {'falling' if rtt_m < baseline else 'still rising'} from {baseline}M baseline"
-        status = "partial" if rtt_m < baseline else "broken"
+        rtt_m = stats["nhs_rtt"]["value"] / 1_000_000
         pledges.append({
-            "pm": "starmer",
-            "pledge": "40,000 extra NHS appointments per week",
-            "target": "Reduce waiting list from 7.54M",
-            "current": current_text,
-            "status": status,
-            "source": "NHS England RTT"
+            "pm": "burnham",
+            "pledge": "Cut NHS waiting lists",
+            "target": "92% within 18 weeks by 2029",
+            "current": f"{rtt_m:.2f}M pathways waiting ({stats['nhs_rtt'].get('period', '')})",
+            "status": "partial" if rtt_m < 7.6 else "broken",
+            "source": "NHS England RTT",
         })
 
-    # Starmer: Halve NHS waiting list by end of parliament (our interpretation)
-    # (this is a broader framing of the NHS pledge)
-
-    # Starmer: Grow the economy
-    if "gdp_growth" in stats:
-        gdp = stats["gdp_growth"]["value"]
-        current_text = f"{stats['gdp_growth']['display']} QoQ ({stats['gdp_growth']['period']})"
-        status = "partial" if gdp >= 0 else "broken"
-        pledges.append({
-            "pm": "starmer",
-            "pledge": "Grow the economy",
-            "target": "Consistent positive GDP growth",
-            "current": current_text,
-            "status": status,
-            "source": "ONS QNA"
-        })
-
-    # Starmer: Reduce net migration
     if "net_migration" in stats:
         mig = stats["net_migration"]["value"]
-        current_text = f"{stats['net_migration']['display']} ({stats['net_migration']['period']}) — record was 764,000"
-        status = "partial" if mig < 700000 else "broken"
         pledges.append({
-            "pm": "starmer",
-            "pledge": "Reduce overall net migration",
-            "target": "Significant reduction from 764,000 peak",
-            "current": current_text,
-            "status": status,
-            "source": "ONS LTIM"
+            "pm": "burnham",
+            "pledge": "Control net migration",
+            "target": "Keep migration falling from the 944,000 peak",
+            "current": (
+                f"{stats['net_migration']['display']} "
+                f"({stats['net_migration']['period']}) \u2014 inherited trend, not a new policy"
+            ),
+            "status": "kept" if mig <= 300000 else "partial",
+            "source": "ONS LTIM",
         })
 
     return pledges
 
 
-# ─────────────────────────────────────────────
+# ---------------------------------------------------------------------------
 # Main
-# ─────────────────────────────────────────────
+# ---------------------------------------------------------------------------
 
 def load_existing():
-    """Load current live-stats.json as fallback values."""
     try:
-        with open("data/live-stats.json", "r") as f:
+        with open("data/live-stats.json", "r", encoding="utf-8") as f:
             return json.load(f)
     except Exception:
         return {"stats": {}, "pledges": []}
+
 
 def main():
     existing = load_existing()
     existing_stats = existing.get("stats", {})
 
     fetchers = {
-        "cpi":           fetch_cpi,
-        "unemployment":  fetch_unemployment,
-        "house_prices":  fetch_house_prices,
-        "gdp_growth":    fetch_gdp_growth,
-        "boe_rate":      fetch_boe_rate,
+        "cpi": fetch_cpi,
+        "unemployment": fetch_unemployment,
+        "house_prices": fetch_house_prices,
+        "gdp_growth": fetch_gdp_growth,
+        "boe_rate": fetch_boe_rate,
         "net_migration": fetch_net_migration,
-        "nhs_rtt":       fetch_nhs_rtt,
-        "energy_cap":    fetch_energy_cap,
+        "nhs_rtt": fetch_nhs_rtt,
+        "energy_cap": fetch_energy_cap,
     }
 
     stats = {}
@@ -415,30 +456,35 @@ def main():
         print(f"Fetching {key}...", end=" ", flush=True)
         try:
             result = fn()
+            result["stale"] = False
             stats[key] = result
-            print(f"✓  {result['display']} ({result.get('period','')})")
+            print(f"OK  {result['display']} ({result.get('period', '')})")
         except Exception as e:
-            print(f"✗  {e}")
-            # Keep previous value
+            print(f"FAIL  {e}")
             if key in existing_stats:
                 stats[key] = existing_stats[key]
                 stats[key]["stale"] = True
-                print(f"   → kept previous: {existing_stats[key].get('display','?')}")
+                print(f"   kept previous: {existing_stats[key].get('display', '?')}")
 
     pledges = build_pledge_tracker(stats)
 
+    now = datetime.now(timezone.utc)
     output = {
-        "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "updated_readable": datetime.now(timezone.utc).strftime("%-d %B %Y"),
+        "updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "updated_readable": f"{now.day} {now.strftime('%B %Y')}",
         "stats": stats,
-        "pledges": pledges
+        "pledges": pledges,
     }
 
     os.makedirs("data", exist_ok=True)
-    with open("data/live-stats.json", "w") as f:
+    with open("data/live-stats.json", "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
 
-    print(f"\n✓ Wrote data/live-stats.json ({len(stats)} stats, {len(pledges)} pledges)")
+    stale = [k for k, v in stats.items() if v.get("stale")]
+    print(f"\nWrote data/live-stats.json ({len(stats)} stats, {len(pledges)} pledges)")
+    if stale:
+        print(f"WARNING stale fallbacks used for: {', '.join(stale)}")
+
 
 if __name__ == "__main__":
     main()

@@ -133,6 +133,7 @@
     if (stats.net_migration)  updateChip('chip-migration',  stats.net_migration.display,  stats.net_migration.color);
     if (stats.cpi)            updateChip('chip-cpi',        stats.cpi.display,            stats.cpi.color);
     if (stats.house_prices)   updateChip('chip-house',      stats.house_prices.display,   stats.house_prices.color);
+    if (stats.boe_rate)       updateChip('chip-boe',        stats.boe_rate.display,       stats.boe_rate.color);
   }
 
   function applyToDataView(stats) {

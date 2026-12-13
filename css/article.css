@@ -230,6 +230,34 @@ a:hover { text-decoration: underline; }
   text-transform: uppercase;
 }
 
+/* Stat-box variant used by the per-PM article pages */
+.pm-stats-row .stat-box {
+  background: var(--bg3);
+  border: 1px solid var(--b1);
+  padding: 12px;
+  text-align: center;
+}
+.pm-stats-row .stat-box strong {
+  display: block;
+  font-family: var(--hero);
+  font-size: 32px;
+  letter-spacing: .02em;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+.pm-stats-row .stat-box span {
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .1em;
+  color: var(--t3);
+  text-transform: uppercase;
+}
+.pm-stats-row .stat-box.broken strong { color: var(--red); }
+.pm-stats-row .stat-box.kept strong   { color: var(--green); }
+.pm-stats-row .stat-box.partial strong{ color: var(--amber); }
+.pm-stats-row .stat-box.score strong,
+.pm-stats-row .stat-box.approval strong { color: var(--t1); }
+
 /* ─── VERDICT BOX ────────────────────────────────────────── */
 .verdict-box {
   background: rgba(255,45,78,.06);

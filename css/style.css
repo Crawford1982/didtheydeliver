@@ -1109,7 +1109,8 @@ button.sbtn { min-height: 28px; min-width: 44px; }
   border-top: 2px solid #cc2936;
   border-bottom: 1px solid #0f1c2c;
   padding: 0;
-  overflow-x: auto;
+  overflow: visible;
+  flex-shrink: 0;
 }
 .sc-header {
   display: flex;

@@ -5,7 +5,7 @@
 
 'use strict';
 
-let currentPMId = 'starmer';
+let currentPMId = 'burnham';
 let currentView = 'map';
 let mapObj = null;
 let constituenciesLayer = null;
@@ -260,7 +260,9 @@ function loadPM(id) {
   document.querySelectorAll('.pm-opt').forEach(el => el.classList.toggle('sel', el.dataset.id === id));
   document.getElementById('pm-select').value = id;
 
-  const days = pm.active ? Math.floor((Date.now() - new Date('2024-07-05')) / 86400000) : pm.days;
+  const days = pm.active
+    ? Math.floor((Date.now() - new Date(pm.since || '2024-07-05')) / 86400000)
+    : pm.days;
   const detail = document.getElementById('pm-detail');
   detail.innerHTML = `
     <div class="pm-name-big">
@@ -646,7 +648,7 @@ function toggleAll() {
 function buildCPISpark() {
   const svg = document.getElementById('cpi-spark');
   if (!svg) return;
-  const data = [1.8, 1.6, 1.3, 0.8, 1.2, 1.3, 1.4, 1.3, 2.1, 2.3, 2.3, 3.6, 2.2, 3.3, 4.5, 2.8, 2.6, 1.5, 0.0, 0.7, 2.7, 2.5, 1.7, 0.9, 2.5, 9.1, 6.8, 2.5, 3.0];
+  const data = [1.8, 1.6, 1.3, 0.8, 1.2, 1.3, 1.4, 1.3, 2.1, 2.3, 2.3, 3.6, 2.2, 3.3, 4.5, 2.8, 2.6, 1.5, 0.0, 0.7, 2.7, 2.5, 1.7, 0.9, 2.5, 9.1, 6.8, 2.5, 3.0, 3.6];
   const W = 240, H = 48, n = data.length, maxV = Math.max(...data) * 1.1;
   const x = i => (i / (n - 1)) * W;
   const y = v => H - (v / maxV) * H;

@@ -5,16 +5,16 @@
 
 // Key stats — update in one place; lastUpdated for transparency
 const STATS = {
-  lastUpdated: '2026-01',
+  lastUpdated: '2026-12',
   brokenTotal: 247,
-  nhsWaiting: '7.54M',
+  nhsWaiting: '7.40M',
   nhsWaitingSrc: 'https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/',
-  netMigration: '204,000',
-  netMigrationYear: 'YE Jun 2025',
+  netMigration: '77,000',
+  netMigrationYear: 'YE Jun 2026 (provisional)',
   netMigrationSrc: 'https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration',
-  cpi: '3.0%',
+  cpi: '3.6%',
   cpiSrc: 'https://www.ons.gov.uk/economy/inflationandpriceindices',
-  housePrice: '£285,000',
+  housePrice: '£272,000',
   housePriceSrc: 'https://www.ons.gov.uk/economy/inflationandpriceindices/housepriceindices',
   threatLevel: 'SUBSTANTIAL',
   threatSrc: 'https://www.mi5.gov.uk/threats-and-advice/terrorism-threat-levels',
@@ -31,12 +31,23 @@ const STATS = {
 };
 
 const PMS = [
-  { id: 'starmer', fn: 'Keir', ln: 'Starmer', years: '2024–Present', party: 'Labour', cls: 'lab', active: true, days: null, broken: 7, kept: 2, partial: 1, score: 20, approval: '−66', appSrc: 'Ipsos Feb 2026', appBadge: 'MOST UNPOPULAR PM ON RECORD',
+  { id: 'burnham', fn: 'Andy', ln: 'Burnham', years: 'Jul 2026–Present', party: 'Labour', cls: 'lab', active: true, since: '2026-07-20', days: null, broken: 0, kept: 2, partial: 4, score: 33, approval: '—', appSrc: 'Too early to poll', appBadge: 'TOO EARLY TO JUDGE',
+    verdict: 'In office since 20 July 2026. Early pledges on devolution, energy VAT and rough sleeping; most flagship commitments not yet due.',
+    pledges: [
+      { p: 'End rough sleeping in England', k: 'p', n: '£442m package announced Aug 2026, "route off the streets by Christmas" — outcome pending' },
+      { p: 'Remove VAT from domestic electricity bills', k: true, n: 'Took effect 1 October 2026. Estimated £45/yr saving; temporary, funded only until March' },
+      { p: '£2 bus fare cap outside London', k: 'p', n: 'Announced, due to start January 2027 — not yet in force' },
+      { p: 'Biggest council housebuilding programme since the war', k: 'p', n: 'Committed in first speech; allocations announced, delivery not yet measurable' },
+      { p: 'Devolution / "rewiring the state" and No 10 North', k: 'p', n: 'Framework published July 2026; local income tax share for mayors due 2028' },
+      { p: 'Unfreeze the tax personal allowance', k: false, n: 'U-turn before taking office — "difficult given the financial circumstances"' }
+    ]
+  },
+  { id: 'starmer', fn: 'Keir', ln: 'Starmer', years: '2024–2026', party: 'Labour', cls: 'lab', active: false, days: 745, broken: 7, kept: 2, partial: 1, score: 20, approval: '−66', appSrc: 'Ipsos Feb 2026', appBadge: 'MOST UNPOPULAR PM ON RECORD',
     verdict: '7 of 10 leadership pledges abandoned. Most unpopular PM since records began (Ipsos, Feb 2026).',
     pledges: [
       { p: 'No tax rises on working people', k: false, n: 'NI increase — OBR confirms it falls on workers via lower wages' },
       { p: 'Freeze energy bills / cut by £300', k: false, n: 'Bills rose £170. The £300 pledge was quietly dropped.' },
-      { p: 'End hotel use for asylum seekers', k: false, n: '32,345 still in hotels March 2025 — higher than inherited' },
+      { p: 'End hotel use for asylum seekers', k: false, n: 'Hotels cut from 400 to ~140 (2026) but not ended — still ~16,000 residents' },
       { p: 'Protect winter fuel payment for pensioners', k: false, n: 'Cut for 10 million pensioners, October 2024' },
       { p: 'Defend free movement', k: false, n: '"Red line for me" — now rules it out completely' },
       { p: 'Nationalise rail, mail, energy, water', k: 'p', n: 'Rail nationalisation begun; mail, energy and water stalled' },
