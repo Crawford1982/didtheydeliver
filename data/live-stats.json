@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T22:37:33Z",
-  "updated_readable": "13 December 2026",
+  "updated": "2026-12-15T03:14:00Z",
+  "updated_readable": "15 December 2026",
   "stats": {
     "cpi": {
       "value": 3.6,
@@ -27,7 +27,7 @@
       "label": "Avg House Price",
       "color": "a",
       "source": "HM Land Registry UKHPI",
-      "stale": true
+      "stale": false
     },
     "gdp_growth": {
       "value": 0.5,
@@ -41,7 +41,7 @@
     "boe_rate": {
       "value": 4.0,
       "display": "4.00%",
-      "period": "10 Dec 2026",
+      "period": "11 Dec 2026",
       "label": "BoE Base Rate",
       "color": "a",
       "source": "Bank of England IUDBEDR",
