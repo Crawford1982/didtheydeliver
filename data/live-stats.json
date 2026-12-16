@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T02:48:56Z",
+  "updated": "2026-12-16T17:47:26Z",
   "updated_readable": "16 December 2026",
   "stats": {
     "cpi": {
       "value": 3.6,
       "display": "3.6%",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "label": "CPI Inflation",
       "color": "a",
       "source": "ONS D7G7 (MM23)",
@@ -21,9 +21,9 @@
       "stale": false
     },
     "house_prices": {
-      "value": 272642,
+      "value": 272566,
       "display": "£272K",
-      "period": "2026-09",
+      "period": "2026-10",
       "label": "Avg House Price",
       "color": "a",
       "source": "HM Land Registry UKHPI",
@@ -41,7 +41,7 @@
     "boe_rate": {
       "value": 4.0,
       "display": "4.00%",
-      "period": "14 Dec 2026",
+      "period": "15 Dec 2026",
       "label": "BoE Base Rate",
       "color": "a",
       "source": "Bank of England IUDBEDR",
