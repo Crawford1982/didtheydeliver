@@ -1,41 +1,48 @@
 {
-  "fetched_at": "2026-12-16T16:42:43.785784+00:00",
+  "fetched_at": "2026-12-16T23:45:38.949594+00:00",
   "headlines": {
     "government": [
       {
-        "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-        "description": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its boardAndy Burnham’s growth agenda risks being...",
+        "title": "Burnham admits he will cut public spending to fund 10-year plan",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/burnham-admits-he-will-cut-public-spending-to-fund-10-year-plan",
+        "description": "PM says Plan for Britain will involve ‘reprioritisation’, with measures expected to include social care and AI reformAndy Burnham has admitted he will cut public spending to fund his 10-year plan, ...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "BBC will die without licence fee overhaul, says Lisa Nandy",
-        "url": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
-        "description": "Culture secretary confirms every household in UK will have to pay new cheaper TV licence feeUK politics live – latest updatesThe BBC will die without an overhaul of its funding, the culture secreta...",
+        "title": "What to expect in Andy Burnham’s 10-year plan",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+        "description": "The prime minister will unveil his long-awaited blueprint, and is expected to have plans for housing, energy, AI and ties with EuropeAndy Burnham’s 10-year plan is coming, and just before Christmas...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "BT takeover of TalkTalk cleared by Lisa Nandy despite competition watchdog concerns",
-        "url": "https://www.theguardian.com/business/2026/dec/16/bt-takeover-talktalk-cleared-lisa-nandy",
-        "description": "Culture secretary says risk to lives and economy ‘too serious to ignore’ amid fears broadband provider could collapseBusiness live – latest updatesLisa Nandy has cleared BT’s takeover of TalkTalk d...",
+        "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
+        "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+        "description": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activityAndy Burnham’s government is to bring in laws to shine more light on lobbying after the ...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Henry Zeffman: Some clarity over licence fee but questions remain for BBC and Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
-        "description": "The prime minister announced a new £150 funding plan for the BBC that is £30 less than the current licence fee.",
+        "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+        "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
       {
+        "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
+        "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+        "description": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ US homebuilder sentiment reached a 15-year low in December, missing analysts’ expec...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
         "title": "Let’s take a look back at the disastrous economic year that was – what horrors loom on the horizon in 2027? | Greg Jericho",
         "url": "https://www.theguardian.com/business/grogonomics/2026/dec/17/australia-economy-2026-2027-rba-inflation-oil-ai-boom-unemployment",
-        "description": "The past 12 months were prosperous and highly profitable – if you’re a fossil fuel company\n \n As we leave 2026 behind us, let us look back at the economic stories of the year.\nAside from causing hu...",
+        "description": "The past 12 months were prosperous and highly profitable – if you’re a fossil fuel companyAs we leave 2026 behind us, let us look back at the economic stories of the year.Aside from causing human d...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -47,16 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "UK inflation holds at 3.6% despite pressure from fuel and energy prices",
-        "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-        "description": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest ratesBusiness live – latest updatesInflation remained steady at 3.6% in November despite pressure f...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-        "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-        "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+        "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+        "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
         "source": "BBC News",
         "category": "economy"
       }
@@ -93,6 +93,13 @@
     ],
     "immigration": [
       {
+        "title": "Albanian fisher jailed for trying to smuggle 17 people into UK",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
+        "description": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossingAn Albanian fisher caught trying to smuggle 17 people into the UK on a sailing ya...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
+      {
         "title": "Mother of Henry Nowak’s killer faces deportation from UK",
         "url": "https://www.theguardian.com/uk-news/2026/dec/15/mother-of-henry-nowaks-killer-faces-deportation-from-uk",
         "description": "Kiran Kaur was jailed for removing ceremonial knife Vickrum Digwa used to stab university student from sceneThe mother of the man who killed the university student Henry Nowak is scheduled to be de...",
@@ -105,16 +112,16 @@
         "description": "Ahmad Alborno’s wife cannot join him in UK because of requirement for impossible-to-obtain biometric dataAn NHS doctor has said he has been “failed by the system” after UK government red tape left ...",
         "source": "The Guardian",
         "category": "immigration"
-      },
-      {
-        "title": "Richer areas to take in more asylum seekers under Burnham plan to tackle ‘HMO Britain’",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/13/richer-areas-asylum-seekers-andy-burnham-plan-hmo-britain",
-        "description": "Government to unveil new formulas for housing vulnerable groups, with wealthier districts allocated higher proportionWealthier areas will house a larger share of asylum seekers, homeless families a...",
-        "source": "The Guardian",
-        "category": "immigration"
       }
     ],
     "climate": [
+      {
+        "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+        "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+        "description": "Corals around the world are at risk as well, a new report says, with 30% of Australia’s world heritage site under threatGet our breaking news email, free app or daily news podcastThe entire length ...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
       {
         "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
         "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
@@ -130,16 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "SNP stands in way of Burnham’s plan to water down UK electric vehicle target",
-        "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
-        "description": "Exclusive: Proposals hang in the balance as they need approval from all UK legislatures to take effectAndy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance aft...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-        "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-        "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+        "title": "Charting a comeback for one of Scotland's rarest birds",
+        "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+        "description": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -169,9 +169,9 @@
     ],
     "housing": [
       {
-        "title": "‘It’s a support system’: families fear loss of south London football pitch",
+        "title": "‘It’s a support system’: Duchy of Cornwall housing plans leave families fearing for south London football pitch",
         "url": "https://www.theguardian.com/uk-news/2026/dec/16/triangle-playground-kennington-south-london-football-pitch-loss",
-        "description": "Parents oppose Duchy of Cornwall plan to build 300 homes next to Triangle playground in KenningtonOne of the oldest and smallest adventure playgrounds in the country is set to lose its football pit...",
+        "description": "Parents oppose plan to build 300 homes next to Triangle playground in KenningtonOne of the oldest and smallest adventure playgrounds in the country is set to lose its football pitch and traffic-fre...",
         "source": "The Guardian",
         "category": "housing"
       },
@@ -192,21 +192,21 @@
     ],
     "foreign_policy": [
       {
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "description": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+        "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+        "description": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "G20 exposes rifts between Trump and allies on Russia",
-        "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-        "description": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "description": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
         "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
         "description": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
         "source": "BBC News",
