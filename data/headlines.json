@@ -1,37 +1,51 @@
 {
-  "fetched_at": "2026-12-18T03:59:14.180777+00:00",
+  "fetched_at": "2026-12-18T11:59:56.560820+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Higher benefits for people who have paid into system under Burnham’s plan",
-        "url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-        "description": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-upPeople who lose their jobs will get higher benefits compared with those who have nev...",
+        "title": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+        "description": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year planZack Polanksi said the king made a “huge mistake” in responding to Bur...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-        "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senateAnother care worker follows Sam. Gracie says she is from Angola and pr...",
+        "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+        "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+        "description": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups sayThe British government used images of children without consent to test AI technology de...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Burnham proposal to abolish Lords in 10-year plan sets scene for showdown with palace",
-        "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
-        "description": "PM’s sweeping vision for UK also includes national care service, reduced-price public transport and more council housingAndy Burnham has promised to “build a more hopeful” Britain as he set out his...",
+        "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
+        "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
+        "description": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’UK politics live – latest updatesParliament’s new upper chamber will have about 400 members, t...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-        "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-        "description": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+        "title": "Palace statement was 'reasonable', Burnham says",
+        "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+        "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+        "description": "CMA accuses contractors and building surveyors of manipulating more than 1,100 tenders for construction workRevealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for fr...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
+        "title": "Lina Khan on whether the blue wave can save consumer protections: ‘Corporate predation has gone unchecked’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
+        "description": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the USEver since the midterm elections, Lina Khan has been fi...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
         "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
@@ -40,28 +54,21 @@
         "category": "economy"
       },
       {
-        "title": "Bank of England leaves interest rates on hold at 4%",
-        "url": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
-        "description": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economyThe Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of th...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Bank of England holds interest rates at 4%, but hints at rate rise in February – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
-        "description": "Bank of England policymakers voted 5-4 to leave rates on hold, in a ‘knife-edge’ decisionBank of England leaves interest rates on hold at 4%Andy Burnham’s pledge to cap train ticket prices has hit ...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Why some cyclists run red lights - and what could stop them",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-        "description": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+        "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+        "description": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
         "source": "BBC News",
         "category": "economy"
       }
     ],
     "nhs": [
+      {
+        "title": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
+        "description": "Revelation at Doncaster court comes after disclosure two medics attempted to access records of William ChapmanThe parents of a man who died after being mauled by a tiger at a wildlife park in Yorks...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
       {
         "title": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
         "url": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
@@ -77,21 +84,21 @@
         "category": "nhs"
       },
       {
-        "title": "The Casey report lays bare the failures in social care for all to see. Now our leaders have no excuse |. Frances Ryan",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/15/social-care-louise-casey-report-england",
-        "description": "Today’s analysis of the state of care in England is shocking, but what is needed is simple: a system that offers help and dignity, not chaos and injusticeWhen Louise Casey’s long-anticipated report...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "Flu warning ahead of Christmas parties",
-        "url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
-        "description": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+        "title": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
+        "description": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
         "source": "BBC News",
         "category": "nhs"
       }
     ],
     "immigration": [
+      {
+        "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+        "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+        "description": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups sayThe British government used images of children without consent to test AI technology de...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
       {
         "title": "Scientists: have the proposed UK immigration changes affected your career and life decisions?",
         "url": "https://www.theguardian.com/uk-news/2026/dec/17/scientists-career-affected-proposed-uk-immigration-changes",
@@ -103,13 +110,6 @@
         "title": "Albanian fisher jailed for trying to smuggle 17 people into UK",
         "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
         "description": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossingAn Albanian fisher caught trying to smuggle 17 people into the UK on a sailing ya...",
-        "source": "The Guardian",
-        "category": "immigration"
-      },
-      {
-        "title": "UK politics: New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-        "description": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its boardAndy Burnham’s growth agenda risks being...",
         "source": "The Guardian",
         "category": "immigration"
       }
@@ -137,32 +137,32 @@
         "category": "climate"
       },
       {
-        "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
-        "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-        "description": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+        "title": "Ursid meteor shower to light up the night sky this week",
+        "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+        "description": "How, when and where can I best view the Ursid meteor shower?",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
       {
+        "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
+        "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
+        "description": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for themWords and photographs by Ana María Arevalo GosenAt s...",
+        "source": "The Guardian",
+        "category": "education"
+      },
+      {
+        "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
+        "description": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal courtGet our breaking news email, free app or dai...",
+        "source": "The Guardian",
+        "category": "education"
+      },
+      {
         "title": "Revealed: major childcare group funded criminal defence of paedophile staff member",
         "url": "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
         "description": "Bright Horizons funded defence of two men accused of child sexual abuse in its US nurseries, including one later convicted of abusing a four-year-old boyThe international childcare provider Bright ...",
-        "source": "The Guardian",
-        "category": "education"
-      },
-      {
-        "title": "Burnham plans to embed AI across UK public services and economy",
-        "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-        "description": "NHS, schools and councils would use technology more widely under 10-year plan that also seeks to ensure human oversightBurnham begins push for G20 deal on AI but says getting US and China onboard w...",
-        "source": "The Guardian",
-        "category": "education"
-      },
-      {
-        "title": "University’s first ‘micro-qualification’ graduates: ‘This sort of thing isn’t usually for us’",
-        "url": "https://www.theguardian.com/education/2026/dec/15/bristol-university-micro-qualification-graduates",
-        "description": "Eleven women complete skills course taught in part of Bristol where few usually go on to higher educationMak Minall, a 36-year-old mother of two, admitted she was suffering from an attack of impost...",
         "source": "The Guardian",
         "category": "education"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
         "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
         "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-        "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-        "description": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+        "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+        "description": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-        "description": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+        "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
