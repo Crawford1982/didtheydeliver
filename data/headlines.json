@@ -1,46 +1,46 @@
 {
-  "fetched_at": "2026-12-18T11:59:56.560820+00:00",
+  "fetched_at": "2026-12-18T17:37:46.351558+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Burnham denies rift with king as minister warns speaker of Lords over reaction to senate plan – UK politics live",
+        "title": "Miliband warns US against renewing hostilities against Iran",
+        "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+        "description": "Foreign secretary underlined impact of Iran conflict on cost of living during meeting of EU and Middle Eastern ministers in BerlinThe start of 2027 must bring an end to the Iran conflict through di...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+        "description": "Exclusive: Former chancellor says there is ‘no alternative’ as transport minister ponders whether project represents value for moneyRachel Reeves has urged ministers to “get on with” delivering the...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
         "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
         "description": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year planZack Polanksi said the king made a “huge mistake” in responding to Bur...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-        "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-        "description": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups sayThe British government used images of children without consent to test AI technology de...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-        "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
-        "description": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’UK politics live – latest updatesParliament’s new upper chamber will have about 400 members, t...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Palace statement was 'reasonable', Burnham says",
-        "url": "https://www.bbc.co.uk/news/videos/cx9877qvz432o?at_medium=RSS&at_campaign=rss",
-        "description": "The prime minister says the statement released by Buckingham Palace following his announcement was \"very reasonable\".",
+        "title": "Chris Mason:  Burnham seems determined to scrap the Lords - but can he deliver?",
+        "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
+        "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
       {
-        "title": "Illegal construction cartel rigged bids for repairs on schools, hospitals and charities, CMA says – business live",
+        "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
         "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-        "description": "CMA accuses contractors and building surveyors of manipulating more than 1,100 tenders for construction workRevealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for fr...",
+        "description": "Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and NovemberRevealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work...",
         "source": "The Guardian",
         "category": "economy"
       },
       {
-        "title": "Lina Khan on whether the blue wave can save consumer protections: ‘Corporate predation has gone unchecked’",
+        "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
         "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
         "description": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the USEver since the midterm elections, Lina Khan has been fi...",
         "source": "The Guardian",
@@ -54,9 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "Flood of console sales for GTA 6 drives up UK retail activity",
-        "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-        "description": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+        "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+        "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+        "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -84,7 +84,7 @@
         "category": "nhs"
       },
       {
-        "title": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
+        "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
         "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
         "description": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
         "source": "BBC News",
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "Ursid meteor shower to light up the night sky this week",
-        "url": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
-        "description": "How, when and where can I best view the Ursid meteor shower?",
+        "title": "At least 21 killed by mudslide in Peruvian Andes",
+        "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+        "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -169,6 +169,13 @@
     ],
     "housing": [
       {
+        "title": "New York City is demolishing this public housing development. The tenants are fighting back",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/new-york-tenants-nycha-housing",
+        "description": "A showdown over a Manhattan public housing demolition pits a DSA-aligned tenants group against Zohran MamdaniJacqueline Lara moved into her three-bedroom apartment in Manhattan 24 years ago. It’s w...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
+      {
         "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
         "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
         "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senateAnother care worker follows Sam. Gracie says she is from Angola and pr...",
@@ -181,34 +188,27 @@
         "description": "New blueprint includes public control over failing water companies and abolishing the House of LordsWith its slightly portentous title – Hope for Britain: A 10-year plan to take back control – and ...",
         "source": "The Guardian",
         "category": "housing"
-      },
-      {
-        "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
-        "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
-        "description": "While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited Continue reading...",
-        "source": "The Guardian",
-        "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-        "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-        "description": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-        "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-        "description": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
         "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "description": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+        "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Justin Timberlake tells documentary he was abused as a toddler",
+        "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+        "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "German states back commission to assess possible ban on far-right AfD",
+        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
