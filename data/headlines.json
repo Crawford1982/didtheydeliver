@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-18T17:37:46.351558+00:00",
+  "fetched_at": "2026-12-18T21:36:26.187260+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Miliband warns US against renewing hostilities against Iran",
-        "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-        "description": "Foreign secretary underlined impact of Iran conflict on cost of living during meeting of EU and Middle Eastern ministers in BerlinThe start of 2027 must bring an end to the Iran conflict through di...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
-        "description": "Exclusive: Former chancellor says there is ‘no alternative’ as transport minister ponders whether project represents value for moneyRachel Reeves has urged ministers to “get on with” delivering the...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "‘I sent 10-year plan to the king in advance,’ says Burnham – UK politics live",
+        "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
         "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
         "description": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year planZack Polanksi said the king made a “huge mistake” in responding to Bur...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
+        "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+        "description": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposalsThe UK cannot become “a museum state”, Andy Burnham has said, as government o...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Miliband warns US against renewing hostilities against Iran",
+        "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+        "description": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in BerlinThe start of 2027 must bring an end to the Iran conflict through...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -47,9 +47,9 @@
         "category": "economy"
       },
       {
-        "title": "How will Andy Burnham pay for his 10-year plan for Britain?",
-        "url": "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
-        "description": "While the PM has costed some measures, such as increasing council house building, headroom for higher public spending is very limited Continue reading...",
+        "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+        "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+        "description": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered outRetail sales unexpectedly rose again last month as a rush to get hold of Grand Th...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -116,6 +116,13 @@
     ],
     "climate": [
       {
+        "title": "How are forests responding to global heating? Tree ring data has encouraging results",
+        "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
+        "description": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree speciesForests have responded to a century of mounting carbon pollution by increasing their rate of ...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
+      {
         "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
         "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
         "description": "Rail fare caps, more council housing and possible takeover of failing water firms also promised in 10-year-planAndy Burnham has promised to bring all buses in England under public control, price ca...",
@@ -126,13 +133,6 @@
         "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
         "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
         "description": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecastGet our breaking news email, free app or daily news podcastThe ...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-        "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-        "description": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringin...",
         "source": "The Guardian",
         "category": "climate"
       },
@@ -199,16 +199,16 @@
         "category": "foreign_policy"
       },
       {
-        "title": "Justin Timberlake tells documentary he was abused as a toddler",
-        "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-        "description": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
+        "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+        "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+        "description": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "German states back commission to assess possible ban on far-right AfD",
-        "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-        "description": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+        "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+        "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+        "description": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
