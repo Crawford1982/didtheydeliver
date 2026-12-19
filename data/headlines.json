@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-19T03:55:36.240888+00:00",
+  "fetched_at": "2026-12-19T11:30:16.163399+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+        "description": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus• Can the House of Lords be abolished?Andy Burnham “welcomes” Buckingham Pa...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
+        "description": "Prime minister Andy Burnham has a large Commons majority but his plans to establish a British senate face political and constitutional hurdlesCan a British prime minister actually just abolish the ...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
         "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
         "description": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year planZack Polanksi said the king made a “huge mistake” in responding to Bur...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention",
-        "url": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
-        "description": "Prime minister says Britain cannot become a ‘museum state’ after Buckingham Palace expresses concern about his proposalsThe UK cannot become “a museum state”, Andy Burnham has said, as government o...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Miliband warns US against renewing hostilities against Iran",
-        "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-        "description": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in BerlinThe start of 2027 must bring an end to the Iran conflict through...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -84,14 +84,21 @@
         "category": "nhs"
       },
       {
-        "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
-        "description": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
+        "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+        "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+        "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
         "source": "BBC News",
         "category": "nhs"
       }
     ],
     "immigration": [
+      {
+        "title": "British man deported from Sweden ended up sleeping rough in UK",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+        "description": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and homeA 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and f...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
       {
         "title": "UK immigration used child refugees’ images without consent to test AI age verification",
         "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
@@ -105,20 +112,13 @@
         "description": "The government plans will require most migrants to be in the UK for 10 years before obtaining the right to remain permanentlyHome secretary, Shabana Mahmood, has set out government plans representi...",
         "source": "The Guardian",
         "category": "immigration"
-      },
-      {
-        "title": "Albanian fisher jailed for trying to smuggle 17 people into UK",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/16/albanian-fisher-jailed-migrant-smuggling-channel-uk",
-        "description": "Eno Gajda claimed he had been blackmailed by people-smuggling gang that offered him £10,000 to make Channel crossingAn Albanian fisher caught trying to smuggle 17 people into the UK on a sailing ya...",
-        "source": "The Guardian",
-        "category": "immigration"
       }
     ],
     "climate": [
       {
         "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
         "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-        "description": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 hou...",
+        "description": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 househo...",
         "source": "The Guardian",
         "category": "climate"
       },
@@ -146,6 +146,13 @@
     ],
     "education": [
       {
+        "title": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
+        "url": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
+        "description": "Chris Smith steps down ‘on interim basis’ and launches broadside against vice-chancellor after misconduct investigationThe University of Cambridge’s chancellor has stepped back from his duties foll...",
+        "source": "The Guardian",
+        "category": "education"
+      },
+      {
         "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
         "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
         "description": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for themWords and photographs by Ana María Arevalo GosenAt s...",
@@ -156,13 +163,6 @@
         "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
         "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
         "description": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal courtGet our breaking news email, free app or dai...",
-        "source": "The Guardian",
-        "category": "education"
-      },
-      {
-        "title": "Revealed: major childcare group funded criminal defence of paedophile staff member",
-        "url": "https://www.theguardian.com/society/2026/dec/15/childcare-nursery-group-bright-horizons-funded-criminal-defence-paedophile-staff-member",
-        "description": "Bright Horizons funded defence of two men accused of child sexual abuse in its US nurseries, including one later convicted of abusing a four-year-old boyThe international childcare provider Bright ...",
         "source": "The Guardian",
         "category": "education"
       }
@@ -199,16 +199,16 @@
         "category": "foreign_policy"
       },
       {
-        "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-        "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-        "description": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "description": "Cinemas in several Chinese cities have also pulled advance screenings.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "description": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+        "title": "US says thousands of Somali refugees could be deported",
+        "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+        "description": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
