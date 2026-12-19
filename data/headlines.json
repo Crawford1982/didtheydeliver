@@ -1,7 +1,14 @@
 {
-  "fetched_at": "2026-12-19T16:32:08.814988+00:00",
+  "fetched_at": "2026-12-19T20:53:17.990365+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+        "description": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reformAndy Burnham has said unauthorised briefings against King Charles m...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
         "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
@@ -13,13 +20,6 @@
         "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
         "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
         "description": "Prime minister Andy Burnham has a large Commons majority but his plans to establish a British senate face political and constitutional hurdlesCan a British prime minister actually just abolish the ...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-        "description": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year planZack Polanksi said the king made a “huge mistake” in responding to Bur...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -82,6 +82,13 @@
         "description": "Revelation at Doncaster court comes after disclosure two medics attempted to access records of William ChapmanThe parents of a man who died after being mauled by a tiger at a wildlife park in Yorks...",
         "source": "The Guardian",
         "category": "nhs"
+      },
+      {
+        "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+        "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+        "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+        "source": "BBC News",
+        "category": "nhs"
       }
     ],
     "immigration": [
@@ -109,6 +116,13 @@
     ],
     "climate": [
       {
+        "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+        "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+        "description": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increaseGet our breaking news email, ...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
+      {
         "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
         "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
         "description": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 househo...",
@@ -123,16 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
-        "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
-        "description": "Rail fare caps, more council housing and possible takeover of failing water firms also promised in 10-year-planAndy Burnham has promised to bring all buses in England under public control, price ca...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "At least 21 killed by mudslide in Peruvian Andes",
-        "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-        "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+        "title": "Wales' longest drought in 20 years comes to an end",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+        "description": "Parts of the country were under drought status for a total of 148 days.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -192,16 +199,16 @@
         "category": "foreign_policy"
       },
       {
-        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+        "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+        "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-        "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-        "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+        "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
