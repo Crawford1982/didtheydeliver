@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T11:39:44.132960+00:00",
+  "fetched_at": "2026-12-20T16:51:13.045787+00:00",
   "headlines": {
     "government": [
       {
@@ -33,23 +33,23 @@
     ],
     "economy": [
       {
+        "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
+        "description": "Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shiftGet our breaking news email, free app or daily news podcastA sluggi...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
+        "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+        "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+        "description": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules“People from overseas have always made a major contribution to the UK, economic...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
         "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
         "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
         "description": "Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and NovemberRevealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Lina Khan on the ‘cowardice and complicity’ of corporate America",
-        "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-        "description": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the USEver since the midterm elections, Lina Khan has been fi...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-        "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
-        "description": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered outRetail sales unexpectedly rose again last month as a rush to get hold of Grand Th...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -93,6 +93,13 @@
     ],
     "immigration": [
       {
+        "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
+        "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
+        "description": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules“People from overseas have always made a major contribution to the UK, economic...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
+      {
         "title": "Thank God for Reform’s very white Christmas",
         "url": "https://www.theguardian.com/politics/2026/dec/19/thank-god-reform-very-white-christmas",
         "description": "Fake snow and the second coming of Nige. It’s the story of us – why else was the Bible written in English?Arthur sits alone in his house. Thinking of his wife who died recently. Outside there is a ...",
@@ -103,13 +110,6 @@
         "title": "British man deported from Sweden ended up sleeping rough in UK",
         "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
         "description": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and homeA 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and f...",
-        "source": "The Guardian",
-        "category": "immigration"
-      },
-      {
-        "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-        "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-        "description": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups sayThe British government used images of children without consent to test AI technology de...",
         "source": "The Guardian",
         "category": "immigration"
       }
@@ -169,6 +169,13 @@
     ],
     "housing": [
       {
+        "title": "Will Burnham’s 10-year plan really change Britain? This family’s story shows the scale of the challenge | John Harris",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge",
+        "description": "Derya has been on the social housing waiting list for years. Only a radical overhaul of how the public sector deals with people will help her ‘People all across the country want to feel that their ...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
+      {
         "title": "I was once a celebrity makeup artist. Then I spent 224 days in New York City homeless shelters",
         "url": "https://www.theguardian.com/us-news/2026/dec/19/makeup-artist-homelessness",
         "description": "My time in the shelter system taught me that the institutions designed to catch people in crisis could also entangle them in new onesA particular kind of disorientation comes with losing stability....",
@@ -181,34 +188,27 @@
         "description": "A showdown over a Manhattan public housing demolition pits a DSA-aligned tenants group against Zohran MamdaniJacqueline Lara moved into her three-bedroom apartment in Manhattan 24 years ago. It’s w...",
         "source": "The Guardian",
         "category": "housing"
-      },
-      {
-        "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
-        "description": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senateAnother care worker follows Sam. Gracie says she is from Angola and pr...",
-        "source": "The Guardian",
-        "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
         "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Serbia seeks international help to investigate factory explosion",
-        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-        "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Jordan executes three men over deadly church shooting",
-        "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-        "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
