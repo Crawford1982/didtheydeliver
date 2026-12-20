@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-20T16:51:13.045787+00:00",
+  "fetched_at": "2026-12-20T21:06:12.349092+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+        "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+        "description": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priorityA bold “world-first” government plan to force supermarkets to sell healthi...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
+        "description": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goalAndy Burnham is facing resistance from some Labour peers over his plan to scrap the H...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "No 10 tries to find source of briefing against king in House of Lords row",
         "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
         "description": "Anonymous government sources were quoted as saying concerns apparently raised by ‘unelected monarch’ might not be ‘the best look’Downing Street is working to find the source of an anonymous briefin...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
-        "description": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine ActionCounter-terror arrests in Great Britain were six times higher than all of the...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "How do ‘regional’ second chambers work in other countries – and what can they teach the UK?",
-        "url": "https://www.theguardian.com/politics/2026/dec/20/how-second-chambers-work-what-teach-uk",
-        "description": "From Berlin to Canberra, the effectiveness of regional upper houses hinges on how they are designedAndy Burnham has proposed replacing Britain’s House of Lords with a 400-member “senate of the nati...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -63,6 +63,13 @@
     ],
     "nhs": [
       {
+        "title": "The Guardian view on healthcare in England: too urban for its own good | Editorial",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-healthcare-in-england-too-urban-for-its-own-good",
+        "description": "Some of the people with the greatest health needs live in locations where healthcare is difficult to access. It doesn’t have to be this way“It is ironic to remember that it was only after I came [t...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
+      {
         "title": "Health experts issue Christmas warning after early start to UK flu season",
         "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
         "description": "People urged to get vaccinated to protect those at most risk and to reduce severity of disease  When Nick Brown agreed to be Santa at a local UK primary school, he expected to be the one handing ou...",
@@ -73,13 +80,6 @@
         "title": "‘You’re getting your life back’: success stories from alcohol addiction scheme being trialled by NHS",
         "url": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs",
         "description": "Two Australians tell how being monitored at home rather than in rehab helped them recover• NHS to trial ‘game-changing’ treatment for alcohol dependenceThe UK’s NHS is going to trial a new way of t...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-        "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-        "description": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme• You’re getting your life back’: success stories from alcohol addiction schemeDependent drinke...",
         "source": "The Guardian",
         "category": "nhs"
       },
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "Discovering birdsong's secret language during my painful year",
-        "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
-        "description": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+        "title": "Storm to cause 'problems with Christmas travel' in the US",
+        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+        "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -206,7 +206,7 @@
         "category": "foreign_policy"
       },
       {
-        "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+        "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
         "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
         "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
         "source": "BBC News",
