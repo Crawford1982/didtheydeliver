@@ -1,32 +1,32 @@
 {
-  "fetched_at": "2026-12-20T03:43:54.778833+00:00",
+  "fetched_at": "2026-12-20T11:39:44.132960+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
-        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
-        "description": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reformAndy Burnham has said unauthorised briefings against King Charles m...",
+        "title": "No 10 tries to find source of briefing against king in House of Lords row",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
+        "description": "Anonymous government sources were quoted as saying concerns apparently raised by ‘unelected monarch’ might not be ‘the best look’Downing Street is working to find the source of an anonymous briefin...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-        "description": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus• Can the House of Lords be abolished?Andy Burnham “welcomes” Buckingham Pa...",
+        "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
+        "description": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine ActionCounter-terror arrests in Great Britain were six times higher than all of the...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "The UK’s House of Lords has been around for 700 years. Can it be abolished just like that?",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/19/can-andy-burnham-abolish-uk-house-of-lords",
-        "description": "Prime minister Andy Burnham has a large Commons majority but his plans to establish a British senate face political and constitutional hurdlesCan a British prime minister actually just abolish the ...",
+        "title": "How do ‘regional’ second chambers work in other countries – and what can they teach the UK?",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/how-second-chambers-work-what-teach-uk",
+        "description": "From Berlin to Canberra, the effectiveness of regional upper houses hinges on how they are designedAndy Burnham has proposed replacing Britain’s House of Lords with a 400-member “senate of the nati...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Chris Mason:  Burnham seems determined to scrap the Lords - but can he deliver?",
-        "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-        "description": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
+        "title": "Briefings against King over Lords plan must stop, says No 10",
+        "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+        "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
         "source": "BBC News",
         "category": "government"
       }
@@ -54,14 +54,21 @@
         "category": "economy"
       },
       {
-        "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-        "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-        "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
         "source": "BBC News",
         "category": "economy"
       }
     ],
     "nhs": [
+      {
+        "title": "Health experts issue Christmas warning after early start to UK flu season",
+        "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
+        "description": "People urged to get vaccinated to protect those at most risk and to reduce severity of disease  When Nick Brown agreed to be Santa at a local UK primary school, he expected to be the one handing ou...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
       {
         "title": "‘You’re getting your life back’: success stories from alcohol addiction scheme being trialled by NHS",
         "url": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs",
@@ -73,13 +80,6 @@
         "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
         "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
         "description": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme• You’re getting your life back’: success stories from alcohol addiction schemeDependent drinke...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "Parents criticise ‘unauthorised viewing’ of body of man killed by tiger in UK wildlife park",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
-        "description": "Revelation at Doncaster court comes after disclosure two medics attempted to access records of William ChapmanThe parents of a man who died after being mauled by a tiger at a wildlife park in Yorks...",
         "source": "The Guardian",
         "category": "nhs"
       },
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-        "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-        "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-        "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-        "description": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+        "title": "Serbia seeks international help to investigate factory explosion",
+        "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+        "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-        "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-        "description": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+        "title": "Jordan executes three men over deadly church shooting",
+        "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+        "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
