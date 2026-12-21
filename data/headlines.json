@@ -1,37 +1,44 @@
 {
-  "fetched_at": "2026-12-21T04:01:21.560620+00:00",
+  "fetched_at": "2026-12-21T14:17:12.645733+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
-        "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
-        "description": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priorityA bold “world-first” government plan to force supermarkets to sell healthi...",
+        "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
+        "description": "PM says investigation under way as No 10 continues to play down rift over scrapping House of LordsAndy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged som...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Labour peers push back on Burnham plan to scrap House of Lords",
-        "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
-        "description": "Concerns raised over lack of detail and whether it is right priority but others are very supportive of PM’s goalAndy Burnham is facing resistance from some Labour peers over his plan to scrap the H...",
+        "title": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
+        "url": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
+        "description": "Angela Rayner says councils and charities in England are working hard to meet scheme’s Christmas deadlineMore than half of people sleeping rough in England were offered a route off the streets in t...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "No 10 tries to find source of briefing against king in House of Lords row",
-        "url": "https://www.theguardian.com/politics/2026/dec/20/no-10-source-briefing-against-king-house-of-lords-row",
-        "description": "Anonymous government sources were quoted as saying concerns apparently raised by ‘unelected monarch’ might not be ‘the best look’Downing Street is working to find the source of an anonymous briefin...",
+        "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+        "description": "Catherine Pollard expected to take up role as supporters of blocked Emirati candidate Lana Nusseibeh round on BritainUK politics live – latest updatesThe UN security council will be forced to appoi...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Briefings against King over Lords plan must stop, says No 10",
-        "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-        "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+        "title": "PM vows to take action after anonymous briefings against the King",
+        "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+        "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "Anglo American shares fall after suspending operations at Chilean copper mine amid pollution crisis – business live",
+        "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+        "description": "Rolling coverage of the latest economic and financial newsUK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze.The latest poll of the sector fr...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
         "url": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
@@ -47,21 +54,28 @@
         "category": "economy"
       },
       {
-        "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
-        "description": "Third and fourth-highest monthly numbers of individual insolvencies on record were recorded in October and NovemberRevealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "'Dunesday' helps smash US box office record with $465m weekend",
-        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+        "title": "China threatens measures against US laws to restrict AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
         "source": "BBC News",
         "category": "economy"
       }
     ],
     "nhs": [
+      {
+        "title": "Train GPs to spot signs of bipolar to speed up diagnoses, experts urge",
+        "url": "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
+        "description": "One in 50 people in the UK have bipolar but more than half lack a diagnosis, prompting calls to improve training for doctorsTraining GPs to spot the signs of bipolar could dramatically reduce the n...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
+      {
+        "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
+        "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+        "description": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety Shortages of medicines have become an everyday occurrence in England and are put...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
       {
         "title": "The Guardian view on healthcare in England: too urban for its own good | Editorial",
         "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-healthcare-in-england-too-urban-for-its-own-good",
@@ -70,28 +84,21 @@
         "category": "nhs"
       },
       {
-        "title": "Health experts issue Christmas warning after early start to UK flu season",
-        "url": "https://www.theguardian.com/society/2026/dec/20/health-experts-christmas-warning-uk-flu",
-        "description": "People urged to get vaccinated to protect those at most risk and to reduce severity of disease  When Nick Brown agreed to be Santa at a local UK primary school, he expected to be the one handing ou...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-        "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-        "description": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme• You’re getting your life back’: success stories from alcohol addiction schemeDependent drinke...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-        "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-        "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
+        "title": "China detains 60 people in diseased pork scandal",
+        "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+        "description": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
         "source": "BBC News",
         "category": "nhs"
       }
     ],
     "immigration": [
+      {
+        "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
+        "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
+        "description": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warnScientists who have worked in Britain for years have had their lives upend...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
       {
         "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
         "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
@@ -105,16 +112,16 @@
         "description": "Fake snow and the second coming of Nige. It’s the story of us – why else was the Bible written in English?Arthur sits alone in his house. Thinking of his wife who died recently. Outside there is a ...",
         "source": "The Guardian",
         "category": "immigration"
-      },
-      {
-        "title": "British man deported from Sweden ended up sleeping rough in UK",
-        "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-        "description": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and homeA 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and f...",
-        "source": "The Guardian",
-        "category": "immigration"
       }
     ],
     "climate": [
+      {
+        "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+        "description": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40sGet our breaking news email, free app or daily news podcastMillions o...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
       {
         "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
         "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
@@ -130,21 +137,21 @@
         "category": "climate"
       },
       {
-        "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-        "description": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree speciesForests have responded to a century of mounting carbon pollution by increasing their rate of ...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "US braces for storm that could bring Christmas travel disruption",
-        "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-        "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+        "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+        "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+        "description": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
+      {
+        "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
+        "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+        "description": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of speciesIn 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles D...",
+        "source": "The Guardian",
+        "category": "education"
+      },
       {
         "title": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
         "url": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
@@ -158,57 +165,50 @@
         "description": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for themWords and photographs by Ana María Arevalo GosenAt s...",
         "source": "The Guardian",
         "category": "education"
-      },
-      {
-        "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-        "description": "Anti-abortion campaigner’s lawyer calls seven letters sent by university a ‘form of harassment’ as she continued action against employer in federal courtGet our breaking news email, free app or dai...",
-        "source": "The Guardian",
-        "category": "education"
       }
     ],
     "housing": [
       {
-        "title": "Will Burnham’s 10-year plan really change Britain? This family’s story shows the scale of the challenge | John Harris",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/20/andy-burnham-10-year-plan-britain-family-challenge",
-        "description": "Derya has been on the social housing waiting list for years. Only a radical overhaul of how the public sector deals with people will help her ‘People all across the country want to feel that their ...",
+        "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
+        "description": "PM says investigation under way as No 10 continues to play down rift over scrapping House of LordsAndy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged som...",
         "source": "The Guardian",
         "category": "housing"
       },
       {
-        "title": "I was once a celebrity makeup artist. Then I spent 224 days in New York City homeless shelters",
-        "url": "https://www.theguardian.com/us-news/2026/dec/19/makeup-artist-homelessness",
-        "description": "My time in the shelter system taught me that the institutions designed to catch people in crisis could also entangle them in new onesA particular kind of disorientation comes with losing stability....",
+        "title": "Six in 10 rough sleepers offered route off streets last month under Burnham plan",
+        "url": "https://www.theguardian.com/society/2026/dec/21/rough-sleepers-offered-route-off-streets-burnham-plan",
+        "description": "Angela Rayner says councils and charities in England are working hard to meet scheme’s Christmas deadlineMore than half of people sleeping rough in England were offered a route off the streets in t...",
         "source": "The Guardian",
         "category": "housing"
       },
       {
-        "title": "New York City is demolishing this public housing development. The tenants are fighting back",
-        "url": "https://www.theguardian.com/us-news/2026/dec/18/new-york-tenants-nycha-housing",
-        "description": "A showdown over a Manhattan public housing demolition pits a DSA-aligned tenants group against Zohran MamdaniJacqueline Lara moved into her three-bedroom apartment in Manhattan 24 years ago. It’s w...",
+        "title": "Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge",
+        "url": "https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt",
+        "description": "Experts warn of obstacles to ‘permanent’ Everyone In policy such as complex cases and unsuitable accommodationAndy Burnham’s pledge to get rough sleepers off the streets will be “difficult” to meet...",
         "source": "The Guardian",
         "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "title": "China threatens measures against US laws to restrict AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+        "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "title": "Four Seasons singer Frankie Valli dies aged 92",
+        "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+        "description": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Stanford student charged with rape is back in class - many on campus want to know why",
-        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
-        "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+        "title": "European investigators to help Serbia establish cause of deadly explosion",
+        "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+        "description": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
