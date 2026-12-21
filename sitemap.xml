@@ -45,6 +45,11 @@
   <!-- PM Article Pages (static, crawlable) -->
   <url>
     <loc>https://didtheydeliver.co.uk/andy-burnham/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://didtheydeliver.co.uk/keir-starmer/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -175,6 +180,13 @@
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://didtheydeliver.co.uk/tv-licence-promises/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
 </urlset>
