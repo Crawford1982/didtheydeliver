@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T21:06:12.349092+00:00",
+  "fetched_at": "2026-12-21T04:01:21.560620+00:00",
   "headlines": {
     "government": [
       {
@@ -54,9 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "I asked an AI bot to make my phone calls. Here's what happened",
-        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-        "description": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+        "title": "'Dunesday' helps smash US box office record with $465m weekend",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+        "description": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -77,9 +77,9 @@
         "category": "nhs"
       },
       {
-        "title": "‘You’re getting your life back’: success stories from alcohol addiction scheme being trialled by NHS",
-        "url": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs",
-        "description": "Two Australians tell how being monitored at home rather than in rehab helped them recover• NHS to trial ‘game-changing’ treatment for alcohol dependenceThe UK’s NHS is going to trial a new way of t...",
+        "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+        "url": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+        "description": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme• You’re getting your life back’: success stories from alcohol addiction schemeDependent drinke...",
         "source": "The Guardian",
         "category": "nhs"
       },
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "Storm to cause 'problems with Christmas travel' in the US",
-        "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-        "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+        "title": "US braces for storm that could bring Christmas travel disruption",
+        "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+        "description": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -192,13 +192,6 @@
     ],
     "foreign_policy": [
       {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
         "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
         "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
         "description": "Services across the bridge have been suspended as officials inspect the structure for damage.",
@@ -206,9 +199,16 @@
         "category": "foreign_policy"
       },
       {
-        "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
-        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-        "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+        "description": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+        "description": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
