@@ -1,37 +1,51 @@
 {
-  "fetched_at": "2026-12-22T00:03:28.700365+00:00",
+  "fetched_at": "2026-12-22T13:30:30.485667+00:00",
   "headlines": {
     "government": [
       {
-        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
-        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
-        "description": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on BritainThe UN security council was forced on Monday to appoint a caretaker secretar...",
+        "title": "Burnham confirms he wants new second chamber to be elected by regional list system – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
+        "description": "Prime minister gives details on how a senate of the nations and regions, his planned replacement for the House of Lords, would workAndy Burnham has suggested that the government may tighten the law...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Manchester City owners received £120m in taxpayer-funded property loans",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
-        "description": "Exclusive: Sum criticised as ‘sweetheart’ deal that failed to deliver single affordable homeThe billionaire owners of Manchester City received £120m in taxpayer-funded loans as part of a “sweethear...",
+        "title": "UK living standards stagnated in third quarter of year – ONS",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/22/uk-living-standards-stagnated-in-third-quarter-of-year-ons",
+        "description": "Figures underline extent of challenge facing Andy Burnham in tackling cost of living crisisLiving standards in the UK stagnated in the third quarter of this year, official figures show, underlining...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-        "description": "PM says investigation under way as No 10 continues to play down rift over scrapping House of LordsAndy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged som...",
+        "title": "Burnham: allowing children to have mobile phones is like giving them cigarettes",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/burnham-mobile-phones-cigarettes",
+        "description": "Appearing on parenting podcast, PM says the government wants to help families by giving out ‘really clear guidance’UK politics live – latest updatesAllowing children to have mobile phones is like g...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "PM vows to take action after anonymous briefings against the King",
-        "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-        "description": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
+        "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
+        "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
+        "description": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "Oil price jumps over 3% after latest Middle East tanker attacks – business live",
+        "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+        "description": "Real household disposable income per head growth was flat in July-September 2026, new data showsUK borrowed less than expected last month as debt interest rates fallToday’s downward revision to UK ...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
+        "title": "UK borrows less than expected in November as debt interest rates fall",
+        "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+        "description": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economistsBusiness live –latest updatesThe UK government borrowed £8.7bn in November, lower than expected, afte...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
         "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
@@ -40,23 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "Japan out, New Zealand in: how the best-value holiday spots are changing for Australians",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/21/japan-new-zealand-europe-best-value-holidays-overseas-travel-australian-dollar",
-        "description": "Favourable exchange rates aren’t the only factor influencing where Australians vacation overseas, but trends are starting to shiftGet our breaking news email, free app or daily news podcastA sluggi...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
-        "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
-        "description": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules“People from overseas have always made a major contribution to the UK, economic...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "title": "UK government borrows less than expected in November",
+        "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+        "description": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -84,9 +84,9 @@
         "category": "nhs"
       },
       {
-        "title": "Why a very early Alzheimer's jab trial is showing promise",
-        "url": "https://www.bbc.co.uk/news/articles/crjww3pj4pzyo?at_medium=RSS&at_campaign=rss",
-        "description": "The drug reduced levels of tau, a protein linked to the disease, in healthy volunteers - but it's too soon to say if it could benefit dementia patients.",
+        "title": "Key baby checks carried out by less qualified staff in parts of England, analysis finds",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+        "description": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
         "source": "BBC News",
         "category": "nhs"
       }
@@ -116,9 +116,16 @@
     ],
     "climate": [
       {
-        "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+        "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
         "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-        "description": "Total fire bans in force across large parts of Victoria, South Australia and Tasmania as temperatures expected to climb into 40sGet our breaking news email, free app or daily news podcastMillions o...",
+        "description": "Operation under way to relocate more than 170 hikers and staff from Tasman national park by boat and helicopter due to fire threatGet our breaking news email, free app or daily news podcastEmergenc...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
+      {
+        "title": "Guardian readers raise more than £400,000 for charity appeal",
+        "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
+        "description": "Donations from thousands of people will help emergency responses to climate-related disasters around the worldDonate to the 2026 Guardian charity appeal hereMore than £400,000 has been raised so fa...",
         "source": "The Guardian",
         "category": "climate"
       },
@@ -130,21 +137,21 @@
         "category": "climate"
       },
       {
-        "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-        "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-        "description": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 househo...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-        "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-        "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+        "title": "Christmas Eve supermoon to light up UK night sky",
+        "url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+        "description": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
+      {
+        "title": "Tuesday briefing: How author Katherine Rundell is getting children reading again",
+        "url": "https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
+        "description": "In today’s newsletter: With the distraction of screens, proliferation of AI and closure of libraries, the reading ambassador explains why we must urgently protect children from techGood morning. Te...",
+        "source": "The Guardian",
+        "category": "education"
+      },
       {
         "title": "Cambridge University asks chancellor Chris Smith to ‘step back from all official duties’",
         "url": "https://www.theguardian.com/politics/2026/dec/21/cambridge-university-chancellor-chris-smith-step-back-official-duties",
@@ -158,16 +165,16 @@
         "description": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of speciesIn 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles D...",
         "source": "The Guardian",
         "category": "education"
-      },
-      {
-        "title": "Cambridge embroiled in new row as chancellor steps back over sexual allegations",
-        "url": "https://www.theguardian.com/education/2026/dec/19/cambridge-embroiled-in-new-row-over-allegations-against-chancellor",
-        "description": "Chris Smith steps down ‘on interim basis’ and launches broadside against vice-chancellor after misconduct investigationThe University of Cambridge’s chancellor has stepped back from his duties foll...",
-        "source": "The Guardian",
-        "category": "education"
       }
     ],
     "housing": [
+      {
+        "title": "What happened next: the east London housing estate where the taps ran dry",
+        "url": "https://www.theguardian.com/society/2026/dec/22/what-happened-next-the-east-london-housing-estate-where-the-taps-ran-dry",
+        "description": "Last Christmas, hundreds of flats were left without running water – leaving residents unable able to wash, cook or flush their toilet. It took until the end of the summer for it flow uninterrupted ...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
       {
         "title": "Manchester City owners received £120m in taxpayer-funded property loans",
         "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
@@ -181,34 +188,27 @@
         "description": "Martin Wicks responds to the prime minister’s announcement of £20bn funding towards a new council house delivery fundPolly Toynbee was mistaken when she said that £60bn is “going to council housing...",
         "source": "The Guardian",
         "category": "housing"
-      },
-      {
-        "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
-        "description": "PM says investigation under way as No 10 continues to play down rift over scrapping House of LordsAndy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” but acknowledged som...",
-        "source": "The Guardian",
-        "category": "housing"
       }
     ],
     "foreign_policy": [
       {
+        "title": "Serbia blast death toll rises to 20 as Russia denies involvement",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+        "description": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
         "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
         "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "description": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-        "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-        "description": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-        "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+        "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+        "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+        "description": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
