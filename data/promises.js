@@ -26,7 +26,7 @@ const STATS = {
 };
 
 const PMS = [
-  { id: 'burnham', fn: 'Andy', ln: 'Burnham', years: 'Jul 2026–Present', party: 'Labour', cls: 'lab', active: true, since: '2026-07-20', days: null, broken: 0, kept: 2, partial: 0, pending: 7, approval: '—', appSrc: 'Too early to poll', appBadge: 'TOO EARLY TO JUDGE',
+  { id: 'burnham', fn: 'Andy', ln: 'Burnham', years: 'Jul 2026–Present', party: 'Labour', cls: 'lab', active: true, since: '2026-07-20', days: null, broken: 0, kept: 2, partial: 0, pending: 7, approval: '−16', appSrc: 'Ipsos, Dec 2026', appBadge: 'TOO EARLY TO JUDGE',
     verdict: 'In office since 20 July 2026. Early pledges on devolution, energy VAT and rough sleeping; most flagship commitments not yet due.',
     pledges: [
       { p: "Remove VAT from domestic electricity bills", k: true, n: "Took effect 1 October 2026. ~£45/yr typical saving. Temporary — funded only until March 2027." },
@@ -40,7 +40,7 @@ const PMS = [
       { p: "Publish a 10-year plan for Britain", k: 'n', n: "Announced but not published by December 2026." }
     ]
   },
-  { id: 'starmer', fn: 'Keir', ln: 'Starmer', years: '2024–2026', party: 'Labour', cls: 'lab', active: false, days: 745, broken: 5, kept: 0, partial: 5, pending: 0, approval: '−66', appSrc: 'Ipsos Sept 2025', appBadge: 'LOWEST IPSOS RATING ON RECORD',
+  { id: 'starmer', fn: 'Keir', ln: 'Starmer', years: '2024–2026', party: 'Labour', cls: 'lab', active: false, days: 745, broken: 5, kept: 0, partial: 5, pending: 0, approval: '−60', appSrc: 'Final Ipsos, May 2026', appBadge: 'LOWEST IPSOS RATING ON RECORD',
     verdict: '5 of 10 tracked pledges broken. Lowest Ipsos net satisfaction for any Prime Minister (Sept 2025).',
     pledges: [
       { p: "No tax rises on working people", k: false, n: "Employee National Insurance stayed at 8%, but the employer rate rose from 13.8% to 15% in April 2025. The OBR expected most of the cost to pass to workers, mainly through lower wages. Whether this breaks the wording is disputed." },
@@ -55,27 +55,27 @@ const PMS = [
       { p: "Reduce NHS waiting times", k: 'p', n: "The list fell from about 7.62 million in July 2024 to 7.33 million in July 2026. The 18-week standard was still far from met." }
     ]
   },
-  { id: 'sunak', fn: 'Rishi', ln: 'Sunak', years: '2022–2024', party: 'Conservative', cls: 'con', days: 619, broken: 4, kept: 1, partial: 0, pending: 0, approval: '−40', appSrc: '2024 election', appBadge: '',
+  { id: 'sunak', fn: 'Rishi', ln: 'Sunak', years: '2022–2024', party: 'Conservative', cls: 'con', days: 619, broken: 4, kept: 1, partial: 0, pending: 0, approval: '−55', appSrc: 'Final Ipsos, June 2024', appBadge: '',
     verdict: 'Mixed record on 5 pledges. Lost 2024 election by historic landslide.',
     pledges: [
       { p: "Halve inflation by end of 2023", k: true, n: "Fell from 10.7% to 4.0% by December 2023. Bank of England rate rises and lower global energy prices did most of the work." },
       { p: "Grow the economy", k: false, n: "The economy shrank in the second half of 2023, a technical recession, and grew very little over the year." },
       { p: "Reduce NHS backlogs", k: false, n: "The waiting list reached a record 7.77 million in September 2023 and was higher when he left office than when he made the pledge." },
       { p: "Stop the boats", k: false, n: "29,437 people crossed by small boat in 2023, down from 45,755 in 2022, then 36,816 in 2024. Crossings were not stopped, and no asylum claim was processed in Rwanda." },
-      { p: "Cut debt as % of GDP", k: false, n: "Debt rose from 100% to over 101% of GDP during tenure. Fiscal drag raised effective taxes but deficit remained stubborn." }
+      { p: "Cut debt as % of GDP", k: false, n: "Debt was about 97.5% of GDP in October 2022 and 99.5% in June 2024 (ONS figures at the time)." }
     ]
   },
-  { id: 'truss', fn: 'Liz', ln: 'Truss', years: 'Sep–Oct 2022', party: 'Conservative', cls: 'con', days: 49, broken: 4, kept: 0, partial: 1, pending: 0, approval: '−60', appSrc: '49 days', appBadge: 'SHORTEST-SERVING PM IN HISTORY',
+  { id: 'truss', fn: 'Liz', ln: 'Truss', years: 'Sep–Oct 2022', party: 'Conservative', cls: 'con', days: 49, broken: 4, kept: 0, partial: 1, pending: 0, approval: '−51', appSrc: 'Final Ipsos, Oct 2022', appBadge: 'SHORTEST-SERVING PM IN HISTORY',
     verdict: '49 days. Mini-budget crashed the pound. Mortgage rates spiked across the UK. Resigned.',
     pledges: [
       { p: "Unfunded £45bn tax cuts without market disruption", k: false, n: "The pound fell to a record low against the dollar, gilt yields spiked and the Bank of England stepped in. Mortgage rates rose sharply." },
-      { p: "Growth, growth, growth agenda", k: false, n: "Economy shrank. OBR forecasts publicly ignored. Successor Sunak abandoned growth agenda for fiscal tightening within weeks." },
-      { p: "No return to austerity", k: false, n: "Successor Sunak announced significant spending cuts immediately after taking office. Truss's anti-austerity stance discredited." },
+      { p: "Growth, growth, growth agenda", k: false, n: "Economy shrank. No OBR forecast was published with the plan. The next government moved to tax rises and spending restraint." },
+      { p: "No return to austerity", k: false, n: "The November 2022 Autumn Statement, after she left office, set out spending restraint and tax rises." },
       { p: "Energy price guarantee", k: 'p', n: "Announced but Truss resigned before full implementation. Hunt continued the scheme under modified terms." },
       { p: "Stability and competence in government", k: false, n: "Markets rejected her policy within hours. Chancellor sacked after two weeks. Prime Minister resigned after 49 days. Historic loss of confidence." }
     ]
   },
-  { id: 'johnson', fn: 'Boris', ln: 'Johnson', years: '2019–2022', party: 'Conservative', cls: 'con', days: 1140, broken: 6, kept: 1, partial: 1, pending: 0, approval: '−35', appSrc: 'Partygate 2022', appBadge: '',
+  { id: 'johnson', fn: 'Boris', ln: 'Johnson', years: '2019–2022', party: 'Conservative', cls: 'con', days: 1140, broken: 6, kept: 1, partial: 1, pending: 0, approval: '−45', appSrc: 'Final Ipsos, July 2022', appBadge: '',
     verdict: '40 hospitals pledge off track. Partygate. Announced resignation July 2022.',
     pledges: [
       { p: "40 new hospitals by 2030", k: false, n: "In July 2023 the National Audit Office found the plans would give 32 hospitals meeting the government's own definition, not 40, and that eight schemes had slipped into the 2030s." },
@@ -88,7 +88,7 @@ const PMS = [
       { p: "No tax rises (2019 manifesto)", k: false, n: "The manifesto ruled out raising the rates of income tax, National Insurance and VAT. National Insurance rates rose in April 2022." }
     ]
   },
-  { id: 'may', fn: 'Theresa', ln: 'May', years: '2016–2019', party: 'Conservative', cls: 'con', days: 1106, broken: 5, kept: 1, partial: 2, pending: 0, approval: '−30', appSrc: 'Exit 2019', appBadge: '',
+  { id: 'may', fn: 'Theresa', ln: 'May', years: '2016–2019', party: 'Conservative', cls: 'con', days: 1106, broken: 5, kept: 1, partial: 2, pending: 0, approval: '−44', appSrc: 'Final Ipsos, June 2019', appBadge: '',
     verdict: '"Strong and stable government." Lost majority in snap election. Brexit rejected 3 times. Resigned.',
     pledges: [
       { p: "Brexit means Brexit — we will leave the EU", k: 'p', n: "May triggered Article 50 and negotiated a deal, but Parliament rejected it. The UK left in January 2020 under Boris Johnson." },
@@ -101,10 +101,10 @@ const PMS = [
       { p: "Strong and stable government", k: false, n: "Lost majority in 2017 snap election. Propped up by DUP. Suffered three historic parliamentary defeats on Brexit Withdrawal Agreement." }
     ]
   },
-  { id: 'cameron', fn: 'David', ln: 'Cameron', years: '2010–2016', party: 'Conservative', cls: 'con', days: 2255, broken: 3, kept: 5, partial: 0, pending: 0, approval: '+3', appSrc: '2015 election', appBadge: '',
+  { id: 'cameron', fn: 'David', ln: 'Cameron', years: '2010–2016', party: 'Conservative', cls: 'con', days: 2255, broken: 3, kept: 5, partial: 0, pending: 0, approval: '−23', appSrc: 'Final Ipsos, June 2016', appBadge: '',
     verdict: 'Net migration peaked at 330K against "tens of thousands" target. Gambled Brexit referendum and resigned.',
     pledges: [
-      { p: "Eliminate the deficit by 2015", k: false, n: "Deficit was still £57 billion when he resigned in 2016. OBR confirmed miss of target by significant margin. Goal posts moved after 2015." },
+      { p: "Eliminate the deficit by 2015", k: false, n: "Borrowing was still about £76 billion in 2015–16, against a June 2010 forecast of £20 billion. The target date was moved back." },
       { p: "Ring-fence NHS budget", k: true, n: "NHS spending rose in real terms throughout his tenure. Ring-fence was maintained despite austerity elsewhere." },
       { p: "Reduce net migration to tens of thousands", k: false, n: "Hit record 330,000 net migration in 2015. Target missed every single year. No policy measure achieved promised reduction." },
       { p: "Legislate for same-sex marriage", k: true, n: "Marriage (Same Sex Couples) Act 2013 passed and implemented. Landmark achievement against party opposition." },
@@ -114,7 +114,7 @@ const PMS = [
       { p: "Introduce the 'Pupil Premium'", k: true, n: "Delivered. Extra funding per disadvantaged pupil implemented from 2010. Continued throughout government." }
     ]
   },
-  { id: 'brown', fn: 'Gordon', ln: 'Brown', years: '2007–2010', party: 'Labour', cls: 'lab', days: 1049, broken: 4, kept: 4, partial: 0, pending: 0, approval: '−35', appSrc: '2010 election', appBadge: '',
+  { id: 'brown', fn: 'Gordon', ln: 'Brown', years: '2007–2010', party: 'Labour', cls: 'lab', days: 1049, broken: 4, kept: 4, partial: 0, pending: 0, approval: '−24', appSrc: 'Final Ipsos, Apr 2010', appBadge: '',
     verdict: '"No more boom and bust." Worst financial crash since the 1930s happened on his watch.',
     pledges: [
       { p: "\"No more boom and bust\"", k: false, n: "The 2008 financial crisis was the worst since the Great Depression. The boom-bust cycle had decisively returned." },
@@ -127,17 +127,15 @@ const PMS = [
       { p: "Investment in SureStart children's centres", k: true, n: "2,500+ centres opened, providing early intervention, education, health services and support for disadvantaged families." }
     ]
   },
-  { id: 'blair', fn: 'Tony', ln: 'Blair', years: '1997–2007', party: 'Labour', cls: 'lab', days: 3708, broken: 3, kept: 5, partial: 0, pending: 0, approval: '+30', appSrc: 'Peak 2001', appBadge: '',
+  { id: 'blair', fn: 'Tony', ln: 'Blair', years: '1997–2007', party: 'Labour', cls: 'lab', days: 3708, broken: 1, kept: 5, partial: 0, pending: 0, approval: '−27', appSrc: 'Final Ipsos, June 2007', appBadge: '',
     verdict: 'Iraq War. Tuition fees introduced then trebled. PFI debt still costing the NHS billions today.',
     pledges: [
       { p: "No top-up tuition fees (2001 manifesto)", k: false, n: "The 2001 manifesto ruled out top-up fees. Parliament passed variable fees of up to £3,000 in 2004, charged from 2006. Flat fees of £1,000 had already arrived in 1998." },
-      { p: "Iraq has WMD deployable in 45 minutes", k: false, n: "Intelligence was wrong. No WMD found. 179 British deaths, 150,000–600,000 Iraqi deaths. Chilcot Inquiry (2016): avoidable." },
       { p: "Reduce NHS waiting lists", k: true, n: "18-week target introduced and largely met. Waiting lists fell significantly. Major investment in hospitals and staff." },
       { p: "Deliver Scottish Parliament and Welsh Assembly", k: true, n: "Both established via referendums in 1997. Began sitting in 1999. Permanent constitutional change delivered." },
       { p: "Education, Education, Education — raise standards", k: true, n: "GCSE pass rates rose, primary SATs improved, Academies programme launched. School standards rose significantly." },
       { p: "Fox hunting ban", k: true, n: "Hunting Act 2004 passed after long battle with House of Lords. Long-standing Labour pledge delivered." },
-      { p: "Keep Britain out of the Euro", k: true, n: "Five economic tests not met. UK never joined Eurozone. Policy held throughout tenure." },
-      { p: "No return to boom and bust", k: false, n: "Economic stability held during Blair tenure, but 2008 crisis hit weeks after he left office. Later governments inherited financial collapse." }
+      { p: "Keep Britain out of the Euro", k: true, n: "Five economic tests not met. UK never joined Eurozone. Policy held throughout tenure." }
     ]
   }
 ];
