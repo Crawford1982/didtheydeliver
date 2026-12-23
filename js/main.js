@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', () => {
   loadHeadlinesFromJSON();
   buildCPISpark();
 
-  const total = typeof STATS !== 'undefined' ? STATS.brokenTotal : PMS.reduce((s, p) => s + p.broken, 0);
+  const total = PMS.reduce((s, p) => s + p.broken, 0);
   animCount(document.getElementById('nav-broken'), total, 1500);
   animCount(document.getElementById('rc-broken'), total, 1800);
 
@@ -218,7 +218,7 @@ function loadPM(id) {
   const newTitle = titleTemplates[id] || ('Did ' + pmFull + ' Deliver? — UK PM Pledge Tracker | Did They Deliver?');
   document.title = newTitle;
 
-  const newDesc = pmFull + ' — ' + pm.broken + ' broken pledges, ' + pm.kept + ' kept. ' +
+  const newDesc = pmFull + ' — ' + pm.broken + ' broken pledges, ' + pm.kept + ' kept, from ' + pm.pledges.length + ' tracked. ' +
     'Independent, politically neutral UK accountability tracker. Data from ONS, NHS England, Parliament.uk.';
   const metaDesc = document.querySelector('meta[name="description"]');
   if (metaDesc) metaDesc.setAttribute('content', newDesc);
@@ -276,7 +276,7 @@ function loadPM(id) {
     <div class="pm-score-row">
       <div class="pm-sc"><div class="pm-sc-v" style="color:var(--red)">${pm.broken}</div><div class="pm-sc-l">Broken</div></div>
       <div class="pm-sc"><div class="pm-sc-v" style="color:var(--green)">${pm.kept}</div><div class="pm-sc-l">Kept</div></div>
-      <div class="pm-sc"><div class="pm-sc-v" style="color:var(--amber)">${pm.score}%</div><div class="pm-sc-l">Score</div></div>
+      <div class="pm-sc"><div class="pm-sc-v" style="color:var(--amber)">${pm.partial + pm.pending}</div><div class="pm-sc-l">${pm.pending ? 'Pending' : 'Partial'}</div></div>
     </div>
     <div class="pm-approval">
       <div>
@@ -339,7 +339,11 @@ function renderHeadlinesFromJSON(data) {
 
 function renderSpectrumHeadlines() {
   const list = document.getElementById('spectrum-list');
-  if (!list || typeof SPECTRUM_HEADLINES === 'undefined') return;
+  if (!list) return;
+  if (typeof SPECTRUM_HEADLINES === 'undefined') {
+    list.innerHTML = '<p class="spec-hl">Headlines are unavailable right now.</p>';
+    return;
+  }
   list.innerHTML = SPECTRUM_HEADLINES.map(h => {
     const leanLabel = (h.lean === 'c-left') ? 'Centre-left' : (h.lean === 'far-r') ? 'Far right' : h.lean.charAt(0).toUpperCase() + h.lean.slice(1);
     return `<article class="spec-card">
@@ -387,22 +391,25 @@ function switchView(v, el) {
 
 function buildDataView() {
   const s = typeof STATS !== 'undefined' ? STATS : {
-    brokenTotal: PMS.reduce((sum, p) => sum + p.broken, 0),
     nhsWaiting: '7.40M', netMigration: '77,000', cpi: '3.6%', housePrice: '£272,000',
-    threatLevel: 'SUBSTANTIAL', labourBroken: 119, conBroken: 128, pctKept: 38, pctPartial: 24,
-    nhsAvgWeeks: 63, nhsTargetWeeks: 18, nhsChangeSince2010: '+350%', migTarget10k: '~10K', migPeak: '944K',
+    threatLevel: 'SEVERE',
+    nhsMedianWeeks: 12, nhsTargetWeeks: 18, nhsChangeSince2010: '+184%', migTarget10k: '~10K', migPeak: '944K',
     lastUpdated: '—'
   };
+  // pledge counts always come from the listed pledges
+  const sum = f => PMS.reduce((n, p) => n + f(p), 0);
+  const listed = sum(p => p.pledges.length);
+  const brokenBy = party => sum(p => p.party === party ? p.broken : 0);
   const grid = document.getElementById('dv-stats-grid');
   grid.innerHTML = `
-    <div class="stat-block"><div class="sb-lbl">Broken promises (all PMs)</div><div class="sb-big" style="color:var(--red)">${s.brokenTotal}</div><div class="sb-sub">Labour ${s.labourBroken} · Conservative ${s.conBroken}</div><div class="sb-mini-row"><div class="sbm"><div class="sbm-v" style="color:var(--green)">${s.pctKept}%</div><div class="sbm-l">Kept</div></div><div class="sbm"><div class="sbm-v" style="color:var(--amber)">${s.pctPartial}%</div><div class="sbm-l">Partial</div></div></div></div>
-    <div class="stat-block"><div class="sb-lbl">NHS waiting list</div><div class="sb-big" style="color:#38bdf8">${s.nhsWaiting}</div><div class="sb-sub">Avg ${s.nhsAvgWeeks}wks · Target ${s.nhsTargetWeeks}wks</div><div class="sb-mini-row"><div class="sbm"><div class="sbm-v" style="color:var(--red)">${s.nhsChangeSince2010}</div><div class="sbm-l">Since 2010</div></div></div></div>
+    <div class="stat-block"><div class="sb-lbl">Broken promises (all PMs)</div><div class="sb-big" style="color:var(--red)">${sum(p => p.broken)}</div><div class="sb-sub">Labour ${brokenBy('Labour')} · Conservative ${brokenBy('Conservative')}</div><div class="sb-mini-row"><div class="sbm"><div class="sbm-v" style="color:var(--green)">${Math.round(100 * sum(p => p.kept) / listed)}%</div><div class="sbm-l">Kept</div></div><div class="sbm"><div class="sbm-v" style="color:var(--amber)">${Math.round(100 * sum(p => p.partial + p.pending) / listed)}%</div><div class="sbm-l">Partial / pending</div></div></div></div>
+    <div class="stat-block"><div class="sb-lbl">NHS waiting list</div><div class="sb-big" style="color:#38bdf8">${s.nhsWaiting}</div><div class="sb-sub">Median ${s.nhsMedianWeeks}wks · Target ${s.nhsTargetWeeks}wks</div><div class="sb-mini-row"><div class="sbm"><div class="sbm-v" style="color:var(--red)">${s.nhsChangeSince2010}</div><div class="sbm-l">Since 2010</div></div></div></div>
     <div class="stat-block"><div class="sb-lbl">Net migration</div><div class="sb-big" style="color:var(--amber)">${s.netMigration}</div><div class="sb-sub">Peak ${s.migPeak} · Target ${s.migTarget10k}</div></div>
     <div class="stat-block"><div class="sb-lbl">CPI inflation</div><div class="sb-big" style="color:var(--green)">${s.cpi}</div></div>
     <div class="stat-block"><div class="sb-lbl">House price</div><div class="sb-big" style="color:#a855f7">${s.housePrice}</div></div>
     <div class="stat-block"><div class="sb-lbl">Terror threat</div><div class="sb-big" style="color:var(--amber);font-size:20px">${s.threatLevel}</div></div>`;
   const tbody = document.getElementById('dv-pm-tbody');
-  tbody.innerHTML = PMS.map(pm => `<tr><td>${pm.fn} ${pm.ln}</td><td>${pm.party}</td><td>${pm.years}</td><td style="color:var(--red)">${pm.broken}</td><td style="color:var(--green)">${pm.kept}</td><td>${pm.score}%</td></tr>`).join('');
+  tbody.innerHTML = PMS.map(pm => `<tr><td>${pm.fn} ${pm.ln}</td><td>${pm.party}</td><td>${pm.years}</td><td style="color:var(--red)">${pm.broken}</td><td style="color:var(--green)">${pm.kept}</td><td>${pm.partial + pm.pending}</td></tr>`).join('');
   document.getElementById('dv-last-updated').textContent = s.lastUpdated || '—';
 }
 
@@ -424,11 +431,11 @@ function openModal(id) {
   modalPreviousFocus = document.activeElement;
   const pc = pm.cls === 'lab' ? 'var(--lab)' : 'var(--con)';
   document.getElementById('m-name').textContent = pm.fn + ' ' + pm.ln;
-  document.getElementById('m-sub').innerHTML = `<span style="color:${pc}">${pm.party}</span> · ${pm.years} · Delivery score: <span style="color:var(--red)">${pm.score}%</span> · ${pm.verdict}`;
+  document.getElementById('m-sub').innerHTML = `<span style="color:${pc}">${pm.party}</span> · ${pm.years} · ${pm.verdict}`;
   document.getElementById('m-pledges').innerHTML = pm.pledges.map(p => {
-    const icon = p.k === true ? '✓' : p.k === false ? '✗' : '~';
+    const icon = p.k === true ? '✓' : p.k === false ? '✗' : p.k === 'n' ? '…' : '~';
     const col = p.k === true ? 'var(--green)' : p.k === false ? 'var(--red)' : 'var(--amber)';
-    const lbl = p.k === true ? 'KEPT' : p.k === false ? 'BROKEN' : 'PARTIAL';
+    const lbl = p.k === true ? 'KEPT' : p.k === false ? 'BROKEN' : p.k === 'n' ? 'PENDING' : 'PARTIAL';
     return `<div class="pledge-item">
       <div class="pi-icon" style="color:${col}">${icon}</div>
       <div>

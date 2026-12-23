@@ -376,8 +376,8 @@ def build_pledge_tracker(stats):
         "pm": "burnham",
         "pledge": "Unfreeze the tax personal allowance",
         "target": "Unfreeze thresholds",
-        "current": "U-turn before taking office \u2014 'difficult given the financial circumstances'",
-        "status": "broken",
+        "current": "No immediate change planned, he said after taking office",
+        "status": "partial",
         "source": "The Independent",
     })
 
@@ -405,20 +405,6 @@ def build_pledge_tracker(stats):
             "current": f"{rtt_m:.2f}M pathways waiting ({stats['nhs_rtt'].get('period', '')})",
             "status": "partial" if rtt_m < 7.6 else "broken",
             "source": "NHS England RTT",
-        })
-
-    if "net_migration" in stats:
-        mig = stats["net_migration"]["value"]
-        pledges.append({
-            "pm": "burnham",
-            "pledge": "Control net migration",
-            "target": "Keep migration falling from the 944,000 peak",
-            "current": (
-                f"{stats['net_migration']['display']} "
-                f"({stats['net_migration']['period']}) \u2014 inherited trend, not a new policy"
-            ),
-            "status": "kept" if mig <= 300000 else "partial",
-            "source": "ONS LTIM",
         })
 
     return pledges

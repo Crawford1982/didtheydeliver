@@ -99,7 +99,7 @@
 
     const statsToShow = [
       { key: 'cpi',           icon: '📈', context: 'Target: 2.0%' },
-      { key: 'nhs_rtt',       icon: '🏥', context: 'Baseline: 7.54M (Jul 2024)' },
+      { key: 'nhs_rtt',       icon: '🏥', context: 'Baseline: 7.62M (Jul 2024)' },
       { key: 'boe_rate',      icon: '🏦', context: 'Set by Bank of England' },
       { key: 'net_migration', icon: '🌍', context: 'Record peak: 944K (YE Mar 2023)' },
       { key: 'house_prices',  icon: '🏠', context: 'Up 63% since 2010' },
