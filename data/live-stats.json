@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T14:48:34Z",
-  "updated_readable": "22 December 2026",
+  "updated": "2026-12-23T14:40:03Z",
+  "updated_readable": "23 December 2026",
   "stats": {
     "cpi": {
       "value": 3.6,
@@ -41,7 +41,7 @@
     "boe_rate": {
       "value": 4.0,
       "display": "4.00%",
-      "period": "21 Dec 2026",
+      "period": "22 Dec 2026",
       "label": "BoE Base Rate",
       "color": "a",
       "source": "Bank of England IUDBEDR",
