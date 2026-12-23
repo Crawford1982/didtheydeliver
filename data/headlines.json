@@ -1,37 +1,51 @@
 {
-  "fetched_at": "2026-12-23T04:51:39.489704+00:00",
+  "fetched_at": "2026-12-23T13:07:34.930199+00:00",
   "headlines": {
     "government": [
       {
-        "title": "Inside the race to get rough sleepers a bed by Christmas – podcast",
-        "url": "https://www.theguardian.com/news/audio/2026/dec/23/race-get-rough-sleepers-bed-christmas-podcast",
-        "description": "Helen Pidd heads to Sheffield to see what Andy Burnham’s promise to offer every rough sleeper in England a bed by Christmas looks like on the groundAndy Burnham’s first pledge as prime minister was...",
+        "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+        "description": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leadersChris Philp, the shadow home secretary, has been tweeting this morning about ...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
-        "description": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or moreSenior police chiefs are increasingly fearful Andy Burnham will compromise on a radical...",
+        "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
+        "description": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’UK politics live – latest updatesNigel Farage has become embroiled in a row with the pr...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Albanian PM accuses Farage of ‘lazy scapegoating’ after Reform suggests visa ban on some countries – as it happened",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
-        "description": "Edi Rama tells Reform leader to ‘stop badmouthing my country’ in social media exchangeAndy Burnham has said that he despises Westminster’s culture of unattributable briefings.He was speaking as he,...",
+        "title": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
+        "description": "The leader of the Green party in England and Wales also says he is likely to sit out any upcoming byelections in order to ‘platform other people’Zack Polanski has said he is likely to sit out any u...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-        "url": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss",
-        "description": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
+        "title": "Farage to receive state-funded armed security after increase in threats",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss",
+        "description": "Calls for a rethink of the Reform UK leader's security increased after the killing of party spokeswoman Ann Widdecombe.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
+        "url": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+        "description": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in LondonStocks are continuing to rally in London, lifting the FTSE 100 share index up by ...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
+        "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+        "url": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+        "description": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefitIn 2016, when Donald Trump launched his first successful run for the presidency, Jo...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
         "url": "https://www.theguardian.com/commentisfree/2026/dec/22/the-guardian-view-on-javier-mileis-recession-the-familiar-failures-of-free-market-fundamentalism",
@@ -40,23 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "Oil price jumps over 3% after latest Middle East tanker attacks – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
-        "description": "Real household disposable income per head growth was flat in July-September 2026, new data showsUK borrowed less than expected last month as debt interest rates fallToday’s downward revision to UK ...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-        "description": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and peopleBritain is poised to block Argentina’s bid to join a Pacific t...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-        "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-        "description": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+        "title": "Pet owners given more information on vet costs as reforms kick in",
+        "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+        "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
         "source": "BBC News",
         "category": "economy"
       }
@@ -70,16 +70,16 @@
         "category": "nhs"
       },
       {
-        "title": "Train GPs to spot signs of bipolar to speed up diagnoses, experts urge",
-        "url": "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
-        "description": "One in 50 people in the UK have bipolar but more than half lack a diagnosis, prompting calls to improve training for doctorsTraining GPs to spot the signs of bipolar could dramatically reduce the n...",
+        "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
+        "url": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
+        "description": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptionsIt was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a...",
         "source": "The Guardian",
         "category": "nhs"
       },
       {
-        "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
-        "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
-        "description": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety Shortages of medicines have become an everyday occurrence in England and are put...",
+        "title": "Train GPs to spot signs of bipolar to speed up diagnoses, experts urge",
+        "url": "https://www.theguardian.com/society/2026/dec/21/bipolar-diagnoses-gp-training-experts",
+        "description": "One in 50 people in the UK have bipolar but more than half lack a diagnosis, prompting calls to improve training for doctorsTraining GPs to spot the signs of bipolar could dramatically reduce the n...",
         "source": "The Guardian",
         "category": "nhs"
       },
@@ -93,6 +93,13 @@
     ],
     "immigration": [
       {
+        "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
+        "description": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’UK politics live – latest updatesNigel Farage has become embroiled in a row with the pr...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
+      {
         "title": "Paraplegic asylum seeker told she must take inaccessible ‘no-choice’ Home Office accommodation",
         "url": "https://www.theguardian.com/uk-news/2026/dec/21/asylum-seeker-no-choice-inaccessible-home-office-accommodation",
         "description": "Roberta Henry, 58, who has been paralysed for a decade, was told she must climb two flights of stairs or face homelessnessAn asylum seeker who is paralysed from the waist down was told by officials...",
@@ -105,20 +112,20 @@
         "description": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warnScientists who have worked in Britain for years have had their lives upend...",
         "source": "The Guardian",
         "category": "immigration"
-      },
-      {
-        "title": "Labour risks slide towards negative net migration for shaky £10bn savings figure | Heather Stewart",
-        "url": "https://www.theguardian.com/business/2026/dec/20/labour-net-migration-savings-care-workers-settlement-rules",
-        "description": "The Treasury is soon likely to be fretting about the hit to economic growth as a result of changes to settlement rules“People from overseas have always made a major contribution to the UK, economic...",
-        "source": "The Guardian",
-        "category": "immigration"
       }
     ],
     "climate": [
       {
-        "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
+        "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
+        "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+        "description": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trendChiffchaff populations have increased by more than 1,400% in Scotland over the past 30 year...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
+      {
+        "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
         "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-        "description": "Rainfall has helped calm bushfires burning out of control in Victoria, South Australia and Tasmania as temperatures dropped as much as 20C on Get our breaking news email, free app or daily news pod...",
+        "description": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20CGet our breaking news email, free app or daily news podcastSydney has been lashed with sever...",
         "source": "The Guardian",
         "category": "climate"
       },
@@ -126,13 +133,6 @@
         "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
         "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
         "description": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email, free app or daily news podcas...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "Guardian readers raise more than £400,000 for charity appeal",
-        "url": "https://www.theguardian.com/society/2026/dec/22/guardian-charity-appeal-2026-climate-disasters",
-        "description": "Donations from thousands of people will help emergency responses to climate-related disasters around the worldDonate to the 2026 Guardian charity appeal hereMore than £400,000 has been raised so fa...",
         "source": "The Guardian",
         "category": "climate"
       },
@@ -146,6 +146,13 @@
     ],
     "education": [
       {
+        "title": "Cambridge University chancellor and vice-chancellor both face calls to resign",
+        "url": "https://www.theguardian.com/education/2026/dec/23/cambridge-university-chancellor-vice-calls-to-resign",
+        "description": "Chris Smith faces investigation into alleged sexual misconduct while Prof Deborah Prentice has been accused of mis-steps over death of Jason ArdayThe University of Cambridge’s chancellor and vice-c...",
+        "source": "The Guardian",
+        "category": "education"
+      },
+      {
         "title": "Tuesday briefing: How author Katherine Rundell is getting children reading again",
         "url": "https://www.theguardian.com/world/2026/dec/22/tuesday-briefing-how-author-katherine-rundell-is-getting-children-reading-again",
         "description": "In today’s newsletter: With the distraction of screens, proliferation of AI and closure of libraries, the reading ambassador explains why we must urgently protect children from techGood morning. Te...",
@@ -158,20 +165,20 @@
         "description": "Escalation follows investigation into alleged sexual misconduct of kissing a student in 2018The University of Cambridge has escalated its action against its chancellor, Chris Smith, asking him to “...",
         "source": "The Guardian",
         "category": "education"
-      },
-      {
-        "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
-        "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
-        "description": "Exclusive: Paths replicate lines of scientist’s drawing, with some ending abruptly to highlight extinction of speciesIn 1837, shortly after he returned from his voyage onboard HMS Beagle, Charles D...",
-        "source": "The Guardian",
-        "category": "education"
       }
     ],
     "housing": [
       {
-        "title": "What happened next: the east London housing estate where the taps ran dry",
-        "url": "https://www.theguardian.com/society/2026/dec/22/what-happened-next-the-east-london-housing-estate-where-the-taps-ran-dry",
-        "description": "Last Christmas, hundreds of flats were left without running water – leaving residents unable able to wash, cook or flush their toilet. It took until the end of the summer for it flow uninterrupted ...",
+        "title": "‘Two different worlds’: how neighboring eviction court systems in Louisiana lead to stark disparities for tenants",
+        "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/23/louisiana-two-eviction-court-systems",
+        "description": "Renters living on either side of a parish border in New Orleans face vastly different prospects in eviction court, as revealed by a first of its kind data analysisReginald Merchant’s apartment did ...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
+      {
+        "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
+        "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+        "description": "Zoopla says prices are falling in southern England and rising in Scotland and northern England, with mortgage and stamp duty costs holding back demand in LondonThe traditional UK north-south divide...",
         "source": "The Guardian",
         "category": "housing"
       },
@@ -181,34 +188,27 @@
         "description": "Helen Pidd heads to Sheffield to see what Andy Burnham’s promise to offer every rough sleeper in England a bed by Christmas looks like on the groundAndy Burnham’s first pledge as prime minister was...",
         "source": "The Guardian",
         "category": "housing"
-      },
-      {
-        "title": "Rough sleepers may face a new stigma as a result of Andy Burnham’s policy | Letters",
-        "url": "https://www.theguardian.com/society/2026/dec/22/rough-sleepers-may-face-a-new-stigma-as-result-of-andy-burnham-policy",
-        "description": "Those still on the streets after Christmas could be wrongly labelled ‘ungrateful’, warns Dr Andy GuiseYour report (Six in 10 rough sleepers offered route off streets last month under Burnham plan, ...",
-        "source": "The Guardian",
-        "category": "housing"
       }
     ],
     "foreign_policy": [
       {
         "title": "Trump confirms deal to sell historic property near White House to his library foundation",
         "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-        "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+        "description": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "SpaceX makes historic double catch of Starship rocket",
-        "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-        "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+        "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+        "description": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "What we know about Ukraine's new ballistic missile",
-        "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-        "description": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "description": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
