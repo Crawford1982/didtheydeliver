@@ -84,7 +84,7 @@ const PMS = [
       { p: "50,000 more nurses", k: true, n: "The government reported 51,245 more full-time equivalent nurses by September 2023 than in September 2019. The target was met after Johnson left office." },
       { p: "Rules are rules — COVID compliance", k: false, n: "Partygate: police investigated 12 gatherings and issued 126 fixed penalty notices. Johnson was fined for a birthday gathering during lockdown." },
       { p: "World-beating Test and Trace system", k: false, n: "In March 2021 the Public Accounts Committee found no clear evidence it had made a measurable difference. £37bn was the two-year budget, not the amount spent." },
-      { p: "Levelling up the North", k: false, n: "Regional inequality widened 2019–2022 per ONS data. London and South East continued to attract investment; Northern regions stagnated." },
+      { p: "Levelling up the North", k: false, n: "In March 2024 MPs on the Public Accounts Committee reported no compelling examples of delivery so far, with spending badly delayed." },
       { p: "No tax rises (2019 manifesto)", k: false, n: "The manifesto ruled out raising the rates of income tax, National Insurance and VAT. National Insurance rates rose in April 2022." }
     ]
   },
