@@ -1,7 +1,14 @@
 {
-  "fetched_at": "2026-12-23T22:35:03.857592+00:00",
+  "fetched_at": "2026-12-24T04:56:37.698327+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Burnham puts homelessness pledge at heart of first Christmas message",
+        "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
+        "description": "Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 DecemberAndy Burnham has reiterated his promise to offer every rough sleeper in England a rou...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation of HMRC investigation",
         "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
@@ -10,23 +17,16 @@
         "category": "government"
       },
       {
-        "title": "Former Labour aide sentenced for expenses fraud",
+        "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
         "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
-        "description": "Matthew Torbitt admitted two counts of fraud by false representation A former Labour aide has been sentenced after admitting fraud in relation to his parliamentary expenses when he was a Labour aid...",
+        "description": "Matthew Torbitt given suspended jail term for wrongly claiming parliamentary expensesA former Labour aide has been sentenced after admitting fraud in relation to his parliamentary expenses.Matthew ...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "More than 100 MPs earn total of £8m from second jobs and freelance work",
-        "url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
-        "description": "Campaigners push for curbs on outside income as senior Tories shown to be among big earnersMore than 100 MPs brought in a total of £8m of earnings from second jobs and freelance work this year, wit...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Lord offers £50k for ex-minister's stolen medals",
-        "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
-        "description": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
+        "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+        "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+        "description": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
         "source": "BBC News",
         "category": "government"
       }
@@ -54,9 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "Pet owners given more information on vet costs as reforms kick in",
-        "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-        "description": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+        "title": "US and China agree to extend trade truce by six months",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -84,9 +84,9 @@
         "category": "nhs"
       },
       {
-        "title": "Source of Mers virus cases in China remains unexplained",
-        "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-        "description": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
+        "title": "The doctor taking on India's healthcare giants to save children",
+        "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+        "description": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
         "source": "BBC News",
         "category": "nhs"
       }
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+        "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+        "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+        "description": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -199,16 +199,16 @@
         "category": "foreign_policy"
       },
       {
-        "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "description": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+        "title": "US and China agree to extend trade truce by six months",
+        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-        "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-        "description": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+        "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
