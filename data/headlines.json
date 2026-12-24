@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-24T13:15:39.524446+00:00",
+  "fetched_at": "2026-12-24T22:29:46.384461+00:00",
   "headlines": {
     "government": [
       {
-        "title": "It should be easier for women to have more babies, says minister – UK politics live",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
-        "description": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger familiesYesterday I did a Q&A with readers on the blog. Here are answers ...",
+        "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
+        "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "description": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ responseIndex on Censorship said it had been blocked in Vietnam and Turkey after publishi...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Nigel Farage to be given taxpayer-funded armed security",
-        "url": "https://www.theguardian.com/politics/2026/dec/24/nigel-farage-tax-payer-funded-armed-security",
-        "description": "Move is first time Reform UK leader will have armed protection and comes after he repeatedly said he faced serious threatsNigel Farage will be protected by taxpayer-funded armed security after he r...",
+        "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+        "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+        "description": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform governmentReform UK has created a blocklist of “anti-Reform” charities and organisations in...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Russia summons former UK defence secretary Ben Wallace to military court",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
-        "description": "Wallace says charge of ‘assisting terrorism’ is part of ‘rather desperate’ attempt to intimidate political opponentsUK politics live – latest updatesFormer defence secretary, Sir Ben Wallace, said ...",
+        "title": "Make it easier for women to have babies, says Bridget Phillipson",
+        "url": "https://www.theguardian.com/money/2026/dec/24/bridget-phillipson-women-more-babies-better-conditions-for-parents-parental-leave-birthrates",
+        "description": "Minister for women and equalities says declining fertility rate is ‘bad for society’ and will make planning public services harder in long runMinisters must invest in better-paid parental leave, ch...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -33,9 +33,9 @@
     ],
     "economy": [
       {
-        "title": "Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
+        "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
         "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-        "description": "Rolling coverage of the latest economic and financial newsUS and China agree to extend trade truce for another six monthsToday’s Santa rally means the FTSE 100 is heading towards a sixth consecutiv...",
+        "description": "Rolling coverage of the latest economic and financial newsWhat is a Santa rally and why does it happen?US and China agree to extend trade truce for another six monthsToday’s Santa rally means the F...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -84,9 +84,9 @@
         "category": "nhs"
       },
       {
-        "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-        "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
-        "description": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+        "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+        "description": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
         "source": "BBC News",
         "category": "nhs"
       }
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-        "description": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+        "url": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+        "description": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -169,6 +169,13 @@
     ],
     "housing": [
       {
+        "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+        "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+        "description": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawfulThe UK government is facing legal action over a decision to remove almost all brownfield ho...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
+      {
         "title": "‘So many systemic failings’: vulnerable prison leavers need support, say bereaved London family",
         "url": "https://www.theguardian.com/society/2026/dec/23/colleen-madden-vulnerable-prison-leavers-support-london",
         "description": "Case of Colleen Madden, a woman with complex needs who died in a hotel room, highlights exposure of ex-offenders to homelessness and early deathColleen Madden, a young woman in London, had been rec...",
@@ -181,34 +188,27 @@
         "description": "Renters living on either side of a parish border in New Orleans face vastly different prospects in eviction court, as revealed by a first of its kind data analysisReginald Merchant’s apartment did ...",
         "source": "The Guardian",
         "category": "housing"
-      },
-      {
-        "title": "UK’s north-south house price divide ‘narrowest for 15 years’, data shows",
-        "url": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
-        "description": "Zoopla says prices are falling in southern England and rising in Scotland and northern England, with mortgage and stamp duty costs holding back demand in LondonThe traditional UK north-south divide...",
-        "source": "The Guardian",
-        "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+        "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
         "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-        "description": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+        "description": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "US and China agree to extend trade truce by six months",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+        "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-        "description": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
