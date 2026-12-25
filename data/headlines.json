@@ -1,7 +1,14 @@
 {
-  "fetched_at": "2026-12-25T13:04:31.554212+00:00",
+  "fetched_at": "2026-12-25T22:29:23.599605+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
+        "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+        "description": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a weekNeil Kinnock has joined senior politicians in urging Andy Burnham to overhaul patern...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
         "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
@@ -13,13 +20,6 @@
         "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
         "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
         "description": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’DonnellWhitehall needs to embrace the power of AI to transform its outdated computer systems at ...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Index on Censorship blocked by countries named on its ‘tyrant of the year’ list",
-        "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
-        "description": "Non-profit’s chief executive says political youth movements in Serbia and Nepal may explain ‘unprecedented’ responseIndex on Censorship said it had been blocked in Vietnam and Turkey after publishi...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -54,14 +54,21 @@
         "category": "economy"
       },
       {
-        "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-        "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-        "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
         "source": "BBC News",
         "category": "economy"
       }
     ],
     "nhs": [
+      {
+        "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
+        "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+        "description": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’Almost every hospital trust in England is failin...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
       {
         "title": "Coroner raises concerns over NHS trust after death of diabetic man left without help",
         "url": "https://www.theguardian.com/society/2026/dec/23/concerns-raised-nhs-trust-royal-oldham-hospital-diabetic-man-death",
@@ -73,13 +80,6 @@
         "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
         "url": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
         "description": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptionsIt was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "Rural healthcare provision must improve | Letters",
-        "url": "https://www.theguardian.com/society/2026/dec/22/rural-healthcare-provision-must-improve",
-        "description": "One reader shares her experience of living in the Yorkshire Dales and making long journeys with her terminally ill husband. Plus a letter from Peter West on public servicesRegarding your editorial ...",
         "source": "The Guardian",
         "category": "nhs"
       },
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-        "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-        "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+        "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-        "description": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+        "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+        "description": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-        "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+        "title": "China warns of global economic chaos over US chip law",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-        "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+        "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
