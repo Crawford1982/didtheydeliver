@@ -1,11 +1,18 @@
 {
-  "fetched_at": "2026-12-26T12:27:40.421803+00:00",
+  "fetched_at": "2026-12-26T21:24:12.730227+00:00",
   "headlines": {
     "government": [
       {
         "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
         "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
         "description": "Home Builders Federation says 90% of members experienced problems with water connections over past three yearsDelays to water infrastructure upgrades are holding up 67,000 new homes in England and ...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+        "description": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstreamA humanitarian charity run by the former forei...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -17,21 +24,21 @@
         "category": "government"
       },
       {
-        "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
-        "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
-        "description": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a weekNeil Kinnock has joined senior politicians in urging Andy Burnham to overhaul patern...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Drone restrictions introduced at over 150 UK defence sites",
-        "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-        "description": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+        "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
+        "url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "If AI is so good, why is no one using it? | Eduardo Porter",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "description": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary peopleArtificial intelligence’s capabilities are mind-boggling an...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "From AI crash to El Niño: five threats to the global economy in 2027",
         "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
@@ -47,16 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-        "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-        "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debtThe pursuit of the world’s “most aggressive” national climate target is not holding b...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "title": "Boxing Day sales footfall down 11% year on year",
+        "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+        "description": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -93,6 +93,13 @@
     ],
     "immigration": [
       {
+        "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+        "description": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstreamA humanitarian charity run by the former forei...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
+      {
         "title": "Friday briefing: What happened next in five of our 2026 stories?",
         "url": "https://www.theguardian.com/world/2026/dec/25/friday-briefing-what-happened-next-in-five-of-our-2026-stories",
         "description": "In today’s newsletter: From migrants to mummers and wassailing to the West Bank, take a break from the festive frenzy and catch up with the people whose stories we’ve shared this yearGood morning, ...",
@@ -105,27 +112,20 @@
         "description": "Story of Viraj Mendis, who feared he would be killed in Sri Lanka in the mid-1980s, and the sanctuary campaign that shielded him for 760 days, is being preservedIt was the moment Christians joined ...",
         "source": "The Guardian",
         "category": "immigration"
-      },
-      {
-        "title": "Nigel Farage accused of trying to revive his fortunes by demonising Albanians",
-        "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-accused-demonising-albanians-edi-rama-reform-uk",
-        "description": "Albania’s PM Edi Rama tells Reform UK leader to ‘drop the lazy scapegoating’, saying he can ‘feel your stress’UK politics live – latest updatesNigel Farage has become embroiled in a row with the pr...",
-        "source": "The Guardian",
-        "category": "immigration"
       }
     ],
     "climate": [
       {
-        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-        "description": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lackingOne of the strongest El Niño events ever recorded has already brought extr...",
+        "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+        "description": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditionsSeveral flood warnings are in place after one of the mildest Christmases on record g...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
-        "description": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of floodingHeavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as...",
+        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "description": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lackingOne of the strongest El Niño events ever recorded has already brought extr...",
         "source": "The Guardian",
         "category": "climate"
       },
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+        "title": "US storm continues to disrupt holiday travel",
         "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+        "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+        "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-        "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Japan's defence minister admits failures over soldier's death",
-        "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-        "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "description": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
