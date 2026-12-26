@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-26T04:40:16.184675+00:00",
+  "fetched_at": "2026-12-26T12:27:40.421803+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+        "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+        "description": "Home Builders Federation says 90% of members experienced problems with water connections over past three yearsDelays to water infrastructure upgrades are holding up 67,000 new homes in England and ...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+        "description": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before electionLabour backbenchers have raised concerns that the government will fail to fulfil ...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "‘I missed out, lots of dads do’: Neil Kinnock joins push for longer paid paternity leave",
         "url": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
         "description": "Former Labour leader backs campaign for fathers to have more than just the statutory fortnight off at £184 a weekNeil Kinnock has joined senior politicians in urging Andy Burnham to overhaul patern...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-        "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-        "description": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expertBritain’s tax authority was owed £27bn in overdue payments this autumn despite continued att...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
-        "url": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
-        "description": "Technology can help deal with outdated IT systems and raise productivity, says crossbench peer Gus O’DonnellWhitehall needs to embrace the power of AI to transform its outdated computer systems at ...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -33,6 +33,13 @@
     ],
     "economy": [
       {
+        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+        "description": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investm...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
         "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
         "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
         "description": "Rolling coverage of the latest economic and financial newsWhat is a Santa rally and why does it happen?US and China agree to extend trade truce for another six monthsToday’s Santa rally means the F...",
@@ -43,13 +50,6 @@
         "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
         "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
         "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debtThe pursuit of the world’s “most aggressive” national climate target is not holding b...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
-        "url": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
-        "description": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of livingWorkers in the UK are facing the biggest drop in real wages since Liz Truss was prime min...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -84,9 +84,9 @@
         "category": "nhs"
       },
       {
-        "title": "What it's like to work the Christmas shift - by those on the NHS front line",
-        "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss",
-        "description": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
+        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+        "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+        "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
         "source": "BBC News",
         "category": "nhs"
       }
@@ -116,23 +116,23 @@
     ],
     "climate": [
       {
-        "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-        "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-        "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debtThe pursuit of the world’s “most aggressive” national climate target is not holding b...",
+        "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+        "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+        "description": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lackingOne of the strongest El Niño events ever recorded has already brought extr...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "‘Feisty little things’: chiffchaffs adapt to warmer winters – by moving to Scotland",
-        "url": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
-        "description": "Songbird’s numbers have risen 1,400% in past 30 years, in what RSPB says is nonetheless a concerning trendChiffchaff populations have increased by more than 1,400% in Scotland over the past 30 year...",
+        "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+        "description": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of floodingHeavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as...",
         "source": "The Guardian",
         "category": "climate"
       },
       {
-        "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-        "description": "Rainfall helps calm bushfires in Victoria, South Australia and Tasmania as temperatures drop by up to 20CGet our breaking news email, free app or daily news podcastSydney has been lashed with sever...",
+        "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+        "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+        "description": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the CaribbeanDonate to the charity appeal hereJust yards from a gently lapping ocean, S...",
         "source": "The Guardian",
         "category": "climate"
       },
@@ -169,46 +169,46 @@
     ],
     "housing": [
       {
+        "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+        "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+        "description": "Home Builders Federation says 90% of members experienced problems with water connections over past three yearsDelays to water infrastructure upgrades are holding up 67,000 new homes in England and ...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
+      {
+        "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
+        "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+        "description": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer termTen days before Christ...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
+      {
         "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
         "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
         "description": "Inflation has stymied sales in southern England as talk of a ‘quiet property crash’ in London splits opinionThe “tale of two halves” in the British property market is forecast to carry on into 2027...",
-        "source": "The Guardian",
-        "category": "housing"
-      },
-      {
-        "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
-        "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
-        "description": "Conservation group says UK government’s exclusion of housing sites from nature recovery regime is unlawfulThe UK government is facing legal action over a decision to remove almost all brownfield ho...",
-        "source": "The Guardian",
-        "category": "housing"
-      },
-      {
-        "title": "‘So many systemic failings’: vulnerable prison leavers need support, say bereaved London family",
-        "url": "https://www.theguardian.com/society/2026/dec/23/colleen-madden-vulnerable-prison-leavers-support-london",
-        "description": "Case of Colleen Madden, a woman with complex needs who died in a hotel room, highlights exposure of ex-offenders to homelessness and early deathColleen Madden, a young woman in London, had been rec...",
         "source": "The Guardian",
         "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
         "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "description": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+        "description": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "China warns of global economic chaos over US chip law",
-        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-        "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+        "description": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+        "title": "Japan's defence minister admits failures over soldier's death",
+        "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+        "description": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
