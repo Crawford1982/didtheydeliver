@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-27T04:26:02.814633+00:00",
+  "fetched_at": "2026-12-27T12:41:33.336421+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
+        "description": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downi...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "UK police chiefs call for powers to seize licences of drug-drivers at the roadside",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/27/police-chiefs-england-wales-call-for-powers-seize-licences-drug-drivers-roadside",
+        "description": "NPCC wants evidential drug testing at the scene, allowing officers to charge motorists immediatelyDrug-driving has a high price – but rollout of roadside tests offers hopePolice chiefs are calling ...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
         "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
         "description": "Home Builders Federation says 90% of members experienced problems with water connections over past three yearsDelays to water infrastructure upgrades are holding up 67,000 new homes in England and ...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
-        "description": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstreamA humanitarian charity run by the former forei...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Labour MPs fear ministers running out of time to ban trail hunting",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-        "description": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before electionLabour backbenchers have raised concerns that the government will fail to fulfil ...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -33,6 +33,13 @@
     ],
     "economy": [
       {
+        "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
+        "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
+        "description": "Faster growth, stronger rights, lower energy prices, better productivity and poverty alleviation have offset harsh global forcesThe UK economy was battered by harsh global forces in 2026, from Dona...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
         "title": "If AI is so good, why is no one using it? | Eduardo Porter",
         "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
         "description": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary peopleArtificial intelligence’s capabilities are mind-boggling an...",
@@ -43,13 +50,6 @@
         "title": "From AI crash to El Niño: five threats to the global economy in 2027",
         "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
         "description": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investm...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
-        "description": "Rolling coverage of the latest economic and financial newsWhat is a Santa rally and why does it happen?US and China agree to extend trade truce for another six monthsToday’s Santa rally means the F...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "US storm continues to disrupt holiday travel",
-        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+        "title": "Can putting away digital screens make for a happier life?",
+        "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+        "description": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
         "source": "BBC News",
         "category": "climate"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "title": "Hezbollah's top military commander killed in Israeli air strike",
         "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
         "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
         "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
         "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "description": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+        "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
