@@ -1,7 +1,21 @@
 {
-  "fetched_at": "2026-12-27T21:53:20.760204+00:00",
+  "fetched_at": "2026-12-28T04:52:18.639382+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+        "description": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warnsAndy Burnham must ensure Britain’s workers benefit from economic growth...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
+        "description": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raidTony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
         "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
@@ -10,28 +24,21 @@
         "category": "government"
       },
       {
-        "title": "Reform UK reported to watchdog amid claims of data harvesting from petitions",
-        "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
-        "description": "No 10 says it has no record of receiving petitions promoted by the party, which has been reported to the ICOReform UK has been reported to the data rights watchdog over claims it has harvested data...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-        "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-        "description": "PM says release of £223bn in sovereign funds ‘could be gamechanging for Ukraine’s war effort’Andy Burnham says he will push harder with European leaders to find a way to give Ukraine access to bill...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "England faces more water restrictions this summer unless heavy rain falls",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-        "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+        "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+        "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+        "description": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
+      {
+        "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
+        "description": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warnsAndy Burnham must ensure Britain’s workers benefit from economic growth...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "Five reasons to be cheerful about a UK economy defying the pessimists | Heather Stewart",
         "url": "https://www.theguardian.com/business/2026/dec/27/five-reasons-cheerful-about-uk-economy-defying-pessimists",
@@ -47,16 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "From AI crash to El Niño: five threats to the global economy in 2027",
-        "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-        "description": "The world showed more resilience than expected in 2026, but a range of forces could upset its stabilityThe global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investm...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-        "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-        "description": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -84,9 +84,9 @@
         "category": "nhs"
       },
       {
-        "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-        "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-        "description": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+        "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+        "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
+        "description": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
         "source": "BBC News",
         "category": "nhs"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "description": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Serbia's student-led movement declares victory in presidential election",
-        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "description": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "description": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-        "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-        "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+        "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+        "description": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
