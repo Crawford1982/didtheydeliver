@@ -1,18 +1,18 @@
 {
-  "fetched_at": "2026-12-28T15:38:01.601072+00:00",
+  "fetched_at": "2026-12-29T01:29:31.641072+00:00",
   "headlines": {
     "government": [
-      {
-        "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-        "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-        "description": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AIThe former cabinet minister Darren Jones has built an “apocalypse app” that lists pre...",
-        "source": "The Guardian",
-        "category": "government"
-      },
       {
         "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
         "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
         "description": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international lawUS attacks Cuba – latest updatesWhy has US attacked Cuba and what might happen next?The UK governme...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
+        "url": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
+        "description": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AIThe former cabinet minister Darren Jones has built an “apocalypse app” that lists pre...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -35,7 +35,7 @@
       {
         "title": "London has had biggest exodus of residents among global capitals, says OECD",
         "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-        "description": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UKLondon has experienced the largest exodus of residents among capital cities in the i...",
+        "description": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UKLondon has experienced the largest exodus of residents among capital cities in the i...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -63,6 +63,13 @@
     ],
     "nhs": [
       {
+        "title": "Online alcohol detox programme is flawed | Letters",
+        "url": "https://www.theguardian.com/society/2026/dec/28/online-alcohol-detox-programme-is-flawed",
+        "description": "Peter Hart and Giovanni Musella respond to an NHS trial of an Australian treatment schemeI read with interest your article on the NHS trial of Clean Slate’s home detox programme (NHS to trial ‘game...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
+      {
         "title": "100,000 cancer patients kept waiting as nearly all hospital trusts in England miss key target",
         "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
         "description": "Exclusive: Guardian investigation finds 91% of NHS trusts fail to reach benchmark for starting treatment, in results that experts call ‘unacceptable’Almost every hospital trust in England is failin...",
@@ -77,13 +84,6 @@
         "category": "nhs"
       },
       {
-        "title": "Demand for medical cannabis is soaring – could it soon be available on NHS?",
-        "url": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-        "description": "Amid warnings over booming private market, report calling for urgent clinical trials could pave way for GP prescriptionsIt was during a trip to Amsterdam for his 40th birthday that Andrew* smoked a...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
         "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
         "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
         "description": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
@@ -92,6 +92,13 @@
       }
     ],
     "immigration": [
+      {
+        "title": "New immigration rules are a threat to Britain’s economy | Letters",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/28/new-immigration-rules-are-a-threat-to-britains-economy",
+        "description": "Dr Andi Hoxhaj says deterring international talent will impact Andy Burnham’s 10-year plan for economic growth and innovationAndy Burnham cannot promise a 10-year plan for economic growth, AI sover...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
       {
         "title": "Citing migrant crime is no way to justify banning Albanians from UK visas | Letter",
         "url": "https://www.theguardian.com/world/2026/dec/27/citing-migrant-is-no-way-to-justify-banning-albanians-from-uk-visas",
@@ -103,13 +110,6 @@
         "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
         "url": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
         "description": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstreamA humanitarian charity run by the former forei...",
-        "source": "The Guardian",
-        "category": "immigration"
-      },
-      {
-        "title": "Friday briefing: What happened next in five of our 2026 stories?",
-        "url": "https://www.theguardian.com/world/2026/dec/25/friday-briefing-what-happened-next-in-five-of-our-2026-stories",
-        "description": "In today’s newsletter: From migrants to mummers and wassailing to the West Bank, take a break from the festive frenzy and catch up with the people whose stories we’ve shared this yearGood morning, ...",
         "source": "The Guardian",
         "category": "immigration"
       }
@@ -169,9 +169,9 @@
     ],
     "housing": [
       {
-        "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
-        "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
-        "description": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave wayWhen Fiona Garrett received the news in January that her 23-year-old son had died su...",
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "description": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UKLondon has experienced the largest exodus of residents among capital cities in the i...",
         "source": "The Guardian",
         "category": "housing"
       },
@@ -183,18 +183,18 @@
         "category": "housing"
       },
       {
-        "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-        "url": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-        "description": "Home Builders Federation says 90% of members experienced problems with water connections over past three yearsDelays to water infrastructure upgrades are holding up 67,000 new homes in England and ...",
+        "title": "‘David v Goliath’: mother fights for safer buildings after son’s fatal balcony fall",
+        "url": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
+        "description": "Fiona Garrett launched the No More Falls campaign after her 23-year-old son died when a corroded railing gave wayWhen Fiona Garrett received the news in January that her 23-year-old son had died su...",
         "source": "The Guardian",
         "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-        "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-        "description": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+        "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+        "description": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
