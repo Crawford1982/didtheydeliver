@@ -1,7 +1,14 @@
 {
-  "fetched_at": "2026-12-30T05:00:10.484029+00:00",
+  "fetched_at": "2026-12-30T13:41:27.427909+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
+        "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
+        "description": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’Keir Starm...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
         "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
@@ -17,46 +24,39 @@
         "category": "government"
       },
       {
-        "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
-        "description": "Michael Shanks says government is ‘facing a line in the sand’ over whether to allow drilling in North Sea oilfieldThe government is determined to break Britain’s reliance on volatile fossil fuel ma...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-        "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
-        "description": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+        "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+        "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
       {
-        "title": "London has had biggest exodus of residents among global capitals, says OECD",
-        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-        "description": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UKLondon has experienced the largest exodus of residents among capital cities in the i...",
+        "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+        "description": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slowLarry Elliott: 2027 looks like a straight choice between boom and bustBritain’s economy defied expe...",
         "source": "The Guardian",
         "category": "economy"
       },
       {
-        "title": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
-        "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-        "description": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communitiesThe consequences of cheap and often unfair Chinese import competition are undermin...",
+        "title": "Luxury group Kering’s shares fall after CEO says top customers are milked like cows – business live",
+        "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
+        "description": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’Boss of Gucci owner says top customers are ‘milked like cows’ in leaked videoIn London, the stock market is en...",
         "source": "The Guardian",
         "category": "economy"
       },
       {
-        "title": "Record-high gas prices, AI and inflation: the 2026 US economy in six charts",
-        "url": "https://www.theguardian.com/business/2026/dec/29/us-economy-in-charts-2026",
-        "description": "Economic data from 2026 shows why the US economy has felt unstable for many during a rollercoaster yearIt was a rollercoaster year for the US economy: war in the Middle East, record-high gas prices...",
+        "title": "‘Used the resources and cooked the planet’: views on the UK’s postwar generation",
+        "url": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
+        "description": "Polly Toynbee’s column on her generation’s good fortune and its legacy has provoked a wide range of responsesTo mark turning 80, the Guardian columnist Polly Toynbee highlighted how fortunate her g...",
         "source": "The Guardian",
         "category": "economy"
       },
       {
-        "title": "Discount retailer Poundstretcher on brink of administration",
-        "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-        "description": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+        "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+        "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
         "source": "BBC News",
         "category": "economy"
       }
@@ -93,6 +93,13 @@
     ],
     "immigration": [
       {
+        "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+        "description": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UKA new French police unit is being set up in Normandy to try to stop people smugglers moving sm...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
+      {
         "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
         "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
         "description": "Exclusive: Hira, an 11-year-old Kurd, died after crossing the Channel on a small boat on 4 DecemberThe father of a girl who died after crossing the Channel in a small boat said she would be alive t...",
@@ -103,13 +110,6 @@
         "title": "New immigration rules are a threat to Britain’s economy | Letters",
         "url": "https://www.theguardian.com/uk-news/2026/dec/28/new-immigration-rules-are-a-threat-to-britains-economy",
         "description": "Dr Andi Hoxhaj says deterring international talent will impact Andy Burnham’s 10-year plan for economic growth and innovationAndy Burnham cannot promise a 10-year plan for economic growth, AI sover...",
-        "source": "The Guardian",
-        "category": "immigration"
-      },
-      {
-        "title": "Citing migrant crime is no way to justify banning Albanians from UK visas | Letter",
-        "url": "https://www.theguardian.com/world/2026/dec/27/citing-migrant-is-no-way-to-justify-banning-albanians-from-uk-visas",
-        "description": "Nigel Farage applies miscalculations about the population of a nation that has in fact helped Britain, says Uran Ferizi, former Albanian ambassador to the UKNigel Farage’s Christmas present to Alba...",
         "source": "The Guardian",
         "category": "immigration"
       }
@@ -137,14 +137,21 @@
         "category": "climate"
       },
       {
-        "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+        "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
         "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-        "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+        "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
+      {
+        "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
+        "url": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
+        "description": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’The University of Oxford’s Pitt Rivers Museum is to overhaul its displays next...",
+        "source": "The Guardian",
+        "category": "education"
+      },
       {
         "title": "Special educational needs overhaul in England is postcode lottery, minister says",
         "url": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
@@ -158,50 +165,36 @@
         "description": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British historiesA historic project to shape how Black history is taught ...",
         "source": "The Guardian",
         "category": "education"
-      },
-      {
-        "title": "The relationship that made me: Mr Seddon, my English teacher, who refused to give up on me",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/28/the-relationship-that-made-me-mr-seddon-my-english-teacher-who-refused-to-give-up-on-me",
-        "description": "He encouraged me to dream big and cried when I got the A-level grades I needed to go to Oxford. I hope he knew how many pupils’ lives he changed for the betterMr Seddon always asked what I was read...",
-        "source": "The Guardian",
-        "category": "education"
       }
     ],
     "housing": [
       {
-        "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-        "description": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ programThe Trump administration is asking the supreme court for permission to overhaul a mo...",
+        "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
+        "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
+        "description": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’Keir Starm...",
         "source": "The Guardian",
         "category": "housing"
       },
       {
-        "title": "London has had biggest exodus of residents among global capitals, says OECD",
-        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-        "description": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UKLondon has experienced the largest exodus of residents among capital cities in the i...",
+        "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations",
+        "description": "Building a home now costs £76,000 more than it did in 2020. The government must work with developers, revive social housing and unpick fussy regulationsLabour’s 10-year plan is intended to create h...",
         "source": "The Guardian",
         "category": "housing"
       },
       {
-        "title": "Tell us: do you agree that 80-year-olds are the luckiest generation?",
-        "url": "https://www.theguardian.com/inequality/2026/dec/29/80-year-olds-postwar-luckiest-generation-callout",
-        "description": "What do you think about the accumulation of wealth by people born just after the war? Have they let down those coming after?“We had it all. And we took it all for ourselves.” That is how the Guardi...",
+        "title": "‘Used the resources and cooked the planet’: views on the UK’s postwar generation",
+        "url": "https://www.theguardian.com/society/2026/dec/30/guardian-readers-uk-postwar-generation",
+        "description": "Polly Toynbee’s column on her generation’s good fortune and its legacy has provoked a wide range of responsesTo mark turning 80, the Guardian columnist Polly Toynbee highlighted how fortunate her g...",
         "source": "The Guardian",
         "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
         "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-        "description": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Cuba backlash puts distance between US and European allies",
-        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-        "description": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+        "description": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
         "source": "BBC News",
         "category": "foreign_policy"
       },
@@ -209,6 +202,13 @@
         "title": "Cubans tell of anxiety and fears over what could follow US strikes",
         "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
         "description": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+        "description": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
