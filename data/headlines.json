@@ -1,7 +1,14 @@
 {
-  "fetched_at": "2026-12-30T23:16:29.947383+00:00",
+  "fetched_at": "2026-12-31T05:04:14.088692+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+        "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+        "description": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unf...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
         "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
@@ -13,13 +20,6 @@
         "title": "Why does the NHS use private ambulances and how much does it pay for them?",
         "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
         "description": "Six of England’s 11 ambulance services used independent providers in 2025-26NHS using private ambulance firms for 999 calls Continue reading...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
-        "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
-        "description": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’Keir Starm...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -40,6 +40,13 @@
         "category": "economy"
       },
       {
+        "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
+        "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+        "description": "Continued implementation of Employment Rights Act grants protection to qualifying employees after six months Almost 6 million workers across Great Britain will gain stronger protections against unf...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
         "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
         "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
         "description": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point risesNearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting ...",
@@ -47,16 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
-        "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates",
-        "description": "Kering’s shares hit 10-year low after CEO says highest-spending customers are ‘crazies’Boss of Gucci owner says top customers are ‘milked like cows’ in leaked videoIn London, the stock market is en...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-        "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-        "description": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "description": "The measure is one of the most significant motor industry actions by Washington in decades.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -65,7 +65,7 @@
       {
         "title": "NHS using private ambulance firms to respond to millions of 999 calls",
         "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
-        "description": "Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providers Why does the NHS use private ambulances?Overstretched NHS ambulance services are so short ...",
+        "description": "Exclusive: Politicians, unions and campaigners warn health service is ‘dangerously dependent’ on for-profit providersWhy does the NHS use private ambulances?Overstretched NHS ambulance services are...",
         "source": "The Guardian",
         "category": "nhs"
       },
@@ -84,9 +84,9 @@
         "category": "nhs"
       },
       {
-        "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss",
-        "description": "NHS warns festive period seems to increase risk - and sets out the signs to look out for.",
+        "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+        "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+        "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
         "source": "BBC News",
         "category": "nhs"
       }
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-        "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-        "description": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
+        "title": "California's Rose Parade postponed for first time ever over relentless storm",
+        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+        "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
         "source": "BBC News",
         "category": "climate"
       }
