@@ -1,7 +1,14 @@
 {
-  "fetched_at": "2026-12-31T05:04:14.088692+00:00",
+  "fetched_at": "2026-12-31T13:54:52.460775+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Reform UK challenged over BBC paywall plans",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+        "description": "Zia Yusuf questioned over claim broadcaster is suffering from a lack of public trustReform UK has been challenged over its plan to put BBC services including Radio 4 behind a paywall, as Nigel Fara...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Millions of workers to gain stronger unfair dismissal rights from Friday",
         "url": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
@@ -17,25 +24,25 @@
         "category": "government"
       },
       {
-        "title": "Why does the NHS use private ambulances and how much does it pay for them?",
-        "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
-        "description": "Six of England’s 11 ambulance services used independent providers in 2025-26NHS using private ambulance firms for 999 calls Continue reading...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-        "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-        "description": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+        "title": "New UK-funded French task force to target small boat crossings from remote spots",
+        "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+        "description": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
         "source": "BBC News",
         "category": "government"
       }
     ],
     "economy": [
       {
-        "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
-        "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
-        "description": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slowLarry Elliott: 2027 looks like a straight choice between boom and bustBritain’s economy defied expe...",
+        "title": "FTSE 100 equals its best annual streak ever; oil price jumps 5% as Trump ‘weighs fresh attacks on Iran’ - business live",
+        "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
+        "description": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026Today’s jump means the price of Brent crude has gained around 46% so far this year.That would be ...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
+        "title": "US housing market is in a slump – and next year might not be much better",
+        "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+        "description": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act?It’s been a rough year for the housing market. Next year isn’t expected to ...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -47,21 +54,28 @@
         "category": "economy"
       },
       {
-        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-        "description": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point risesNearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting ...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "description": "The measure is one of the most significant motor industry actions by Washington in decades.",
+        "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+        "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+        "description": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
         "source": "BBC News",
         "category": "economy"
       }
     ],
     "nhs": [
+      {
+        "title": "Tens of thousands of NHS patients needing urgent care taken to hospital by taxi",
+        "url": "https://www.theguardian.com/society/2026/dec/31/nhs-patients-urgent-care-hospital-taxi",
+        "description": "Exclusive: Widespread use of taxis across England and Scotland has sparked fears patients could  deteriorate en routeTens of thousands of patients are being taken to hospital by taxi after asking t...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
+      {
+        "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
+        "url": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
+        "description": "Medicines UK argues more routine legal interventions by health service would stop profiting from IP systemPharmaceutical companies are routinely using patents and legal challenges to delay cheaper ...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
       {
         "title": "NHS using private ambulance firms to respond to millions of 999 calls",
         "url": "https://www.theguardian.com/society/2026/dec/30/nhs-ambulance-services-private-firms-emergency-999-calls",
@@ -70,28 +84,21 @@
         "category": "nhs"
       },
       {
-        "title": "Why does the NHS use private ambulances and how much does it pay for them?",
-        "url": "https://www.theguardian.com/society/2026/dec/30/explainer-nhs-use-private-ambulances-health",
-        "description": "Six of England’s 11 ambulance services used independent providers in 2025-26NHS using private ambulance firms for 999 calls Continue reading...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "As I turn 80, I despair of my generation. But I have real hope for the next | Polly Toynbee",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
-        "description": "We had it all – and we made sure we kept it. My peers became wealthier and healthier, but never gave a thought to those coming after us• Tell us: do you agree that 80-year-olds are the luckiest gen...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-        "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-        "description": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+        "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+        "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+        "description": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
         "source": "BBC News",
         "category": "nhs"
       }
     ],
     "immigration": [
+      {
+        "title": "‘Everything was smashed and broken’: the aftermath of June’s racist attacks in Belfast",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/31/belfast-racist-attacks-june-2026-victims-aftermath",
+        "description": "Many who were forced to flee as masked men set their homes alight are still living in temporary accommodation“They broke out all the windows and the door, and then they started coming inside our ho...",
+        "source": "The Guardian",
+        "category": "immigration"
+      },
       {
         "title": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
         "url": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
@@ -105,16 +112,16 @@
         "description": "Exclusive: Hira, an 11-year-old Kurd, died after crossing the Channel on a small boat on 4 DecemberThe father of a girl who died after crossing the Channel in a small boat said she would be alive t...",
         "source": "The Guardian",
         "category": "immigration"
-      },
-      {
-        "title": "New immigration rules are a threat to Britain’s economy | Letters",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/28/new-immigration-rules-are-a-threat-to-britains-economy",
-        "description": "Dr Andi Hoxhaj says deterring international talent will impact Andy Burnham’s 10-year plan for economic growth and innovationAndy Burnham cannot promise a 10-year plan for economic growth, AI sover...",
-        "source": "The Guardian",
-        "category": "immigration"
       }
     ],
     "climate": [
+      {
+        "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village amid worst winter storm in decades",
+        "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+        "description": "Rescue teams working in Indian Kashmiri village of Gund Gul Sheikh have so far recovered 28 bodiesAt least 60 people are feared to have been killed in a massive avalanche that engulfed a village in...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
       {
         "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
         "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
@@ -130,21 +137,21 @@
         "category": "climate"
       },
       {
-        "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
-        "description": "Michael Shanks says government is ‘facing a line in the sand’ over whether to allow drilling in North Sea oilfieldThe government is determined to break Britain’s reliance on volatile fossil fuel ma...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "California's Rose Parade postponed for first time ever over relentless storm",
-        "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-        "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
+      {
+        "title": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
+        "url": "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
+        "description": "They disappeared three decades ago but Richard Robinson wants them revived – and he may get a boost from the PMPolytechnics disappeared from British education more than 30 years ago, when they were...",
+        "source": "The Guardian",
+        "category": "education"
+      },
       {
         "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
         "url": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
@@ -158,20 +165,13 @@
         "description": "Georgia Gould says there is ‘a lot of work to do’ as councils warn of shortages of key professionalsThe government’s overhaul of special needs education in England is patchy and a “postcode lottery...",
         "source": "The Guardian",
         "category": "education"
-      },
-      {
-        "title": "Project to shape teaching of Black history in UK to open in Liverpool’s former Albert Dock traffic office",
-        "url": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
-        "description": "National Centre for Teaching Black History will take ‘cross-curricular’ approach, taking in Ancient Egypt, Anansi and Black British historiesA historic project to shape how Black history is taught ...",
-        "source": "The Guardian",
-        "category": "education"
       }
     ],
     "housing": [
       {
-        "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
-        "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
-        "description": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’Keir Starm...",
+        "title": "US housing market is in a slump – and next year might not be much better",
+        "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
+        "description": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act?It’s been a rough year for the housing market. Next year isn’t expected to ...",
         "source": "The Guardian",
         "category": "housing"
       },
@@ -183,32 +183,32 @@
         "category": "housing"
       },
       {
-        "title": "Labour must not abandon its 1.5m homes target. It needs to take the brakes off | Stuart Ingham",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/30/labour-homes-target-building-developers-social-housing-regulations",
-        "description": "Building a home now costs £76,000 more than it did in 2020. The government must work with developers, revive social housing and unpick fussy regulationsLabour’s 10-year plan is intended to create h...",
+        "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
+        "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
+        "description": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’Keir Starm...",
         "source": "The Guardian",
         "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+        "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
         "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "description": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-        "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-        "description": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-        "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-        "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+        "description": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
