@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2027-01-01T05:27:58.917014+00:00",
+  "fetched_at": "2027-01-01T14:31:02.381001+00:00",
   "headlines": {
     "government": [
       {
-        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-        "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-        "description": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generationThe UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in ...",
+        "title": "Nuclear plant could be built in south Wales without UK government signoff",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+        "description": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concernsA “micro” nuclear energy plant could be built in south Wales without UK governmen...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
-        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-        "description": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap riseAndy Burnham has said his government has “done the talking” as he...",
+        "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+        "description": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im...",
         "source": "The Guardian",
         "category": "government"
       },
       {
-        "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
-        "description": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communitiesShabana Mahmood is putting police officers’ lives at risk and un...",
+        "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
+        "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
+        "description": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacityBritain’s economic growth and environmental targets could be put at risk if ministe...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -54,18 +54,18 @@
         "category": "economy"
       },
       {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "title": "Energy bills rise for millions as price cap jumps by 26%",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "description": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
         "source": "BBC News",
         "category": "economy"
       }
     ],
     "nhs": [
       {
-        "title": "Tens of thousands of NHS patients needing urgent care taken to hospital by taxi",
-        "url": "https://www.theguardian.com/society/2026/dec/31/nhs-patients-urgent-care-hospital-taxi",
-        "description": "Exclusive: Widespread use of taxis across England and Scotland has sparked fears patients could  deteriorate en routeTens of thousands of patients are being taken to hospital by taxi after asking t...",
+        "title": "More than 1,000 under-fives with obesity treated in English hospitals in 2026",
+        "url": "https://www.theguardian.com/society/2027/jan/01/more-than-1000-under-fives-with-obesity-treated-in-english-hospitals-in-2026",
+        "description": "NHS data analysis alarms public health experts who fear government has axed plan forcing retailers to sell healthier foodMore than 1,000 children with obesity aged four and under were treated in ho...",
         "source": "The Guardian",
         "category": "nhs"
       },
@@ -116,6 +116,20 @@
     ],
     "climate": [
       {
+        "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
+        "description": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
+      {
+        "title": "Could we fix the climate crisis by 2050? This is what it would take",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+        "description": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find outImagine it is 2050...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
+      {
         "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
         "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
         "description": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decadesAt least 65 people are feared to have been killed in a massive avalanche that engulfed ...",
@@ -123,30 +137,23 @@
         "category": "climate"
       },
       {
-        "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
-        "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
-        "description": "Deadly floods, mudslides and costly droughts devastate countries on both sides of the PacificGlobal temperatures have returned to more than 2C above preindustrial levels as the latest, record-break...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-        "description": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollbackA new analysis finds that the Environmental Protection Agency (EPA) plan to kill Bide...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
-        "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
-        "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-        "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+        "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
       {
-        "title": "Ten years ago a ‘grandmothers’ school’ opened in India. Its teachers hope it becomes redundant",
+        "title": "US school group that educates children using AI prepares to open London branch",
+        "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+        "description": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’A US private school group that replaces teachers with motivational “guides” and boasts of ed...",
+        "source": "The Guardian",
+        "category": "education"
+      },
+      {
+        "title": "Ten years ago a ‘grandmothers school’ opened in India. Its teachers hope it becomes redundant",
         "url": "https://www.theguardian.com/global-development/2027/jan/01/india-phangane-aajibaichi-shala-grandmothers-school-women-education-literacy",
         "description": "The school near Mumbai has been a revelation for its ageing pupils and has shone a light on India’s endemic education gap between men and womenThrough a gate half-obscured by overhanging trees, a r...",
         "source": "The Guardian",
@@ -156,13 +163,6 @@
         "title": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
         "url": "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
         "description": "They disappeared three decades ago but Richard Robinson wants them revived – and he may get a boost from the PMPolytechnics disappeared from British education more than 30 years ago, when they were...",
-        "source": "The Guardian",
-        "category": "education"
-      },
-      {
-        "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
-        "url": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
-        "description": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’The University of Oxford’s Pitt Rivers Museum is to overhaul its displays next...",
         "source": "The Guardian",
         "category": "education"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "At least 60 dead after avalanche buries Kashmir village",
-        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-        "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+        "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+        "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "'The toughest year for Cubans' - BBC reports from Havana",
-        "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-        "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
