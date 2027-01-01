@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2027-01-01T14:31:02.381001+00:00",
+  "fetched_at": "2027-01-01T23:15:33.691206+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+        "description": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figuresHow £72m from crypto billionaires is transforming Reform’s gameplanReform UK has sh...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "description": "Groom reportedly wore blue tuxedo and union flag shoes and guests were not told in advance that it was a weddingNigel Farage has married his longtime partner, Laure Ferrari, on New Year’s Eve, with...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Nuclear plant could be built in south Wales without UK government signoff",
         "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
         "description": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concernsA “micro” nuclear energy plant could be built in south Wales without UK governmen...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
-        "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
-        "description": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Risks for economy and environment if datacentre rollout bungled, MP warns",
-        "url": "https://www.theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins",
-        "description": "Exclusive: Toby Perkins says stakes high for growth and green transition as ministers plan increase in AI capacityBritain’s economic growth and environmental targets could be put at risk if ministe...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -63,6 +63,13 @@
     ],
     "nhs": [
       {
+        "title": "‘Community is fundamental’: how to inspire young black people to give blood",
+        "url": "https://www.theguardian.com/society/2027/jan/01/how-to-inspire-young-black-people-give-blood",
+        "description": "Grassroots campaigns are trying to help the NHS remedy a chronic shortage of black donorsNnenna Ohaka was inspired to encourage more young black people to give blood by her passion for raising awar...",
+        "source": "The Guardian",
+        "category": "nhs"
+      },
+      {
         "title": "More than 1,000 under-fives with obesity treated in English hospitals in 2026",
         "url": "https://www.theguardian.com/society/2027/jan/01/more-than-1000-under-fives-with-obesity-treated-in-english-hospitals-in-2026",
         "description": "NHS data analysis alarms public health experts who fear government has axed plan forcing retailers to sell healthier foodMore than 1,000 children with obesity aged four and under were treated in ho...",
@@ -73,13 +80,6 @@
         "title": "Best of 2026: The body snatchers: how a young Nigerian man was lured to London in an organ-trafficking plot – podcast",
         "url": "https://www.theguardian.com/news/audio/2027/jan/01/best-of-2026-the-body-snatchers-how-a-young-nigerian-man-was-lured-to-london-in-an-organ-trafficking-plot-podcast",
         "description": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archi...",
-        "source": "The Guardian",
-        "category": "nhs"
-      },
-      {
-        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
-        "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
-        "description": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generationThe UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in ...",
         "source": "The Guardian",
         "category": "nhs"
       },
@@ -137,9 +137,9 @@
         "category": "climate"
       },
       {
-        "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+        "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+        "description": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
         "source": "BBC News",
         "category": "climate"
       }
@@ -169,6 +169,13 @@
     ],
     "housing": [
       {
+        "title": "Baby boomers had it all, but they didn’t keep it all | Letters",
+        "url": "https://www.theguardian.com/society/2027/jan/01/baby-boomers-had-it-all-but-they-didnt-keep-it-all",
+        "description": "Readers respond to an article by Polly Toynbee in which she argues that her generation never gave a thought to those coming after themPolly Toynbee accurately catalogues the fortuitous benefits giv...",
+        "source": "The Guardian",
+        "category": "housing"
+      },
+      {
         "title": "US housing market is in a slump – and next year might not be much better",
         "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
         "description": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act?It’s been a rough year for the housing market. Next year isn’t expected to ...",
@@ -181,34 +188,27 @@
         "description": "Richard Eltringham says lessons can be learned from the Land Trust, while David Felton says the government should focus on utilising brownfield sitesIf ministers intend to abolish Natural England (...",
         "source": "The Guardian",
         "category": "housing"
-      },
-      {
-        "title": "Burnham ‘downgrading aspirations’ on housebuilding, says former Starmer policy chief",
-        "url": "https://www.theguardian.com/society/2026/dec/30/andy-burnham-housebuilding-pledge-stuart-ingham",
-        "description": "Stuart Ingham, who led policy unit under last PM, urges Downing Street to do more to meet 1.5m homes pledge‘Labour must not abandon its 1.5m homes target. It needs to take the brakes off’Keir Starm...",
-        "source": "The Guardian",
-        "category": "housing"
       }
     ],
     "foreign_policy": [
       {
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "description": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
         "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "description": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-        "description": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+        "title": "Inside Havana shipyard targeted by US strikes",
+        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+        "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
