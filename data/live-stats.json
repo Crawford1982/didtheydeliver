@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T15:04:28Z",
-  "updated_readable": "31 December 2026",
+  "updated": "2027-01-01T15:37:14Z",
+  "updated_readable": "1 January 2027",
   "stats": {
     "cpi": {
       "value": 3.6,
@@ -27,7 +27,7 @@
       "label": "Avg House Price",
       "color": "a",
       "source": "HM Land Registry UKHPI",
-      "stale": true
+      "stale": false
     },
     "gdp_growth": {
       "value": 0.6,
@@ -66,11 +66,11 @@
       "stale": false
     },
     "energy_cap": {
-      "value": 1723,
-      "display": "£1,723/yr",
-      "period": "Oct–Dec 2026",
+      "value": 2166,
+      "display": "£2,166/yr",
+      "period": "Jan–Mar 2027",
       "label": "Energy Price Cap",
-      "color": "a",
+      "color": "r",
       "source": "Ofgem",
       "stale": false
     }
@@ -120,8 +120,8 @@
       "pm": "burnham",
       "pledge": "Ease the cost of living",
       "target": "Lower household bills",
-      "current": "Energy cap £1,723/yr for Oct–Dec 2026, rising to £2,166 in Jan 2027",
-      "status": "partial",
+      "current": "Energy cap £2,166/yr for Jan–Mar 2027, rising to £2,166 in Jan 2027",
+      "status": "broken",
       "source": "Ofgem"
     },
     {
