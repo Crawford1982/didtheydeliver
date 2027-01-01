@@ -1,25 +1,25 @@
 {
-  "fetched_at": "2026-12-31T23:09:58.024905+00:00",
+  "fetched_at": "2027-01-01T05:27:58.917014+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+        "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+        "description": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generationThe UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in ...",
+        "source": "The Guardian",
+        "category": "government"
+      },
+      {
+        "title": "Tackling cost of living crisis at heart of plans for 2027, says Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+        "description": "PM says in new year message that now is the time to get UK ‘back on the right track’ – but makes no mention of energy price cap riseAndy Burnham has said his government has “done the talking” as he...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Mahmood ‘putting officers’ lives at risk’ by lending credibility to two-tier policing claims",
         "url": "https://www.theguardian.com/uk-news/2026/dec/31/mahmood-putting-officers-lives-at-risk-by-lending-credibility-to-two-tier-policing-claims",
         "description": "Exclusive: Former senior Met officer Neil Basu also says home secretary is undermining efforts to protect black and Asian communitiesShabana Mahmood is putting police officers’ lives at risk and un...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-        "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-        "description": "London receives four times more investment per person from public financial institutions than West Midlands, research by Demos findsAndy Burnham will fail in his goal of achieving growth in every p...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
-        "title": "Reform UK challenged over BBC paywall plans",
-        "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
-        "description": "Zia Yusuf questioned over claim broadcaster is suffering from a lack of public trustReform UK has been challenged over its plan to put BBC services including Radio 4 behind a paywall, as Nigel Fara...",
         "source": "The Guardian",
         "category": "government"
       },
@@ -32,6 +32,13 @@
       }
     ],
     "economy": [
+      {
+        "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+        "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+        "description": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economyThe coming year will bring steady global growth, dis...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
       {
         "title": "FTSE 100 equals its best annual streak ever; oil price jumps 6% as Trump ‘weighs fresh attacks on Iran’ – as it happened",
         "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
@@ -47,16 +54,9 @@
         "category": "economy"
       },
       {
-        "title": "US housing market is in a slump – and next year might not be much better",
-        "url": "https://www.theguardian.com/business/2026/dec/31/us-housing-market-slump",
-        "description": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act?It’s been a rough year for the housing market. Next year isn’t expected to ...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Why has the US banned Chinese cars?",
-        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-        "description": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
         "source": "BBC News",
         "category": "economy"
       }
@@ -70,23 +70,23 @@
         "category": "nhs"
       },
       {
-        "title": "The Guardian view on social care: the cruel lottery of growing old | Editorial",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/31/the-guardian-view-on-social-care-the-cruel-lottery-of-growing-old",
-        "description": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we consider why the cost of looking after people in old age should be shared by us all instead of f...",
+        "title": "Best of 2026: The body snatchers: how a young Nigerian man was lured to London in an organ-trafficking plot – podcast",
+        "url": "https://www.theguardian.com/news/audio/2027/jan/01/best-of-2026-the-body-snatchers-how-a-young-nigerian-man-was-lured-to-london-in-an-organ-trafficking-plot-podcast",
+        "description": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime-themed audio long reads of 2026, or an archi...",
         "source": "The Guardian",
         "category": "nhs"
       },
       {
-        "title": "‘Abusive patent games’ to delay cheaper drugs cost NHS millions, makers of generics say",
-        "url": "https://www.theguardian.com/society/2026/dec/31/patent-games-delay-cheaper-medicines-cost-nhs-millions",
-        "description": "Medicines UK argues more routine legal interventions by health service would stop profiting from IP systemPharmaceutical companies are routinely using patents and legal challenges to delay cheaper ...",
+        "title": "UK bans sale of cigarettes and other tobacco products to anyone born after 2008",
+        "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+        "description": "Health leaders and politicians hail landmark law designed to create country’s first smoke-free generationThe UK has permanently banned the sale or supply of cigarettes to anyone born after 2008 in ...",
         "source": "The Guardian",
         "category": "nhs"
       },
       {
-        "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
-        "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
-        "description": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+        "title": "Why your hangover might feel especially bad - and food swaps to try today",
+        "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+        "description": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
         "source": "BBC News",
         "category": "nhs"
       }
@@ -137,14 +137,21 @@
         "category": "climate"
       },
       {
-        "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-        "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-        "description": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+        "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+        "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+        "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
+      {
+        "title": "Ten years ago a ‘grandmothers’ school’ opened in India. Its teachers hope it becomes redundant",
+        "url": "https://www.theguardian.com/global-development/2027/jan/01/india-phangane-aajibaichi-shala-grandmothers-school-women-education-literacy",
+        "description": "The school near Mumbai has been a revelation for its ageing pupils and has shone a light on India’s endemic education gap between men and womenThrough a gate half-obscured by overhanging trees, a r...",
+        "source": "The Guardian",
+        "category": "education"
+      },
       {
         "title": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
         "url": "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
@@ -156,13 +163,6 @@
         "title": "Oxford museum to revamp exhibits to end racist portrayal of cultures",
         "url": "https://www.theguardian.com/education/2026/dec/30/oxford-pitt-rivers-museum-exhibits-colonialism-cultures",
         "description": "Pitt Rivers Museum will revise displays to reject colonial framing of specific groups as either ‘savage’ or ‘civilised’The University of Oxford’s Pitt Rivers Museum is to overhaul its displays next...",
-        "source": "The Guardian",
-        "category": "education"
-      },
-      {
-        "title": "Special educational needs overhaul in England is postcode lottery, minister says",
-        "url": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
-        "description": "Georgia Gould says there is ‘a lot of work to do’ as councils warn of shortages of key professionalsThe government’s overhaul of special needs education in England is patchy and a “postcode lottery...",
         "source": "The Guardian",
         "category": "education"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
+        "title": "At least 60 dead after avalanche buries Kashmir village",
+        "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+        "description": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+        "source": "BBC News",
+        "category": "foreign_policy"
+      },
+      {
         "title": "'The toughest year for Cubans' - BBC reports from Havana",
         "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
         "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "Trump says US working to get stranded Americans out of Cuba",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "description": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-        "source": "BBC News",
-        "category": "foreign_policy"
-      },
-      {
-        "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-        "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
