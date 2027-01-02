@@ -1,7 +1,14 @@
 {
-  "fetched_at": "2027-01-02T04:55:05.313344+00:00",
+  "fetched_at": "2027-01-02T13:02:10.989475+00:00",
   "headlines": {
     "government": [
+      {
+        "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+        "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+        "description": "British leader reiterated need for ‘meaningful diplomacy’ and ‘restraint’ in call with US president, No 10 saysUS and Israel attack Iran – latest updatesFull reportAndy Burnham attempted to persuad...",
+        "source": "The Guardian",
+        "category": "government"
+      },
       {
         "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
         "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
@@ -17,13 +24,6 @@
         "category": "government"
       },
       {
-        "title": "Nuclear plant could be built in south Wales without UK government signoff",
-        "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-        "description": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concernsA “micro” nuclear energy plant could be built in south Wales without UK governmen...",
-        "source": "The Guardian",
-        "category": "government"
-      },
-      {
         "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
         "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
         "description": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
@@ -33,23 +33,23 @@
     ],
     "economy": [
       {
+        "title": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+        "url": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+        "description": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next yearSteady growth or rough landing? What City and Wall Street analysts are predictin...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
+        "title": "Opening a coffee shop, in this economy? Some US small businesses say they’re ‘not in a bad place at all’",
+        "url": "https://www.theguardian.com/business/2027/jan/02/coffee-shops-small-businesses-us-economy",
+        "description": "Entrepreneurs are taking their chances, spending on rent, machines and ingredients, and it’s paying offIt’s been a hard few years for US small businesses. High inflation, ongoing tariffs, rising re...",
+        "source": "The Guardian",
+        "category": "economy"
+      },
+      {
         "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
         "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
         "description": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economyThe coming year will bring steady global growth, dis...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "FTSE 100 equals its best annual streak ever; oil price jumps 6% as Trump ‘weighs fresh attacks on Iran’ – as it happened",
-        "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates",
-        "description": "London stock market achieves record-equalling sixth annual gain in a row, after rising 10.3% in 2026Iran ‘locked and loaded’ after reports Trump is planning large-scale attackToday’s jump means the...",
-        "source": "The Guardian",
-        "category": "economy"
-      },
-      {
-        "title": "Burnham’s ‘growth in every postcode’ goal will fail unless less is spent in London, says thinktank",
-        "url": "https://www.theguardian.com/politics/2026/dec/31/growth-in-every-postcode-demands-investment-outside-london-report",
-        "description": "London receives four times more investment per person from public financial institutions than West Midlands, research by Demos findsAndy Burnham will fail in his goal of achieving growth in every p...",
         "source": "The Guardian",
         "category": "economy"
       },
@@ -116,6 +116,13 @@
     ],
     "climate": [
       {
+        "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+        "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+        "description": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisisA global tax treaty that could force fossil fuel companies to pay for their dam...",
+        "source": "The Guardian",
+        "category": "climate"
+      },
+      {
         "title": "UK launches tariffs on high-carbon imports to level playing field for domestic firms",
         "url": "https://www.theguardian.com/environment/2027/jan/01/uk-launches-tariffs-on-high-carbon-imports",
         "description": "Green levies will initially cover aluminium, cement, fertiliser, hydrogen, iron and steelHigh-carbon goods imported into the UK are to face financial penalties for the first time, based on their im...",
@@ -130,21 +137,21 @@
         "category": "climate"
       },
       {
-        "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
-        "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
-        "description": "Rescue teams in Indian-administered Kashmir have so far recovered 28 bodies amid worst winter storm in decadesAt least 65 people are feared to have been killed in a massive avalanche that engulfed ...",
-        "source": "The Guardian",
-        "category": "climate"
-      },
-      {
         "title": "Storm Eric brings snow and ice for parts of the UK",
         "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "description": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+        "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
         "source": "BBC News",
         "category": "climate"
       }
     ],
     "education": [
+      {
+        "title": "‘He wanted to help’: how a 2002 report kickstarted the transformation of a Malawi village",
+        "url": "https://www.theguardian.com/society/2027/jan/02/report-malawi-village-gumbi-education-fund-john-vidal-guardian-charity-appeal",
+        "description": "Guardian charity appeal’s support for Gumbi Education Fund has roots in a visit by journalist John VidalDonate to the 2026 Guardian charity appeal hereJames Gomani had no idea the stranger who walk...",
+        "source": "The Guardian",
+        "category": "education"
+      },
       {
         "title": "US school group that educates children using AI prepares to open London branch",
         "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
@@ -156,13 +163,6 @@
         "title": "Ten years ago a ‘grandmothers school’ opened in India. Its teachers hope it becomes redundant",
         "url": "https://www.theguardian.com/global-development/2027/jan/01/india-phangane-aajibaichi-shala-grandmothers-school-women-education-literacy",
         "description": "The school near Mumbai has been a revelation for its ageing pupils and has shone a light on India’s endemic education gap between men and womenThrough a gate half-obscured by overhanging trees, a r...",
-        "source": "The Guardian",
-        "category": "education"
-      },
-      {
-        "title": "‘Wiped off the face of the earth’: meet the UK man on a mission to bring back polytechnics",
-        "url": "https://www.theguardian.com/education/2026/dec/31/wiped-off-the-face-of-the-earth-meet-the-uk-man-on-a-mission-to-bring-back-polytechnics",
-        "description": "They disappeared three decades ago but Richard Robinson wants them revived – and he may get a boost from the PMPolytechnics disappeared from British education more than 30 years ago, when they were...",
         "source": "The Guardian",
         "category": "education"
       }
@@ -192,23 +192,23 @@
     ],
     "foreign_policy": [
       {
-        "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-        "description": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "description": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Inside Havana shipyard targeted by US strikes",
-        "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-        "description": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+        "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+        "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+        "description": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
         "source": "BBC News",
         "category": "foreign_policy"
       },
       {
-        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
-        "description": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+        "description": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
         "source": "BBC News",
         "category": "foreign_policy"
       }
